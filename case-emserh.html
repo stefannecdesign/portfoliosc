@@ -35,6 +35,13 @@
   .polaroid{transition:transform .4s cubic-bezier(.2,.8,.2,1)}
   .polaroid:hover{transform:rotate(0deg) scale(1.05) !important;z-index:5}
   @supports (animation-timeline: view()){.reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 35%}}
+  @media (max-width: 600px){
+  section{padding-left:20px !important;padding-right:20px !important}
+  .light-wrap{margin-top:64px !important;padding-bottom:64px !important}
+  section.reveal{padding-top:64px !important}
+  h2{font-size:30px !important}
+  .lift{padding:22px !important}
+  }
   @media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
   </style>
 </head>
@@ -73,7 +80,7 @@
 </div>
 </section>
 
-<div style="background: #F7F4FF; color: #0C0A29; padding-bottom: 112px; margin-top: 112px">
+<div class="light-wrap" style="background: #F7F4FF; color: #0C0A29; padding-bottom: 112px; margin-top: 112px">
 <!-- Desafio -->
 <section class="reveal" style="max-width: 1200px; margin: 0 auto; padding: 112px 32px 0">
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 48px">

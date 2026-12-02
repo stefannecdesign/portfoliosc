@@ -122,6 +122,31 @@
   @media (max-width: 900px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}}
   @media (max-width: 560px){.bento{grid-template-columns:minmax(0,1fr)}.s2{grid-column:span 1}}
   @supports (animation-timeline: view()){.reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 35%}}
+  @media (max-width: 600px){
+  #projetos,#lentes,#contato{padding-left:20px !important;padding-right:20px !important}
+  #projetos{padding-top:72px !important;padding-bottom:64px !important}
+  #processo>div,#sobre>div,#skills>div{padding:64px 20px !important}
+  #lentes{padding-top:8px !important;padding-bottom:72px !important}
+  #contato{padding-top:64px !important;padding-bottom:48px !important}
+  h2{font-size:36px !important;line-height:1.12 !important}
+  .hero-in{padding-left:20px !important;padding-right:20px !important}
+  .hero-in span.tilt{font-size:13px !important;padding:8px 12px !important}
+  .ed-note{width:170px}
+  #processo img{width:96px !important}
+  .soft-bg{background:#F7F4FF !important}
+  .bento{grid-template-columns:repeat(2,minmax(0,1fr)) !important;grid-auto-rows:auto;gap:12px}
+  .bento .s2,.bento .ph-cell{grid-column:span 2}
+  .bento .r2{grid-row:auto}
+  .bento>div{padding:20px !important;border-radius:20px !important}
+  .bento .ph-cell figure{max-width:220px !important}
+  #lentes figure{width:calc(50% - 10px) !important;max-width:180px}
+  #lentes>div:last-child{gap:22px 14px !important}
+  .contact-card{padding:44px 24px !important;min-height:0 !important;border-radius:26px !important}
+  .contact-card a[href^="mailto"]{font-size:20px !important;word-break:normal !important;overflow-wrap:anywhere}
+  .pill{font-size:15px !important;padding:10px 16px !important}
+  .row{padding:28px 0 !important}
+  .r-media{padding:0 14px}
+  }
   @media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}.mesh{translate:-50% -50% !important}}
   </style>
 </head>
@@ -219,7 +244,7 @@
 </div>
 <p style="margin: 56px 0 0; text-align: center; font-size: 16px; color: #3F3873">Mais projetos, como o site do Fabrique, a identidade do CPHNAMA e o Eduflex, no <a href="https://www.behance.net/stefannecarla" target="_blank" rel="noopener" style="color: #8040FF; font-weight: 600">meu Behance ↗</a></p>
 </section>
-<section style="background: #E6FFFA">
+<section id="processo" style="background: #E6FFFA">
 <div class="reveal" style="max-width: 1200px; margin: 0 auto; padding: 104px 32px">
 <p class="twinkle" style="margin: 0 0 12px; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: #8040FF; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Como eu trabalho</p>
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 52px"><h2 style="margin: 0; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 48px; max-width: 760px">Primeiro eu entendo, depois eu desenho</h2><img class="floaty" src="assets/img/orbita-escura.png" alt="" aria-hidden="true" style="width: 150px; height: auto; opacity: 0.85"></div>
@@ -232,7 +257,7 @@
 <h2 style="margin: 0 0 44px; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 52px">Prazer, Stefanne!</h2>
 <div class="bento">
 <div class="lift s2 r2" style="background: #FFFFFF; border: 1px solid #D9D2F7; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; box-sizing: border-box; overflow: hidden; position: relative"><p style="font-family: 'Caveat', cursive; font-size: 30px; color: #8040FF; margin: 0 0 14px">um pouco da minha história</p><p style="margin: 0 0 14px; font-size: 17px; line-height: 1.7; color: #2E2860">Sou designer de São Luís (MA), formada pela UFMA, e comecei pela pesquisa: no LabDesign aprendi a fazer as perguntas certas antes de propor qualquer solução. Depois passei por design gráfico, identidade visual e saúde pública até chegar ao produto.</p><p style="margin: 0 0 14px; font-size: 17px; line-height: 1.7; color: #2E2860">A estrela da minha marca vem do meu nome, mas também de uma ideia em que acredito muito: a <strong>estrela guia</strong>. Pra mim, pesquisa é isso: o que orienta o caminho antes de qualquer tela.</p><p style="margin: 0; font-size: 17px; line-height: 1.7; color: #2E2860">Meu estilo? <span style="font-family: 'Caveat', cursive; font-size: 24px; color: #8040FF">fantasia suave, com um toque de ousadia.</span></p></div>
-<div class="lift r2" style="background: transparent; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; box-sizing: border-box; overflow: hidden; position: relative; padding: 8px"><figure class="tilt" style="margin: auto; width: 100%; max-width: 250px; background: #FFFFFF; padding: 12px 12px 8px; box-shadow: 0 20px 40px -18px rgba(12,10,41,0.45); transform: rotate(4deg); box-sizing: border-box"><img src="assets/img/fotos/stef-oculos.jpg" alt="Stefanne Carla de óculos" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"><figcaption style="font-family: 'Caveat', cursive; font-size: 24px; color: #0C0A29; text-align: center; margin-top: 4px">prazer!</figcaption></figure></div>
+<div class="lift r2 ph-cell" style="background: transparent; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; box-sizing: border-box; overflow: hidden; position: relative; padding: 8px"><figure class="tilt" style="margin: auto; width: 100%; max-width: 250px; background: #FFFFFF; padding: 12px 12px 8px; box-shadow: 0 20px 40px -18px rgba(12,10,41,0.45); transform: rotate(4deg); box-sizing: border-box"><img src="assets/img/fotos/stef-oculos.jpg" alt="Stefanne Carla de óculos" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"><figcaption style="font-family: 'Caveat', cursive; font-size: 24px; color: #0C0A29; text-align: center; margin-top: 4px">prazer!</figcaption></figure></div>
 <div class="lift " style="background: #0C0A29; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; box-sizing: border-box; overflow: hidden; position: relative"><p style="margin: 0; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 56px; color: #90FFC3; line-height: 1">5+</p><p style="margin: 10px 0 0; font-size: 16px; color: #E6FFFA">anos entre pesquisa, design e produto</p><span style="margin-top: auto; align-self: flex-end"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg></span></div>
 <div class="lift " style="background: #0C0A29; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; box-sizing: border-box; overflow: hidden; position: relative; align-items: center; justify-content: center"><img class="floaty" src="assets/img/carimbo-verde.svg" alt="Selo Stefanne Carla, product designer" style="width: 150px; height: auto; margin: auto"></div>
 <div class="lift s2 r2" style="background: #FFFFFF; border: 1px solid #D9D2F7; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; box-sizing: border-box; overflow: hidden; position: relative"><h3 style="margin: 0 0 8px; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 24px">Por onde passei</h3><div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; padding: 12px 0; border-bottom: 1px solid #E4DEFA"><div><p style="margin: 0; font-weight: 600; font-size: 15px">UX/UI Designer Pleno</p><p style="margin: 2px 0 0; font-size: 14px; color: #5B5490">SENAI Soluções Digitais</p></div><p style="margin: 0; font-size: 14px; color: #5B5490">2024 — atual</p></div><div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; padding: 12px 0; border-bottom: 1px solid #E4DEFA"><div><p style="margin: 0; font-weight: 600; font-size: 15px">UX/UI Designer</p><p style="margin: 2px 0 0; font-size: 14px; color: #5B5490">EMSERH</p></div><p style="margin: 0; font-size: 14px; color: #5B5490">2024 — 2025</p></div><div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; padding: 12px 0; border-bottom: 1px solid #E4DEFA"><div><p style="margin: 0; font-weight: 600; font-size: 15px">Designer Gráfico</p><p style="margin: 2px 0 0; font-size: 14px; color: #5B5490">UEMANET</p></div><p style="margin: 0; font-size: 14px; color: #5B5490">2023 — 2024</p></div><div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; padding: 12px 0; border-bottom: 1px solid #E4DEFA"><div><p style="margin: 0; font-weight: 600; font-size: 15px">Designer Gráfico e UX</p><p style="margin: 2px 0 0; font-size: 14px; color: #5B5490">Centro de Pesquisa de História Natural e Arqueologia do MA</p></div><p style="margin: 0; font-size: 14px; color: #5B5490">2021 — 2022</p></div><div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; padding: 12px 0; border-bottom: 1px solid #E4DEFA"><div><p style="margin: 0; font-weight: 600; font-size: 15px">UX Researcher</p><p style="margin: 2px 0 0; font-size: 14px; color: #5B5490">LabDesign · UFMA</p></div><p style="margin: 0; font-size: 14px; color: #5B5490">2020 — 2023</p></div></div>
