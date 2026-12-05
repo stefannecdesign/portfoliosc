@@ -84,11 +84,11 @@
   .sheet-star{position:absolute;left:50%;top:0;translate:-50% -50%;width:72px;height:72px;border-radius:50%;background:#0C0A29;border:1px solid rgba(144,255,195,0.45);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 10px rgba(144,255,195,0.12),0 12px 30px -10px rgba(12,10,41,0.6);z-index:3}
   .sheet-star svg{animation:twinkle 3.2s ease-in-out infinite}
   @supports (animation-timeline: scroll()){
-  .sheet{animation:sheetUp linear both;animation-timeline:scroll(root);animation-range:0px 520px}
+  .sheet{animation:sheetUp linear both;animation-timeline:scroll(root);animation-range:180px 760px}
   @keyframes sheetUp{from{translate:0 110px;border-radius:120px 120px 0 0}to{translate:0 0;border-radius:56px 56px 0 0}}
-  .hero-in{animation:heroOut linear both;animation-timeline:scroll(root);animation-range:0px 620px}
+  .hero-in{animation:heroOut linear both;animation-timeline:scroll(root);animation-range:140px 820px}
   @keyframes heroOut{to{opacity:0.25;transform:scale(0.94) translateY(60px)}}
-  .sheet-star{animation:starSpin linear both;animation-timeline:scroll(root);animation-range:0px 620px}
+  .sheet-star{animation:starSpin linear both;animation-timeline:scroll(root);animation-range:180px 820px}
   @keyframes starSpin{from{rotate:-90deg;scale:0.6}to{rotate:0deg;scale:1}}
   }
   .contact-bg{background:linear-gradient(90deg,rgba(12,10,41,0.92) 0%,rgba(12,10,41,0.7) 55%,rgba(12,10,41,0.25) 100%),url(assets/img/moldura-escura.jpg) center/cover no-repeat}
