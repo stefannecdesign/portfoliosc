@@ -13,6 +13,10 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="assets/img/carimbo-roxo.svg">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <script>
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&amp;family=Caveat:wght@500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
   <style>
@@ -334,6 +338,14 @@
 </div>
 </footer>
 </div>
+<script>
+(function () {
+  function top() { window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); }
+  top();
+  window.addEventListener('load', top);
+  window.addEventListener('pageshow', function (e) { if (e.persisted) top(); });
+})();
+</script>
 <script>
 (function () {
   var hero = document.querySelector('[data-sky]');
