@@ -1,0 +1,603 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Case Smart Lab (SENAI) — Stefanne Carla</title>
+  <meta name="description" content="Como desenhei uma plataforma web de prática técnica para três perfis, do tablet na bancada ao desktop do docente.">
+  <meta name="theme-color" content="#0C0A29">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Case Smart Lab (SENAI) — Stefanne Carla">
+  <meta property="og:description" content="Como desenhei uma plataforma web de prática técnica para três perfis, do tablet na bancada ao desktop do docente.">
+  <meta property="og:image" content="assets/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/img/carimbo-roxo.svg">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <script>
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&amp;family=Caveat:wght@500;600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+  html{scroll-behavior:smooth;scroll-padding-top:104px}
+  body{margin:0;background:#0C0A29;overflow-x:hidden}
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+  a{color:#90FFC3}a:hover{color:#C8FFE1}
+  .hero-bg{position:relative;overflow:hidden;background:#0C0A29}
+  .topbar{position:sticky;top:0;z-index:50;padding:14px 20px 0}
+  .glassbar{border-radius:24px;background:linear-gradient(135deg,rgba(64,48,140,0.42),rgba(12,10,41,0.62));-webkit-backdrop-filter:blur(12px) saturate(150%);backdrop-filter:blur(12px) saturate(150%);border:1px solid rgba(230,255,250,0.14);box-shadow:inset 0 1px 0 rgba(255,255,255,0.14),inset 0 -1px 0 rgba(0,0,0,0.25),0 14px 40px -16px rgba(12,10,41,0.7)}
+  .lang:hover{color:#90FFC3 !important}
+  .glassbar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px}
+  @media (max-width: 1100px){.nav-status{display:none !important}}
+  @media (max-width: 760px){.glassbar{grid-template-columns:auto auto;row-gap:4px;padding:8px 10px 6px 16px !important}.nav-links{grid-column:1 / -1;grid-row:2;justify-content:space-between !important;gap:0 !important}.nav-a{font-size:12px !important;padding:10px 6px !important}.topbar{padding:10px 12px 0}}
+  .hero-bg{margin-top:-96px;padding-top:96px}
+  .nav-a{position:relative}
+  .nav-a::after{content:"";position:absolute;left:12px;right:12px;bottom:6px;height:2px;border-radius:2px;background:#90FFC3;transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+  .nav-a:hover{color:#E6FFFA !important}.nav-a:hover::after{transform:scaleX(1)}
+  .btn{position:relative;overflow:hidden;transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s,background-color .3s,border-color .3s,color .3s}
+  .btn svg{transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+  .btn:active{transform:scale(0.96) !important}
+  .btn-p:hover,.btn-cv:hover{transform:translateY(-3px);box-shadow:0 12px 28px -10px rgba(144,255,195,0.75)}
+  .btn-p::after,.btn-cv::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,0.6) 50%,transparent 70%);transform:translateX(-130%);transition:transform .7s ease}
+  .btn-p:hover::after,.btn-cv:hover::after{transform:translateX(130%)}
+  .btn-p:hover svg{transform:translate(3px,-3px)}
+  .btn-cv:hover svg{animation:nudge .6s ease-in-out infinite}
+  @keyframes nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}
+  .btn-s:hover{transform:translateY(-3px);border-color:#90FFC3 !important;background:rgba(144,255,195,0.12) !important;box-shadow:0 10px 24px -12px rgba(144,255,195,0.5)}
+  .glowy{animation:glowy 3s ease-in-out infinite}
+  @keyframes glowy{0%,100%{box-shadow:0 0 0 0 rgba(144,255,195,0)}50%{box-shadow:0 0 0 8px rgba(144,255,195,0.14)}}
+  .glowy:hover{animation:none}
+  .hero-bg>header,.hero-bg>section{position:relative;z-index:1}
+  .aura{position:absolute;inset:0;pointer-events:none;overflow:hidden;background:#0C0A29;border-radius:inherit;contain:strict;transform:translateZ(0)}
+  .mesh{position:absolute;left:50%;top:50%;width:max(150vw,1500px);aspect-ratio:1 / 1;translate:calc(-50% + var(--px,0) * 22px) calc(-50% + var(--py,0) * 16px);will-change:transform,translate;backface-visibility:hidden;border-radius:50%;background:conic-gradient(from 0deg,#0C0A29 0%,#8040FF 14%,#90FFC3 28%,#B89BFF 40%,#0C0A29 54%,#8040FF 68%,#90FFC3 82%,#0C0A29 100%);filter:blur(80px);opacity:0.8;animation:meshspin 32s linear infinite;transition:translate 1.2s cubic-bezier(.2,.8,.2,1)}
+  @keyframes meshspin{to{transform:rotate(360deg)}}
+  .grain{position:absolute;inset:0;opacity:0.18;mix-blend-mode:overlay}
+  .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,10,41,0.42) 0%,rgba(12,10,41,0.5) 100%)}
+  .fade{position:absolute;left:0;right:0;bottom:0;height:240px;background:linear-gradient(180deg,rgba(128,64,255,0) 0%,rgba(150,110,255,0.35) 35%,rgba(210,195,255,0.8) 70%,#F7F4FF 100%)}
+  .contact-card>*:not(.aura){position:relative;z-index:1}
+  .rows{position:relative;display:flex;flex-direction:column;gap:24px}
+  .phones{position:relative;height:560px}
+  .ph-real{position:absolute;width:38%;padding:7px;border-radius:30px;background:#0C0A29;border:1px solid #2A2560;filter:drop-shadow(0 26px 34px rgba(12,10,41,0.35))}
+  .ph-real img{display:block;width:100%;aspect-ratio:375 / 812;object-fit:cover;object-position:top;border-radius:24px}
+  .ph-front{left:16%;top:0;z-index:2}
+  .ph-back{left:47%;top:40px;transform:rotate(8deg)}
+  @media (max-width: 860px){.phones{height:auto;aspect-ratio:1 / 1.02}}
+  .row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,0.9fr);align-items:center;gap:64px;padding:40px 8px;border-top:1px solid #E1DAFA}
+  .row-rev .r-media{order:2}
+  .r-text{display:flex;flex-direction:column;gap:14px}
+  .r-tilt{position:relative;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+  .row:hover .r-tilt{transform:rotate(0deg) scale(1.03) !important}
+  .ml{position:relative;filter:drop-shadow(0 30px 40px rgba(12,10,41,0.25))}
+  .ml-screen{background:#0C0A29;border-radius:16px 16px 4px 4px;padding:12px 12px 14px;border:1px solid #2A2560;position:relative}
+  .ml-cam{position:absolute;top:4px;left:50%;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:#2A2560}
+  .ml-view{aspect-ratio:16 / 10;border-radius:6px;background:linear-gradient(135deg,#EEE8FF,#E3FFF2);display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .ml-base{height:14px;margin:0 -7%;border-radius:0 0 20px 20px;background:linear-gradient(180deg,#E4DEFA,#BDB2EC)}
+  .mp{position:absolute;right:-5%;bottom:-10%;width:26%;padding:6px;border-radius:24px;background:#0C0A29;border:1px solid #2A2560;filter:drop-shadow(0 20px 30px rgba(12,10,41,0.35))}
+  .mp-view{aspect-ratio:9 / 19;border-radius:18px;overflow:hidden;background:linear-gradient(160deg,#E3FFF2,#EEE8FF);display:flex;align-items:center;justify-content:center;font-size:11px}
+  .mp-view span{font-size:11px !important;padding:6px !important}
+  .cur{position:absolute;left:0;top:0;display:flex;align-items:flex-start;gap:2px;pointer-events:none;z-index:5;transform:translate(var(--cx),var(--cy)) scale(0);transform-origin:0 0;transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+  .cur-arrow{flex:none;margin:-11px 0 0 -11px;animation:curtw 1.8s ease-in-out infinite}
+  @keyframes curtw{0%,100%{transform:scale(1) rotate(0deg)}50%{transform:scale(1.15) rotate(45deg)}}
+  .cur-tag{margin-top:8px;margin-left:2px;background:#8040FF;color:#FFFFFF;font-family:Inter,system-ui,sans-serif;font-size:13px;font-weight:600;line-height:1;padding:7px 12px;border-radius:999px;white-space:nowrap;box-shadow:0 6px 16px -6px rgba(128,64,255,0.7)}
+  .rows.on .cur{transform:translate(var(--cx),var(--cy)) scale(1) rotate(0deg)}
+  @media (hover: hover){.rows a.row{cursor:none}}
+  @media (hover: none){.cur{display:none}}
+  @media (max-width: 860px){.row{grid-template-columns:minmax(0,1fr);gap:36px}.row-rev .r-media{order:0}.mp{right:-2%}}
+  .sheet{position:relative;z-index:2;margin-top:-190px;border-radius:56px 56px 0 0;box-shadow:0 -28px 70px -24px rgba(12,10,41,0.75),inset 0 1px 0 rgba(255,255,255,0.9)}
+  .sheet-star{position:absolute;left:50%;top:0;translate:-50% -50%;width:72px;height:72px;border-radius:50%;background:#0C0A29;border:1px solid rgba(144,255,195,0.45);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 10px rgba(144,255,195,0.12),0 12px 30px -10px rgba(12,10,41,0.6);z-index:3}
+  .sheet-star svg{animation:twinkle 3.2s ease-in-out infinite}
+  @supports (animation-timeline: scroll()){
+  .sheet{animation:sheetUp linear both;animation-timeline:scroll(root);animation-range:180px 760px}
+  @keyframes sheetUp{from{translate:0 110px;border-radius:120px 120px 0 0}to{translate:0 0;border-radius:56px 56px 0 0}}
+  .hero-in{animation:heroOut linear both;animation-timeline:scroll(root);animation-range:140px 820px}
+  @keyframes heroOut{to{opacity:0.25;transform:scale(0.94) translateY(60px)}}
+  .sheet-star{animation:starSpin linear both;animation-timeline:scroll(root);animation-range:180px 820px}
+  @keyframes starSpin{from{rotate:-90deg;scale:0.6}to{rotate:0deg;scale:1}}
+  }
+  .contact-bg{background:linear-gradient(90deg,rgba(12,10,41,0.92) 0%,rgba(12,10,41,0.7) 55%,rgba(12,10,41,0.25) 100%),url(assets/img/moldura-escura.jpg) center/cover no-repeat}
+  .soft-bg{background:linear-gradient(rgba(247,244,255,0.86),rgba(247,244,255,0.86)),url(assets/img/moldura-clara.jpg) center/cover no-repeat}
+  @keyframes twinkle{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.7)}}
+  @keyframes floaty{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-12px) rotate(3deg)}}
+  @keyframes bob{0%,100%{translate:0 0}50%{translate:0 -8px}}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(144,255,195,.7)}100%{box-shadow:0 0 0 10px rgba(144,255,195,0)}}
+  @keyframes rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+  .twinkle svg{animation:twinkle 2.6s ease-in-out infinite}
+  .twinkle svg:nth-child(2){animation-delay:.4s}.twinkle svg:nth-child(3){animation-delay:.8s}
+  .floaty{animation:floaty 7s ease-in-out infinite}
+  .pulse{animation:pulse 1.8s ease-out infinite}
+  .lift{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+  .lift:hover{transform:translateY(-8px);box-shadow:0 24px 60px -20px rgba(128,64,255,.55)}
+  .tilt{transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+  .tilt:hover{transform:rotate(0deg) scale(1.04) !important}
+  .pill{animation:bob 4s ease-in-out infinite;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+  .pill:hover{transform:rotate(0deg) scale(1.12) !important}
+  .ed{position:relative;min-height:500px;padding-top:24px}
+  .ed h1{position:relative;z-index:1}
+  .ed-l1{display:block;font-size:clamp(64px,11.5vw,172px);line-height:0.95;letter-spacing:0.01em;padding-left:clamp(0px,15vw,220px)}
+  .ed-l2{display:block;font-size:clamp(84px,13.5vw,200px);line-height:0.85;padding-left:clamp(0px,30vw,440px);transform:rotate(-4deg);transform-origin:left center;margin-top:-0.08em}
+  .ed-photo{position:absolute;left:-5px;top:0;width:clamp(150px,15vw,205px);z-index:2}
+  .ed-note{position:absolute;right:0;top:256px;width:228px;z-index:2}
+  .ed-line{position:absolute;right:0;top:501px;width:30%;z-index:0}
+  .ed-intro{position:relative;z-index:1;max-width:400px;margin-top:48px}
+  @media (max-width: 900px){.ed{min-height:0}.ed-photo,.ed-note{position:relative;left:auto;right:auto;top:auto}.ed-photo{width:200px;margin:0 0 24px}.ed-note{margin:28px 0 0 auto}.ed-line{display:none}.ed-l1{padding-left:0;font-size:17vw}.ed-l2{font-size:21vw;padding-left:14vw}}
+  .bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(190px,auto);grid-auto-flow:dense;gap:16px}
+  .s2{grid-column:span 2}.r2{grid-row:span 2}
+  @media (max-width: 900px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width: 560px){.bento{grid-template-columns:minmax(0,1fr)}.s2{grid-column:span 1}}
+  @supports (animation-timeline: view()){.reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 35%}}
+  @media (max-width: 600px){
+  #projetos,#lentes,#contato{padding-left:20px !important;padding-right:20px !important}
+  #projetos{padding-top:72px !important;padding-bottom:64px !important}
+  #processo>div,#sobre>div,#skills>div{padding:64px 20px !important}
+  #lentes{padding-top:8px !important;padding-bottom:72px !important}
+  #contato{padding-top:64px !important;padding-bottom:48px !important}
+  h2{font-size:36px !important;line-height:1.12 !important}
+  .hero-in{padding-left:20px !important;padding-right:20px !important}
+  .hero-in span.tilt{font-size:13px !important;padding:8px 12px !important}
+  .ed-note{width:216px}
+  #processo img{width:96px !important}
+  .soft-bg{background:#F7F4FF !important}
+  .bento{grid-template-columns:repeat(2,minmax(0,1fr)) !important;grid-auto-rows:auto;gap:12px}
+  .bento .s2,.bento .ph-cell{grid-column:span 2}
+  .bento .r2{grid-row:auto}
+  .bento>div{padding:20px !important;border-radius:20px !important}
+  .bento .ph-cell figure{max-width:220px !important}
+  #lentes figure{width:calc(50% - 10px) !important;max-width:180px}
+  #lentes>div:last-child{gap:22px 14px !important}
+  .contact-card{padding:44px 24px !important;min-height:0 !important;border-radius:26px !important}
+  .contact-card a[href^="mailto"]{font-size:20px !important;word-break:normal !important;overflow-wrap:anywhere}
+  .pill{font-size:15px !important;padding:10px 16px !important}
+  .row{padding:28px 0 !important}
+  .r-media{padding:0 14px}
+  }
+  @media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}.mesh{translate:-50% -50% !important}}
+  
+  .cs-hero{max-width:1200px;margin:0 auto;padding:40px 32px 0;box-sizing:border-box}
+  .cs-back{display:inline-flex;align-items:center;gap:8px;color:#D4CFF5;text-decoration:none;font-size:15px;padding:10px 0;min-height:44px;box-sizing:border-box}
+  .cs-back:hover{color:#90FFC3}
+  .cs-back svg{transition:transform .3s}.cs-back:hover svg{transform:translateX(-4px)}
+  .cs-title{margin:0;font-family:'Yeseva One',Georgia,serif;font-weight:400;font-size:clamp(48px,6.2vw,92px);line-height:.98;color:#E6FFFA;letter-spacing:-0.01em}
+  .cs-title em{display:block;white-space:nowrap;font-family:'Caveat',cursive;font-style:normal;font-weight:600;color:#90FFC3;font-size:.62em;line-height:1;margin-top:6px;padding-left:.6em}
+  .cs-meta{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px;margin:56px 0 0;padding:24px 0 0;border-top:1px solid rgba(230,255,250,0.18)}
+  .cs-meta dt{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#90FFC3;margin:0 0 6px}
+  .cs-meta dd{margin:0;font-size:15px;line-height:1.5;color:#E6FFFA}
+  .cs-top{display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.25fr);gap:32px;align-items:center;margin-top:24px}
+  .cs-duo{position:relative;padding:0 9% 10% 0}
+  @media (min-width: 1320px){.cs-duo{margin-right:-56px}}
+  .cs-duo::before{content:"";position:absolute;inset:8% 4% 0 8%;border-radius:50%;background:radial-gradient(closest-side,rgba(144,255,195,0.32),rgba(128,64,255,0.22) 60%,transparent 100%);filter:blur(28px)}
+  .cs-duo .web{position:relative;display:block;width:100%;height:auto;animation:cvfloat 7s ease-in-out infinite}
+  .cs-duo .mob{position:absolute;right:0;bottom:0;width:31%;height:auto;z-index:2;animation:cvfloat 7s ease-in-out -3s infinite}
+  .cs-cover{position:relative;z-index:1;max-width:1100px;height:clamp(360px,33vw,470px);margin:28px auto 0}
+  .cs-cover::before{content:"";position:absolute;left:50%;bottom:-10%;width:80%;height:90%;translate:-50% 0;border-radius:50%;background:radial-gradient(closest-side,rgba(144,255,195,0.35),rgba(128,64,255,0.25) 55%,transparent 100%);filter:blur(30px)}
+  .cv{position:absolute;left:50%;bottom:0;height:auto;display:block;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+  .cv-c{width:clamp(220px,27vw,340px);translate:-50% 0;bottom:-150px;z-index:3;animation:cvfloat 6s ease-in-out infinite}
+  .cv-l{width:clamp(170px,21vw,264px);translate:-128% 0;rotate:-10deg;bottom:-60px;z-index:2;animation:cvfloat 6s ease-in-out -2s infinite}
+  .cv-r{width:clamp(170px,21vw,264px);translate:28% 0;rotate:10deg;bottom:-60px;z-index:2;animation:cvfloat 6s ease-in-out -4s infinite}
+  @keyframes cvfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+  .cs-sheet{position:relative;z-index:2;margin-top:-90px;border-radius:56px 56px 0 0;background:linear-gradient(180deg,#ECE5FF 0%,#F7F4FF 320px);color:#0C0A29;box-shadow:0 -28px 70px -24px rgba(12,10,41,0.75)}
+  .cs-wrap{max-width:1200px;margin:0 auto;padding:110px 32px 120px;display:grid;grid-template-columns:190px minmax(0,1fr);gap:72px;box-sizing:border-box}
+  .toc{position:sticky;top:124px;align-self:start}
+  .toc p{margin:0 0 12px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#8040FF}
+  .toc a{display:flex;align-items:center;gap:10px;color:#6A639E;text-decoration:none;font-size:14px;padding:7px 0;transition:color .25s}
+  .toc a svg{opacity:.25;transform:scale(.6);transition:opacity .3s,transform .3s}
+  .toc a:hover{color:#0C0A29}
+  .toc a.on{color:#0C0A29;font-weight:600}.toc a.on svg{opacity:1;transform:scale(1) rotate(45deg)}
+  .cs-sec{padding:0 0 104px;scroll-margin-top:110px}
+  .cs-sec:last-child{padding-bottom:0}
+  .cs-eyebrow{margin:0 0 12px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#8040FF;display:flex;align-items:center;gap:10px}
+  .cs-h2{margin:0 0 20px;font-family:'Yeseva One',Georgia,serif;font-weight:400;font-size:clamp(34px,4vw,48px);line-height:1.08}
+  .cs-h3{margin:0 0 12px;font-family:'Yeseva One',Georgia,serif;font-weight:400;font-size:clamp(26px,2.8vw,34px);line-height:1.15}
+  .cs-p{margin:0 0 16px;font-size:18px;line-height:1.7;color:#3F3873;max-width:720px}
+  .cs-p.wide{max-width:none}
+  .cs-p strong{color:#0C0A29;font-weight:600}
+  .hl{background:linear-gradient(180deg,transparent 58%,rgba(144,255,195,0.9) 58%);padding:0 2px}
+  .card{background:#FFFFFF;border:1px solid #E4DEFA;border-radius:24px;padding:28px;box-sizing:border-box}
+  .tldr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding:0;overflow:hidden}
+  .tldr>div{padding:28px;border-right:1px solid #ECE6FF}.tldr>div:last-child{border-right:0}
+  .tldr h3{margin:0 0 10px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#8040FF;font-weight:600}
+  .tldr p{margin:0;font-size:16px;line-height:1.65;color:#3F3873}
+  .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+  .stat b{display:block;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:clamp(30px,3vw,40px);line-height:1.05;letter-spacing:-0.02em;color:#8040FF;margin-bottom:10px}
+  .stat span{font-size:15px;line-height:1.5;color:#3F3873}
+  .mods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
+  .mod{background:#FFFFFF;border:1px solid #E4DEFA;border-radius:18px;padding:18px}
+  .mod b{display:flex;align-items:center;gap:8px;font-size:16px;font-weight:600;color:#0C0A29;margin-bottom:6px}
+  .mod span{font-size:14px;color:#5B5490;line-height:1.45}
+  .goal{margin-top:28px;background:#0C0A29;color:#E6FFFA;border-radius:24px;padding:32px 36px;display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:start}
+  .goal p{margin:0;font-size:20px;line-height:1.55}
+  .goal small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#90FFC3;margin-bottom:8px}
+  .platbar{display:flex;height:16px;border-radius:999px;overflow:hidden;margin:16px 0 14px}
+  .platleg{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:15px;color:#3F3873}
+  .platleg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}
+  .steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:32px;counter-reset:st}
+  .step{position:relative;background:#FFFFFF;border:1px solid #E4DEFA;border-radius:20px;padding:22px 18px}
+  .step .n{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:#EDE6FF;color:#8040FF;font-family:'Yeseva One',Georgia,serif;font-size:17px;margin-bottom:14px}
+  .step b{display:block;font-size:17px;font-weight:600;margin-bottom:8px}
+  .step span{font-size:14px;line-height:1.55;color:#5B5490}
+  .dec{padding:56px 0 0;margin-top:56px;border-top:1px solid #E1DAF8}
+  .dec:first-of-type{margin-top:8px}
+  .dec-k{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:10px}
+  .dec-k>span:first-child{font-family:'Caveat',cursive;font-size:26px;font-weight:600;color:#8040FF;line-height:1}
+  .badge{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#0C0A29;background:#90FFC3;border-radius:999px;padding:6px 12px}
+  .shot{margin:28px 0 0;border-radius:24px;overflow:hidden;background:#0E0C3A}
+  .shot img{display:block;width:100%;height:auto}
+  .shot.light{background:#F1EEFF}
+  .ad{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+  .ad-col{border-radius:24px;padding:24px 24px 28px}
+  .ad-col.a{background:#EEECF3}.ad-col.d{background:linear-gradient(180deg,#E7E0FF,#F4F1FF)}
+  .ad-col img{display:block;width:78%;max-width:300px;height:auto;margin:6px auto 4px}
+  .ad-tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;border-radius:999px;padding:6px 12px}
+  .ad ol{list-style:none;margin:8px 0 0;padding:0;counter-reset:ad}
+  .ad li{counter-increment:ad;display:grid;grid-template-columns:28px 1fr;gap:10px;padding:10px 0;border-top:1px solid rgba(12,10,41,0.08);font-size:15px;line-height:1.5;color:#3F3873}
+  .ad li::before{content:counter(ad);display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;font-size:13px;font-weight:700}
+  .ad .a li::before{background:#D9D6E3;color:#4A4566}.ad .d li::before{background:#8040FF;color:#FFFFFF}
+  .ad li b{display:block;color:#0C0A29;font-weight:600}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+  .chip{display:inline-flex;align-items:center;gap:8px;background:#FFFFFF;border:1px solid #E4DEFA;border-radius:999px;padding:8px 14px;font-size:14px;color:#0C0A29}
+  .chip i{width:10px;height:10px;border-radius:50%;display:inline-block}
+  .feats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
+  .feats .card{padding:22px}
+  .feats b{display:block;font-size:16px;margin-bottom:6px}
+  .feats span{font-size:14px;line-height:1.55;color:#5B5490}
+  .gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+  .gal figure{margin:0}
+  .gal img{display:block;width:100%;height:auto;border-radius:22px;background:#F1EEFF}
+  .gal figcaption{padding:14px 4px 0;font-size:14px;line-height:1.5;color:#5B5490}
+  .gal figcaption b{display:block;font-size:16px;color:#0C0A29;margin-bottom:2px}
+  .roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .roles .card{display:flex;flex-direction:column;gap:10px}
+  .roles .k{font-family:'Yeseva One',Georgia,serif;font-size:20px;color:#8040FF}
+  .roles h3{margin:0;font-size:19px;font-weight:600}
+  .roles p{margin:0;font-size:15px;line-height:1.65;color:#3F3873}
+  .roles .dd{border-top:1px solid #ECE6FF;padding-top:12px;margin-top:4px}
+  .roles .dd b{display:block;font-size:15px;color:#0C0A29;margin-bottom:4px}
+  .after{margin-top:20px;display:flex;gap:14px;align-items:flex-start;font-size:16px;line-height:1.65;color:#3F3873;background:#EDE6FF;border-radius:20px;padding:20px 24px}
+  .res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .res .card{position:relative}
+  .res b{display:block;font-family:'Yeseva One',Georgia,serif;font-weight:400;font-size:26px;line-height:1.15;color:#0C0A29;margin:10px 0 8px}
+  .res span{font-size:15px;line-height:1.6;color:#3F3873}
+  .verdict{margin-top:28px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center;background:#0C0A29;color:#E6FFFA;border-radius:28px;padding:36px 40px}
+  .verdict small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#90FFC3;margin-bottom:10px}
+  .verdict p{margin:0;font-size:20px;line-height:1.5}
+  .vnum{text-align:right}.vnum b{display:block;font-family:'Yeseva One',Georgia,serif;font-weight:400;font-size:clamp(56px,6vw,80px);line-height:1;color:#90FFC3}
+  .vnum span{display:block;font-size:15px;color:#D4CFF5;margin-top:6px}.vnum .vsub{font-size:13px;color:#A9A3DA;margin-top:2px}
+  .nps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+  .nps .card{display:flex;flex-direction:column;gap:8px}
+  .nps small{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#8040FF;font-weight:600}
+  .nps b{font-family:'Yeseva One',Georgia,serif;font-weight:400;font-size:clamp(44px,4.6vw,60px);line-height:1;color:#0C0A29}
+  .nps span{font-size:15px;line-height:1.55;color:#3F3873}
+  .nps .up,.upt{display:inline-flex;align-items:center;gap:6px;font-weight:600;color:#0E8A55;font-style:normal}
+  .csat{display:grid;gap:12px;margin-top:16px}
+  .csat>div{display:grid;grid-template-columns:150px 110px minmax(0,1fr);grid-template-rows:auto auto;column-gap:20px;row-gap:6px;align-items:center;background:#FFFFFF;border:1px solid #E4DEFA;border-radius:20px;padding:18px 24px}
+  .csat b{grid-row:span 2;font-size:16px;font-weight:600}
+  .csat .sc{grid-row:span 2;font-family:'Yeseva One',Georgia,serif;font-size:36px;line-height:1;color:#8040FF}
+  .csat .sc i{font-style:normal;font-family:Inter,sans-serif;font-size:15px;color:#6A639E;margin-left:2px}
+  .csat .bar{display:block;height:10px;border-radius:999px;background:#EDE6FF;overflow:hidden}.csat .bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#8040FF,#90FFC3)}
+  .csat span:last-child{font-size:14px;color:#5B5490}
+  .quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+  .quotes blockquote{margin:0;position:relative;background:linear-gradient(160deg,#E7E0FF,#F7F4FF);border-radius:22px;padding:28px 28px 24px;font-family:'Caveat',cursive;font-size:26px;line-height:1.25;color:#2B2466}
+  .quotes blockquote::after{content:"Usuário do app · pesquisa 2026";display:block;margin-top:12px;font-family:Inter,sans-serif;font-size:13px;color:#6A639E}
+  .pains{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .pains li{display:flex;flex-direction:column;gap:4px;background:#FFFFFF;border:1px solid #E4DEFA;border-left:4px solid #8040FF;border-radius:16px;padding:16px 20px}
+  .pains li:first-child{grid-column:span 2;border-left-color:#0C0A29;background:#0C0A29;color:#E6FFFA}
+  .pains li:first-child span{color:#90FFC3}
+  .pains b{font-size:16px;font-weight:600}.pains span{font-size:14px;color:#5B5490}
+  .learn{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .learn li{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;background:#FFFFFF;border:1px solid #E4DEFA;border-radius:20px;padding:20px 24px;font-size:19px;line-height:1.45}
+  .next{position:relative;overflow:hidden;display:block;border-radius:32px;padding:56px;text-decoration:none;color:#E6FFFA;background:#0C0A29;margin-top:24px}
+  .next>*:not(.aura){position:relative;z-index:1}
+  .next small{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#90FFC3}
+  .next strong{display:block;font-family:'Yeseva One',Georgia,serif;font-weight:400;font-size:clamp(40px,5vw,64px);line-height:1;margin:14px 0 12px}
+  .next span{display:block;font-size:18px;line-height:1.6;color:#D4CFF5;max-width:560px}
+  .next .go{display:inline-flex;align-items:center;gap:10px;margin-top:24px;background:#90FFC3;color:#0C0A29;font-weight:600;font-size:15px;padding:13px 22px;border-radius:999px;transition:transform .3s}
+  .next:hover .go{transform:translateX(6px)}
+  .allp{display:inline-flex;align-items:center;gap:8px;margin-top:20px;color:#5B5490;text-decoration:none;font-size:15px;padding:10px 0}
+  .allp:hover{color:#8040FF}
+  @media (max-width: 1080px){.cs-meta{grid-template-columns:repeat(3,minmax(0,1fr))}.steps{grid-template-columns:repeat(3,minmax(0,1fr))}.feats,.mods{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  .cs-cover{}
+  @media (max-width: 960px){.cs-top{grid-template-columns:minmax(0,1fr);gap:36px}.cs-duo{max-width:600px;margin-right:0}.cs-wrap{grid-template-columns:minmax(0,1fr);gap:0}.toc{display:none}}
+  @media (max-width: 760px){.nps,.quotes,.pains{grid-template-columns:minmax(0,1fr)}.pains li:first-child{grid-column:auto}.verdict{grid-template-columns:minmax(0,1fr);padding:28px 24px}.vnum{text-align:left}.csat>div{grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto;row-gap:8px}.csat b,.csat .sc{grid-row:auto}.csat .bar,.csat span:last-child{grid-column:span 2}.tldr,.stats,.ad,.roles,.res{grid-template-columns:minmax(0,1fr)}.tldr>div{border-right:0;border-bottom:1px solid #ECE6FF}.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width: 600px){.cs-cover{height:340px;margin-top:28px}.cv-c{width:210px;bottom:-110px}.cv-l,.cv-r{width:150px;bottom:-40px}.cv-l{translate:-118% 0}.cv-r{translate:18% 0}.cs-hero{padding:24px 20px 0}.cs-meta{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:40px}.cs-sheet{border-radius:36px 36px 0 0;margin-top:-40px}.cs-wrap{padding:72px 20px 88px}.cs-sec{padding-bottom:80px}.cs-p{font-size:17px}.steps,.feats{grid-template-columns:minmax(0,1fr)}.mods{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.mod{padding:14px}.mod b{font-size:15px}.stat{display:flex;align-items:baseline;gap:14px;padding:20px 22px}.stat b{font-size:28px;margin:0;min-width:104px;flex:none}.goal{padding:26px 22px;grid-template-columns:1fr}.goal p{font-size:18px}.next{padding:36px 26px;border-radius:26px}.learn li{font-size:17px;padding:18px}.ad-col img{width:88%}.gal{gap:14px}}
+  
+  .cs-title em{white-space:normal}
+  .cs-duo.sl .mob{width:52%;right:-2%;bottom:-2%}
+  .cs-cover.devices{height:clamp(320px,30vw,440px)}
+  .cs-cover.devices .cv-c{width:clamp(320px,44vw,600px);bottom:-120px;animation:cvfloat 7s ease-in-out infinite}
+  .cs-cover.devices .cv-l,.cs-cover.devices .cv-r{width:clamp(220px,28vw,380px);bottom:-40px}
+  .cs-cover.devices .cv-l{translate:-118% 0;rotate:-7deg}.cs-cover.devices .cv-r{translate:18% 0;rotate:7deg}
+  .cs-meta.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .who .card{display:flex;flex-direction:column;gap:10px}
+  .who .dev{align-self:flex-start;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#8040FF;background:#EDE6FF;border-radius:999px;padding:6px 10px}
+  .who h3{margin:0;font-family:'Yeseva One',Georgia,serif;font-weight:400;font-size:26px}
+  .who p{margin:0;font-size:15px;line-height:1.65;color:#3F3873}
+  .chal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .chal .card{display:flex;flex-direction:column;gap:10px}
+  .chal .n{font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:32px;line-height:1;color:#8040FF}
+  .chal h3{margin:0;font-size:18px;font-weight:600}
+  .chal p{margin:0;font-size:15px;line-height:1.6;color:#3F3873}
+  .steps.six{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .ia{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .ia .card{padding:24px}
+  .ia h3{margin:0 0 4px;font-family:'Yeseva One',Georgia,serif;font-weight:400;font-size:24px}
+  .ia .dev{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8040FF;font-weight:600}
+  .ia dl{margin:16px 0 0}
+  .ia dt{font-size:15px;font-weight:600;color:#0C0A29;margin:14px 0 6px;display:flex;align-items:center;gap:8px}
+  .ia dd{margin:0 0 0 18px;padding:3px 0 3px 12px;border-left:2px solid #E4DEFA;font-size:14px;color:#5B5490}
+  .jor{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;counter-reset:jr}
+  .jor li{background:#FFFFFF;border:1px solid #E4DEFA;border-radius:20px;padding:22px}
+  .jor small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#8040FF;font-weight:600;margin-bottom:8px}
+  .jor b{display:block;font-size:17px;margin-bottom:6px}
+  .jor span{font-size:14px;line-height:1.55;color:#5B5490}
+  .duo2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+  .duo2 figure{margin:0;border-radius:24px;background:linear-gradient(160deg,#E7E0FF,#F7F4FF);padding:18px 10px 6px;overflow:hidden}
+  .duo2 img{display:block;width:100%;height:auto}
+  .duo2 figcaption{padding:4px 14px 16px;font-size:15px;line-height:1.55;color:#3F3873}
+  .duo2 figcaption b{display:block;color:#0C0A29;font-size:17px;margin-bottom:4px}
+  .split{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:center;margin-top:28px}
+  .split .pic{border-radius:24px;background:linear-gradient(160deg,#E7E0FF,#F7F4FF);padding:16px 6px 4px}
+  .split .pic img{display:block;width:100%;height:auto}
+  .hls{display:grid;gap:12px}
+  .hls .card{padding:20px 22px}
+  .hls b{display:flex;align-items:center;gap:8px;font-size:17px;margin-bottom:6px}
+  .hls span{font-size:15px;line-height:1.55;color:#3F3873}
+  .uxd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+  .uxd .card{padding:0;overflow:hidden}
+  .uxd img{display:block;width:100%;height:auto;background:#F4F3F8;border-bottom:1px solid #ECE6FF}
+  .uxd div{padding:22px 24px 24px}
+  .uxd b{display:block;font-size:18px;margin-bottom:8px}
+  .uxd p{margin:0;font-size:15px;line-height:1.6;color:#3F3873}
+  .ab{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .ab figure{margin:0;background:#FFFFFF;border:1px solid #E4DEFA;border-radius:22px;overflow:hidden}
+  .ab figure.win{border:2px solid #8040FF;box-shadow:0 24px 50px -30px rgba(128,64,255,0.6)}
+  .ab img{display:block;width:100%;height:auto;background:linear-gradient(160deg,#EFEAFF,#F9F7FF)}
+  .ab figcaption{padding:18px 20px 22px;font-size:15px;line-height:1.55;color:#3F3873}
+  .ab figcaption b{display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:#0C0A29;font-size:16px;margin-bottom:6px}
+  .ab .tag{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 8px;border-radius:999px;background:#EDE6FF;color:#5B5490}
+  .ab .win .tag{background:#90FFC3;color:#0C0A29}
+  .mods.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .ctx{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+  .ctx .card{padding:22px}
+  .ctx img{display:block;width:100%;height:auto;margin-bottom:12px}
+  .ctx b{display:block;font-size:17px;margin-bottom:6px}
+  .ctx span{font-size:15px;line-height:1.55;color:#3F3873}
+  .deliv{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .deliv li{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;background:#FFFFFF;border:1px solid #E4DEFA;border-radius:20px;padding:20px 22px;font-size:16px;line-height:1.55;color:#3F3873}
+  .deliv b{display:block;color:#0C0A29;margin-bottom:2px}
+  @media (max-width: 1080px){.steps.six{grid-template-columns:repeat(2,minmax(0,1fr))}.mods.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width: 760px){.who,.chal,.ia,.jor,.duo2,.split,.uxd,.ab,.ctx,.deliv{grid-template-columns:minmax(0,1fr)}.cs-meta.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width: 600px){.steps.six{grid-template-columns:minmax(0,1fr)}.cs-cover.devices{height:260px}.cs-cover.devices .cv-c{width:300px;bottom:-90px}.cs-cover.devices .cv-l,.cs-cover.devices .cv-r{width:170px;bottom:-20px}}
+  
+  </style>
+</head>
+<body>
+<div id="topo" style="background: #0C0A29; color: #E6FFFA; font-family: Inter, system-ui, sans-serif; min-height: 100vh">
+<header class="topbar">
+<nav aria-label="Principal" class="glassbar" style="max-width: 1240px; margin: 0 auto; padding: 10px 12px 10px 24px; box-sizing: border-box">
+<a href="index.html" aria-label="Stefanne Carla — início" style="display: inline-flex; align-items: center; min-height: 44px; justify-self: start"><img src="assets/img/logo-completo-verde.svg" alt="Stefanne Carla" style="height: 40px; width: auto; display: block"></a>
+<div class="nav-links" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 6px"><a class="nav-a" href="index.html#projetos" style="color: #E6FFFA; text-decoration: none; font-size: 14px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; padding: 12px 12px">Projetos</a><a class="nav-a" href="index.html#sobre" style="color: #E6FFFA; text-decoration: none; font-size: 14px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; padding: 12px 12px">Sobre</a><a class="nav-a" href="index.html#skills" style="color: #E6FFFA; text-decoration: none; font-size: 14px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; padding: 12px 12px">Skills</a><a class="nav-a" href="index.html#contato" style="color: #E6FFFA; text-decoration: none; font-size: 14px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; padding: 12px 12px">Contato</a></div>
+<div class="nav-right" style="display: flex; align-items: center; justify-content: flex-end; gap: 8px; justify-self: end">
+<span class="nav-status" style="display: inline-flex; align-items: center; gap: 7px; font-size: 12px; color: #E6FFFA; border: 1px solid rgba(230,255,250,0.16); background: rgba(255,255,255,0.05); border-radius: 999px; padding: 7px 11px; white-space: nowrap"><span class="pulse" aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #90FFC3; display: inline-block"></span>Aberta a oportunidades</span>
+<button type="button" class="lang" aria-label="Idioma: português. Versão em inglês em breve" title="English version coming soon" style="display: inline-flex; align-items: center; gap: 6px; background: transparent; border: 0; color: #D4CFF5; font-family: inherit; font-size: 14px; font-weight: 500; padding: 10px 8px; min-height: 44px; cursor: pointer"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"></path></svg>PT</button>
+<a class="btn btn-cv" href="assets/curriculo-stefanne-carla.pdf" download="Curriculo-Stefanne-Carla.pdf" style="display: inline-flex; align-items: center; gap: 8px; background: #90FFC3; color: #0C0A29; text-decoration: none; font-weight: 600; font-size: 14px; padding: 10px 16px; border-radius: 999px; min-height: 44px; box-sizing: border-box">Currículo
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"></path></svg></a>
+</div>
+</nav>
+</header>
+<div class="hero-bg" data-sky style="--px: 0; --py: 0; padding-bottom: 90px">
+<div class="aura" aria-hidden="true"><div class="mesh"></div><svg class="grain" width="100%" height="100%" preserveAspectRatio="none"><filter id="grainF"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"></feTurbulence><feColorMatrix type="saturate" values="0"></feColorMatrix></filter><rect width="100%" height="100%" filter="url(#grainF)"></rect></svg><div class="shade"></div></div>
+<section class="cs-hero">
+<a class="cs-back" href="index.html#projetos"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg>Voltar aos projetos</a>
+<div class="cs-top">
+<div>
+<p class="twinkle" style="margin: 0 0 18px; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #90FFC3; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" style="flex: none"><path fill="#90FFC3" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" style="flex: none"><path fill="#90FFC3" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" style="flex: none"><path fill="#90FFC3" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>UX/UI case · plataforma web</p>
+<h1 class="cs-title">Smart Lab<em>prática técnica guiada</em></h1>
+<p style="margin: 28px 0 0; max-width: 640px; font-size: 19px; line-height: 1.65; color: #D4CFF5">Uma plataforma web que conecta a oficina ao aprendizado: os laboratórios de usinagem do SENAI ganham sensores, e cada prática vira um passo a passo digital alimentado por dados reais de operação.</p>
+</div>
+<div class="cs-duo sl" role="img" aria-label="Smart Lab no desktop, com o mapa do laboratório do docente, e no tablet, com o passo a passo do estudante">
+<img class="web" src="assets/img/projetos/sl/sl-supervisao.webp" alt="">
+<img class="mob" src="assets/img/projetos/sl/sl-tablet-passo-a.webp" alt="">
+</div>
+</div>
+<dl class="cs-meta four"><div><dt>Cliente</dt><dd>SENAI</dd></div><div><dt>Meu papel</dt><dd>UX/UI Designer</dd></div><div><dt>Plataformas</dt><dd>Web responsivo: tablet para o estudante, desktop para docente e administrador</dd></div><div><dt>Ferramentas</dt><dd>Figma</dd></div></dl>
+</section>
+<div class="cs-cover devices" role="img" aria-label="Três telas do Smart Lab: passo a passo no tablet, desempenho da turma e criação de SOTAP no desktop">
+<img class="cv cv-l" src="assets/img/projetos/sl/sl-tablet-passo-d.webp" alt="">
+<img class="cv cv-r" src="assets/img/projetos/sl/sl-admin-criar.webp" alt="">
+<img class="cv cv-c" src="assets/img/projetos/sl/sl-desempenho.webp" alt="">
+</div>
+</div>
+<main class="cs-sheet">
+<div class="sheet-star" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" style="flex: none"><path fill="#90FFC3" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg></div>
+<div class="cs-wrap">
+<nav class="toc" aria-label="Seções do case" data-toc><p>Neste case</p><a href="#resumo"><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Resumo</a><a href="#contexto"><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Contexto</a><a href="#desafio"><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Desafio</a><a href="#metodo"><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Processo</a><a href="#solucao"><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Solução</a><a href="#validacao"><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Validação</a><a href="#papel"><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Meu papel</a></nav>
+<div>
+
+<section id="resumo" class="cs-sec">
+<p class="cs-eyebrow"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>00 · Resumo</p>
+<h2 class="cs-h2">Em poucas linhas</h2>
+<div class="card tldr">
+<div><h3>O desafio</h3><p>Levar a lógica de uma oficina, com barulho, máquinas, EPIs e muitos estudantes ao mesmo tempo, para uma experiência digital que ajude a prática, e não atrapalhe.</p></div>
+<div><h3>O que eu fiz</h3><p>Desenhei a plataforma para três perfis, do entendimento das regras da oficina ao handoff, com testes de usabilidade e um teste A/B no caminho.</p></div>
+<div><h3>A entrega</h3><p>Estudante guiado passo a passo no tablet, docente vendo o laboratório inteiro em uma tela e administrador controlando as práticas do rascunho à publicação.</p></div>
+</div>
+<div class="stats"><div class="card stat"><b>3</b><span>perfis: estudante, docente e administrador</span></div><div class="card stat"><b>2</b><span>contextos de uso: tablet na bancada e desktop</span></div><div class="card stat"><b>3</b><span>versões do mapa do laboratório comparadas no teste A/B</span></div></div>
+</section>
+
+<section id="contexto" class="cs-sec">
+<p class="cs-eyebrow"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>01 · Contexto</p>
+<h2 class="cs-h2">Conectar a oficina ao aprendizado</h2>
+<p class="cs-p">O Smart Lab é uma plataforma web de prática técnica para os <strong>laboratórios de usinagem do SENAI</strong>. Tornos e fresas recebem sensores, e cada exercício prático, chamado de <strong>SOTAP</strong> (Sistema Operacional de Tarefas Práticas), vira um passo a passo digital alimentado por dados reais de operação.</p>
+<p class="cs-p">A mesma plataforma é usada em contextos diferentes: <span class="hl">o estudante acessa pelo tablet na bancada</span>, e o docente e o administrador, pelo computador.</p>
+<div class="who"><div class="card"><span class="dev">Web · Tablet</span><h3>Estudante</h3><p>Executa a prática ao lado da máquina: segue o passo a passo e consulta desenho técnico, central de dúvidas e calculadora sem sair da bancada.</p></div><div class="card"><span class="dev">Web · Desktop</span><h3>Docente</h3><p>Supervisiona o laboratório em tempo real, identifica erros e alertas por máquina e analisa o desempenho da turma em cada SOTAP.</p></div><div class="card"><span class="dev">Web · Desktop</span><h3>Administrador</h3><p>Cria, aprova e publica SOTAPs, organiza turmas e mantém a central de ajuda, os tipos de máquina e os sensores.</p></div></div>
+<div class="goal"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" style="flex: none"><path fill="#90FFC3" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><div><small>Objetivo</small><p>Transformar a prática de oficina em dados que ensinam, guiando o estudante passo a passo e dando ao docente visão em tempo real de cada máquina e de toda a turma.</p></div></div>
+</section>
+
+<section id="desafio" class="cs-sec">
+<p class="cs-eyebrow"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>02 · Desafio</p>
+<h2 class="cs-h2">Uma oficina não é um escritório</h2>
+<p class="cs-p">O desafio era levar a lógica de uma oficina para o digital sem atrapalhar quem está com a mão na máquina. Três problemas guiaram o projeto:</p>
+<div class="chal"><div class="card"><span class="n">01</span><h3>Prática sem registro</h3><p>O desempenho na máquina dependia só da observação do docente, sem histórico do que aconteceu em cada etapa e passo.</p></div><div class="card"><span class="n">02</span><h3>Um docente, várias máquinas</h3><p>Acompanhar tornos e fresas ao mesmo tempo, sem saber rapidamente onde há erro, alerta ou máquina parada.</p></div><div class="card"><span class="n">03</span><h3>Conteúdo difícil de manter</h3><p>Criar e atualizar práticas, etapas, EPIs e desenhos técnicos pedia um fluxo claro de rascunho, aprovação e publicação.</p></div></div>
+</section>
+
+<section id="metodo" class="cs-sec">
+<p class="cs-eyebrow"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>03 · Processo</p>
+<h2 class="cs-h2">Como o projeto foi construído</h2>
+<p class="cs-p">Do entendimento das regras da oficina até a entrega para o desenvolvimento, cada etapa foi validada com o time e com os perfis que usam a plataforma.</p>
+<div class="steps six"><div class="step"><span class="n">1</span><b>Entendimento</b><span>Alinhamento com gestão de projeto, tech lead e analistas para mapear requisitos, perfis de acesso e regras das SOTAPs.</span></div><div class="step"><span class="n">2</span><b>Arquitetura</b><span>Organização do conteúdo por perfil e por dispositivo: estudante no tablet, docente e administrador no desktop.</span></div><div class="step"><span class="n">3</span><b>Prototipação</b><span>Fluxos completos em alta fidelidade, do acesso à plataforma até a conclusão de cada etapa.</span></div><div class="step"><span class="n">4</span><b>Testes de usabilidade</b><span>Protótipos navegáveis testados nos fluxos de estudante e de docente para encontrar pontos de atrito.</span></div><div class="step"><span class="n">5</span><b>Teste A/B</b><span>Duas formas de ler o mapa do laboratório comparadas antes de definir a versão final.</span></div><div class="step"><span class="n">6</span><b>Handoff</b><span>Documentação do projeto e instruções no Dev Mode para apoiar o time de desenvolvimento.</span></div></div>
+<div class="dec">
+<div class="dec-k"><span>arquitetura da informação</span></div>
+<h3 class="cs-h3">O que cada perfil encontra</h3>
+<p class="cs-p">A navegação foi organizada a partir da tarefa principal de cada perfil, deixando o que é usado durante a prática sempre a um toque de distância.</p>
+<div class="ia"><div class="card"><h3>Estudante</h3><span class="dev">Web · Tablet</span><dl><dt><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Prática técnica</dt><dd>Disponíveis</dd><dd>Finalizadas</dd><dt><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Execução da SOTAP</dt><dd>Etapas e passo a passo</dd><dd>Desenho técnico</dd><dd>Central de dúvidas</dd><dd>Calculadora</dd><dt><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Resultados</dt><dd>Resultados do passo</dd><dd>Pontos de atenção</dd><dd>Conquistas</dd></dl></div><div class="card"><h3>Docente</h3><span class="dev">Web · Desktop</span><dl><dt><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Painel do docente</dt><dd>Supervisão de prática</dd><dd>Progresso de prática</dd><dt><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Supervisão do laboratório</dt><dd>Mapa de máquinas</dd><dd>Central de ocorrências</dd><dd>Histórico de máquina</dd><dd>Gabarito</dd><dt><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Desempenho por SOTAP</dt><dd>Desempenho por etapa e passo</dd><dd>Erros frequentes</dd><dd>Apoio prioritário</dd><dd>Plano de ação com I.A.</dd></dl></div><div class="card"><h3>Administrador</h3><span class="dev">Web · Desktop</span><dl><dt><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Gestão de SOTAPs</dt><dd>Visão geral</dd><dd>Rascunhos</dd><dd>Arquivados</dd><dd>Criar SOTAP</dd><dt><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Gestão de ajuda</dt><dd>Dúvidas, erros comuns e EPIs</dd><dt><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Acadêmico</dt><dd>Turmas e participantes</dd><dt><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Máquinas e sensores</dt><dd>Tipos de máquina e valores esperados</dd><dt><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Configurações</dt><dd>Usuários e convites</dd></dl></div></div>
+</div>
+<div class="dec">
+<div class="dec-k"><span>jornada do estudante</span></div>
+<h3 class="cs-h3">Da bancada à etapa concluída</h3>
+<p class="cs-p">O fluxo acompanha o que acontece na oficina: escolher a prática, garantir a segurança, executar cada passo e registrar o resultado.</p>
+<ol class="jor"><li><small>Passo 01</small><b>Acessa a plataforma</b><span>Login direto no tablet da bancada, com e-mail ou CPF.</span></li><li><small>Passo 02</small><b>Escolhe a prática</b><span>Lista de SOTAPs com status, progresso e filtro por máquina.</span></li><li><small>Passo 03</small><b>Confirma os EPIs</b><span>Um carrossel apresenta os EPIs exigidos na prática, e o início só é liberado depois da confirmação de uso.</span></li><li><small>Passo 04</small><b>Executa o passo a passo</b><span>Instrução, ferramentas e desenho técnico de cada passo, com apoio na lateral.</span></li><li><small>Passo 05</small><b>Registra os resultados</b><span>Ao fim de cada passo, o estudante informa as medidas obtidas na peça.</span></li><li><small>Passo 06</small><b>Conclui a etapa</b><span>Com todos os passos concluídos no stepper, o estudante finaliza a etapa e segue para a próxima.</span></li></ol>
+</div>
+</section>
+
+<section id="solucao" class="cs-sec">
+<p class="cs-eyebrow"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>04 · Solução</p>
+<h2 class="cs-h2">As principais decisões</h2>
+<p class="cs-p">Cada decisão partiu do contexto da oficina: estudante em pé, de EPI, alternando entre a tela e a peça, e docente acompanhando várias máquinas ao mesmo tempo.</p>
+
+<div class="dec">
+<div class="dec-k"><span>decisão 01</span></div>
+<h3 class="cs-h3">Prática guiada ao lado da máquina</h3>
+<p class="cs-p">Pela versão web no tablet fixado junto ao torno, o estudante segue a SOTAP etapa por etapa, sem precisar sair da bancada para consultar materiais.</p>
+<div class="duo2">
+<figure><img src="assets/img/projetos/sl/sl-tablet-passo-a.webp" alt="Tablet com o passo A da etapa de preparação, desenho técnico e ferramentas" loading="lazy"><figcaption><b>Passo a passo guiado</b>Cada passo traz o desenho técnico, as ferramentas e a instrução. Desenho técnico, central de dúvidas e calculadora ficam sempre à mão na lateral.</figcaption></figure>
+<figure><img src="assets/img/projetos/sl/sl-tablet-passo-d.webp" alt="Tablet com o último passo da etapa e o stepper com os passos concluídos" loading="lazy"><figcaption><b>Progresso sempre visível</b>O stepper marca os passos concluídos e a etapa é finalizada com confirmação, sem perder o contexto da máquina em uso.</figcaption></figure>
+</div>
+</div>
+
+<div class="dec">
+<div class="dec-k"><span>decisão 02</span></div>
+<h3 class="cs-h3">O laboratório inteiro em uma tela</h3>
+<p class="cs-p">O docente acompanha todas as máquinas ao mesmo tempo e enxerga primeiro o que precisa de atenção.</p>
+<div class="split"><div class="pic"><img src="assets/img/projetos/sl/sl-supervisao.webp" alt="Supervisão do laboratório: contadores de status e mapa com os cards das máquinas" loading="lazy"></div><div class="hls"><div class="card"><b><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Status em destaque</b><span>Contadores de máquinas em andamento, em alerta, com erro e inativas no topo da tela.</span></div><div class="card"><b><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Mapa do laboratório</b><span>Cada card mostra a máquina, quem está operando e o estado atual, com cores de alerta e erro.</span></div><div class="card"><b><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Central de ocorrências</b><span>Painel lateral com o histórico do que aconteceu em cada máquina, sem sair da supervisão.</span></div></div></div>
+<h3 class="cs-h3" style="margin-top: 48px; font-size: 26px">Desempenho por SOTAP e plano de ação com I.A.</h3>
+<p class="cs-p">A turma aparece por etapa e passo, com erros frequentes e dispersão de acurácia × velocidade. A partir disso, o docente gera um <span class="hl">plano de ação com atividades sugeridas</span> para cada etapa crítica.</p>
+<figure class="shot light"><img src="assets/img/projetos/sl/sl-desempenho.webp" alt="Desempenho da turma por etapa e passo, erros frequentes, apoio prioritário e gráfico de dispersão" loading="lazy"></figure>
+</div>
+
+<div class="dec">
+<div class="dec-k"><span>decisão 03</span></div>
+<h3 class="cs-h3">Pensado para a bancada</h3>
+<p class="cs-p">Quatro decisões de UX nasceram direto das regras e do ritmo da oficina.</p>
+<div class="uxd"><div class="card"><img src="assets/img/projetos/sl/sl-dec-epi.webp" alt="Tela: Segurança antes de tudo" loading="lazy"><div><b>Segurança antes de tudo</b><p>Antes de começar, o estudante vê cada EPI exigido, com imagem e descrição, e só libera o início depois de confirmar que está usando todos. A regra de segurança fica explícita no fluxo.</p></div></div><div class="card"><img src="assets/img/projetos/sl/sl-dec-confirma.webp" alt="Tela: Confirmação antes de avançar" loading="lazy"><div><b>Confirmação antes de avançar</b><p>O estudante escolhe entre finalizar o passo ou apenas visualizar o próximo, evitando registros acidentais durante a prática.</p></div></div><div class="card"><img src="assets/img/projetos/sl/sl-dec-cor.webp" alt="Tela: Prioridade pela cor" loading="lazy"><div><b>Prioridade pela cor</b><p>Na supervisão, cada máquina mostra seu estado com cor e ícone (em andamento, alerta, erro ou inativa), para o docente ver primeiro onde precisa agir.</p></div></div><div class="card"><img src="assets/img/projetos/sl/sl-dec-apoio.webp" alt="Tela: Apoio sempre à mão" loading="lazy"><div><b>Apoio sempre à mão</b><p>Desenho técnico, central de dúvidas e calculadora ficam em abas laterais recolhíveis, sem tirar o estudante da etapa em execução.</p></div></div></div>
+</div>
+
+<div class="dec">
+<div class="dec-k"><span>decisão 04</span></div>
+<h3 class="cs-h3">Práticas sob controle</h3>
+<p class="cs-p">A área administrativa organiza todo o conteúdo que chega ao laboratório, do rascunho à publicação.</p>
+<div class="duo2">
+<figure><img src="assets/img/projetos/sl/sl-admin-gestao.webp" alt="Gestão de SOTAPs com busca, filtros e status" loading="lazy"><figcaption><b>Gestão de SOTAPs</b>Visão geral com busca e filtros por tipo de máquina, versão, data e status: rascunho, pendente, publicado ou em uso.</figcaption></figure>
+<figure><img src="assets/img/projetos/sl/sl-admin-criar.webp" alt="Criação de SOTAP por etapas" loading="lazy"><figcaption><b>Criação por etapas</b>A SOTAP é montada etapa a etapa, com imagem geral, central de ajuda e passo a passo, e segue para aprovação antes de chegar aos estudantes.</figcaption></figure>
+</div>
+<div class="mods four"><div class="mod"><b><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Acadêmico</b><span>Turmas, participantes e vínculo de SOTAPs</span></div><div class="mod"><b><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Gestão de ajuda</b><span>Dúvidas, erros comuns, configurações e EPIs</span></div><div class="mod"><b><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Máquinas e sensores</b><span>Tipos de máquina e valores esperados</span></div><div class="mod"><b><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Configurações</b><span>Usuários e convites de acesso</span></div></div>
+</div>
+
+<div class="dec">
+<div class="dec-k"><span>decisão 05</span></div>
+<h3 class="cs-h3">Uma plataforma, dois contextos</h3>
+<p class="cs-p">A mesma aplicação web se adapta à bancada e à mesa do docente.</p>
+<div class="ctx">
+<div class="card"><img src="assets/img/projetos/sl/sl-tablet-passo-a.webp" alt="" loading="lazy"><b>Tablet · estudante na bancada</b><span>Telas com alvos de toque maiores e foco na etapa em execução.</span></div>
+<div class="card"><img src="assets/img/projetos/sl/sl-supervisao.webp" alt="" loading="lazy"><b>Desktop · docente e administrador</b><span>Mais densidade de informação para supervisionar a turma e gerir o conteúdo.</span></div>
+</div>
+</div>
+</section>
+
+<section id="validacao" class="cs-sec">
+<p class="cs-eyebrow"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>05 · Validação</p>
+<h2 class="cs-h2">Testar antes de entregar</h2>
+<p class="cs-p">Os fluxos de estudante e docente viraram protótipos navegáveis e passaram por <strong>testes de usabilidade</strong>. Na supervisão do laboratório, comparamos duas formas de ler os cards antes de chegar à versão final.</p>
+<div class="ab"><figure class=""><img src="assets/img/projetos/sl/sl-ab-a.webp" alt="Versão A: Por estudantes" loading="lazy"><figcaption><b><span class="tag">Versão A</span>Por estudantes</b>Cards destacam quem está em cada máquina, com os avatares do grupo.</figcaption></figure><figure class=""><img src="assets/img/projetos/sl/sl-ab-b.webp" alt="Versão B: Por dados da máquina" loading="lazy"><figcaption><b><span class="tag">Versão B</span>Por dados da máquina</b>Cards trazem RPM, velocidade de corte, alertas e tempo de uso.</figcaption></figure><figure class="win"><img src="assets/img/projetos/sl/sl-ab-final.webp" alt="Versão final: Visão de máquinas" loading="lazy"><figcaption><b><span class="tag">Versão final</span>Visão de máquinas</b>Os cards ficam sobre a planta do laboratório, com toggle para alternar a visão.</figcaption></figure></div>
+</section>
+
+<section id="papel" class="cs-sec">
+<p class="cs-eyebrow"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>06 · Meu papel</p>
+<h2 class="cs-h2">O que eu fiz no projeto</h2>
+<p class="cs-p">Fui a <strong>UX/UI Designer</strong> da plataforma: mapeei requisitos, perfis e regras das SOTAPs com gestão de projeto, tech lead e analistas, organizei a arquitetura por perfil e dispositivo, prototipei os fluxos em alta fidelidade, conduzi os testes de usabilidade e o teste A/B e documentei o handoff no Dev Mode.</p>
+<ul class="deliv"><li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><span><b>Três perfis em uma plataforma</b>Estudante no tablet da bancada, docente e administrador no desktop, com a navegação organizada pela tarefa principal de cada um.</span></li><li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><span><b>Fluxos testados antes da entrega</b>Protótipos navegáveis de estudante e docente passaram por testes de usabilidade.</span></li><li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><span><b>Mapa do laboratório validado</b>Duas leituras dos cards comparadas em teste A/B antes de chegar à versão final.</span></li><li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><span><b>Handoff documentado</b>Documentação do projeto e instruções no Dev Mode para o time de desenvolvimento.</span></li></ul>
+
+<a class="next" href="case-espaco-do-estudante.html" style="margin-top: 72px"><div class="aura" aria-hidden="true"><div class="mesh"></div><svg class="grain" width="100%" height="100%" preserveAspectRatio="none"><filter id="grainF"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"></feTurbulence><feColorMatrix type="saturate" values="0"></feColorMatrix></filter><rect width="100%" height="100%" filter="url(#grainF)"></rect></svg><div class="shade"></div></div>
+<small>Próximo case</small>
+<strong>Espaço do Estudante</strong>
+<span>Acompanhei o redesign do Espaço do Estudante desde o início.</span>
+<span class="go">Ler o case <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+</a>
+<a class="allp" href="index.html#projetos"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg>Ver todos os projetos</a>
+</section>
+
+</div>
+</div>
+</main>
+<footer style="background: #0C0A29; border-top: 1px solid #2A2560">
+<div style="max-width: 1200px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; font-size: 14px; color: #A9A3DA">
+<p style="margin: 0">© 2026 Stefanne Carla · São Luís (MA), Brasil</p>
+<p style="margin: 0; display: flex; align-items: center; gap: 16px"><a href="mailto:stefannecdesign@gmail.com" style="color: #90FFC3; text-decoration: none">stefannecdesign@gmail.com</a><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#90FFC3" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg></p>
+</div>
+</footer>
+</div>
+<script>
+(function () {
+  function top() { window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); }
+  top();
+  window.addEventListener('load', top);
+  window.addEventListener('pageshow', function (e) { if (e.persisted) top(); });
+})();
+</script>
+<script>
+(function () {
+  var hero = document.querySelector('[data-sky]');
+  if (!hero || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  hero.addEventListener('mousemove', function (e) {
+    var r = hero.getBoundingClientRect();
+    hero.style.setProperty('--px', ((e.clientX - r.left) / r.width - 0.5) * 2);
+    hero.style.setProperty('--py', ((e.clientY - r.top) / r.height - 0.5) * 2);
+  });
+  hero.addEventListener('mouseleave', function () {
+    hero.style.setProperty('--px', 0);
+    hero.style.setProperty('--py', 0);
+  });
+})();
+(function () {
+  var box = document.querySelector('[data-cursor]');
+  if (!box) return;
+  box.addEventListener('mousemove', function (e) {
+    var r = box.getBoundingClientRect();
+    box.style.setProperty('--cx', (e.clientX - r.left) + 'px');
+    box.style.setProperty('--cy', (e.clientY - r.top) + 'px');
+    box.classList.toggle('on', !!e.target.closest('a.row'));
+  });
+  box.addEventListener('mouseleave', function () { box.classList.remove('on'); });
+})();
+</script>
+<script>
+(function () {
+  var toc = document.querySelector('[data-toc]');
+  if (!toc || !('IntersectionObserver' in window)) return;
+  var links = {};
+  toc.querySelectorAll('a[href^="#"]').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  function set(id) {
+    if (id === current) return;
+    current = id;
+    Object.keys(links).forEach(function (k) { links[k].classList.toggle('on', k === id); });
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) set(e.target.id); });
+  }, { rootMargin: '-35% 0px -60% 0px' });
+  Object.keys(links).forEach(function (id) { var s = document.getElementById(id); if (s) io.observe(s); });
+  set(Object.keys(links)[0]);
+})();
+</script>
+</body>
+</html>
