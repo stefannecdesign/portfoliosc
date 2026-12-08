@@ -283,6 +283,9 @@
   .pains li:first-child{grid-column:span 2;border-left-color:#0C0A29;background:#0C0A29;color:#E6FFFA}
   .pains li:first-child span{color:#90FFC3}
   .pains b{font-size:16px;font-weight:600}.pains span{font-size:14px;color:#5B5490}
+  .quotes.one{grid-template-columns:minmax(0,1fr)}
+  .next-pains{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:24px;font-size:15px;color:#3F3873}
+  .next-pains b{color:#0C0A29;font-weight:600;margin-right:4px}
   .learn{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:12px}
   .learn li{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;background:#FFFFFF;border:1px solid #E4DEFA;border-radius:20px;padding:20px 24px;font-size:19px;line-height:1.45}
   .next{position:relative;overflow:hidden;display:block;border-radius:32px;padding:56px;text-decoration:none;color:#E6FFFA;background:#0C0A29;margin-top:24px}
@@ -448,37 +451,18 @@
 <section id="resultado" class="cs-sec">
 <p class="cs-eyebrow"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>06 · Resultado</p>
 <h2 class="cs-h2">O que os usuários disseram</h2>
-<p class="cs-p">Na <strong>Pesquisa de Satisfação EE 2026</strong>, feita dentro do app com PostHog entre setembro e outubro de 2026, ouvimos <span class="hl">7.814 pessoas em cerca de 2 semanas</span>: 4.753 estudantes, 1.061 responsáveis e 2.001 responsáveis que usam a Agenda Digital.</p>
+<p class="cs-p wide">Pesquisa de Satisfação 2026, dentro do app com PostHog: <span class="hl">7.814 respostas em cerca de 2 semanas</span>.</p>
 <div class="verdict">
-<div><small>Sobre o redesign</small><p>“Você concorda que o novo visual e as mudanças do aplicativo melhoraram a sua experiência?”</p></div>
-<div class="vnum"><b>81,6%</b><span>concordam (notas 4 e 5)</span><span class="vsub">média 4,28 de 5</span></div>
+<div><small>Sobre o redesign</small><p>“O novo visual e as mudanças melhoraram a sua experiência?”</p></div>
+<div class="vnum"><b>81,6%</b><span>concordam · média 4,28 de 5</span></div>
 </div>
-<h3 class="cs-h3" style="margin-top: 48px">NPS</h3>
 <div class="nps">
-<div class="card"><small>Estudantes</small><b>+44</b><span class="up"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"></path></svg>+29,41% em relação a 2025</span><span>A maioria recomenda o Espaço do Estudante, rumo à zona de excelência (+50 a +70).</span></div>
-<div class="card"><small>Responsáveis</small><b>+52,9</b><span class="up"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"></path></svg>+29,02% em relação a 2025</span><span>Na zona de excelência, acima de +50, com 63,8% de promotores.</span></div>
-<div class="card"><small>Agenda Digital</small><b>+48,4</b><span>Público engajado e fiel, às portas da zona de excelência.</span></div>
+<div class="card"><small>Estudantes</small><b>+44</b><span class="up"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"></path></svg>+29,41% vs 2025</span><span>NPS · satisfação 4,18/5</span></div>
+<div class="card"><small>Responsáveis</small><b>+52,9</b><span class="up"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"></path></svg>+29,02% vs 2025</span><span>NPS na zona de excelência · satisfação 4,27/5</span></div>
+<div class="card"><small>Agenda Digital</small><b>+48,4</b><span>NPS · satisfação 4,27/5</span></div>
 </div>
-<h3 class="cs-h3" style="margin-top: 48px">Satisfação (CSAT)</h3>
-<p class="cs-p" style="font-size: 16px">“Como você avaliaria a sua experiência utilizando o Espaço do Estudante?”</p>
-<div class="csat">
-<div><b>Estudantes</b><span class="sc">4,18<i>/5</i></span><span class="bar"><i style="width: 78%"></i></span><span>78% deram nota 4 ou 5 · <em class="upt">+5,30% vs 2025</em></span></div>
-<div><b>Responsáveis</b><span class="sc">4,27<i>/5</i></span><span class="bar"><i style="width: 81.5%"></i></span><span>81,5% deram nota 4 ou 5 · estável vs 2025</span></div>
-<div><b>Agenda Digital</b><span class="sc">4,27<i>/5</i></span><span class="bar"><i style="width: 84.1%"></i></span><span>84,1% deram nota 4 ou 5</span></div>
-</div>
-<div class="quotes">
-<blockquote>“Esse meio de comunicação entre o estudante e a entidade ficou muito bom, facilita muito no convívio do estudante.”</blockquote>
-<blockquote>“Gosto muito do aplicativo e super recomendo.”</blockquote>
-</div>
-<h3 class="cs-h3" style="margin-top: 56px">O que a pesquisa mostrou para a próxima fase</h3>
-<p class="cs-p">Os comentários abertos também apontaram onde o produto ainda precisa evoluir. A maior parte das dores é técnica e de dados, e virou insumo para o time priorizar as próximas entregas.</p>
-<ul class="pains">
-<li><b>Instabilidade e lentidão</b><span>~30% dos relatos · tema mais citado</span></li>
-<li><b>Erros em dados acadêmicos</b><span>25 a 50% dos relatos</span></li>
-<li><b>Falhas de login e acesso</b><span>25 a 50% dos relatos</span></li>
-<li><b>Notificações e comunicação</b><span>10 a 25% dos relatos</span></li>
-<li><b>Engajamento dos professores</b><span>10 a 25% dos relatos</span></li>
-</ul>
+<div class="quotes one"><blockquote>“Esse meio de comunicação entre o estudante e a entidade ficou muito bom, facilita muito no convívio do estudante.”</blockquote></div>
+<div class="next-pains"><b>Próximos passos apontados pela pesquisa:</b><span class="chip">Instabilidade e lentidão · mais citado</span><span class="chip">Erros em dados acadêmicos</span><span class="chip">Login e acesso</span><span class="chip">Notificações</span><span class="chip">Engajamento dos professores</span></div>
 <h3 class="cs-h3" style="margin-top: 56px">O que eu aprendi</h3>
 <ul class="learn"><li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><span>Um design system com temas reduz o custo de atender públicos muito diferentes.</span></li><li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" style="flex: none"><path fill="#90FFC3" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><span>Dados de uso ajudam a priorizar o que importa.</span></li><li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><span>Medir depois de lançar é parte do design.</span></li></ul>
 
