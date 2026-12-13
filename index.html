@@ -152,6 +152,10 @@
   .r-media{padding:0 14px}
   }
   @media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}.mesh{translate:-50% -50% !important}}
+  .more-doodle .dd-squiggle{stroke-dasharray:120;stroke-dashoffset:0;animation:ddDraw 2.6s ease-in-out infinite}
+  .more-doodle .dd-pencil{transform-origin:150px 64px;animation:ddPencil 2.6s ease-in-out infinite}
+  @keyframes ddDraw{0%{stroke-dashoffset:120}55%,100%{stroke-dashoffset:0}}
+  @keyframes ddPencil{0%{transform:translate(-58px,2px)}55%{transform:translate(0,0)}100%{transform:translate(0,0)}}
   </style>
 </head>
 <body>
@@ -246,7 +250,23 @@
 </div>
 </a>
 </div>
-<p style="margin: 56px 0 0; text-align: center; font-size: 16px; color: #3F3873">Mais projetos, como o site do Fabrique, a identidade do CPHNAMA e o Eduflex, no <a href="https://www.behance.net/stefannecarla" target="_blank" rel="noopener" style="color: #8040FF; font-weight: 600">meu Behance ↗</a></p>
+<div class="more-doodle" aria-hidden="true" style="display: flex; justify-content: center; margin: 72px 0 0">
+<svg width="260" height="112" viewBox="0 0 260 112" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path class="dd-line" d="M14 70 L40 68" stroke="#C7BEF0" stroke-width="5"></path>
+<path class="dd-line" d="M22 92 L46 82" stroke="#C7BEF0" stroke-width="5"></path>
+<path class="dd-line" d="M56 98 L64 88" stroke="#C7BEF0" stroke-width="5"></path>
+<path d="M226 26 Q230 40 242 42" stroke="#C7BEF0" stroke-width="4"></path>
+<path class="dd-squiggle" d="M88 66 C94 54 100 54 104 62 C108 72 114 74 118 64 C122 54 128 54 132 62 C135 68 140 70 146 66" stroke="#8040FF" stroke-width="3.5"></path>
+<g class="dd-pencil">
+<path d="M150 64 L156 46 L190 12 L200 22 L166 56 Z" fill="#90FFC3" stroke="#0C0A29" stroke-width="3"></path>
+<path d="M150 64 L156 46 L166 56 Z" fill="#FFFFFF" stroke="#0C0A29" stroke-width="3"></path>
+<path d="M183 19 L193 29" stroke="#0C0A29" stroke-width="3"></path>
+<path d="M150 64 L153 57 L157 61 Z" fill="#0C0A29"></path>
+</g>
+<path d="M214 78 C214 84 218 88 224 88 C218 88 214 92 214 98 C214 92 210 88 204 88 C210 88 214 84 214 78 Z" fill="#8040FF"></path>
+</svg>
+</div>
+<p style="margin: 12px 0 0; text-align: center; font-size: 16px; color: #3F3873">Mais projetos, como o site do Fabrique, a identidade do CPHNAMA e o Eduflex, no <a href="https://www.behance.net/stefannecarla" target="_blank" rel="noopener" style="color: #8040FF; font-weight: 600">meu Behance ↗</a></p>
 </section>
 <section id="processo" style="background: #E6FFFA">
 <div class="reveal" style="max-width: 1200px; margin: 0 auto; padding: 104px 32px">
