@@ -182,46 +182,22 @@
   .ai-foot{max-width:760px;margin:48px auto 0;text-align:center;text-wrap:balance;font-family:'Caveat',cursive;font-size:clamp(24px,2.6vw,32px);line-height:1.2;color:#0C0A29}
   @media (max-width: 600px){.ai-aside{font-size:24px}.ai-note{font-size:20px}}
   .ai-foot svg{display:inline-block;vertical-align:2px;margin-right:8px}
-  .cst{position:relative}
-  .cst-r{position:absolute;opacity:0;pointer-events:none}
-  .cst-map{position:relative;height:180px;margin:0 0 8px}
-  .cst-path{position:absolute;inset:0;width:100%;height:100%}
-  .cst-node{position:absolute;width:44px;height:44px;transform:translate(-50%,-50%);cursor:pointer}
-  .cst-dot{position:absolute;left:50%;top:50%;width:22px;height:22px;border-radius:50%;background:#FFFFFF;border:2px solid #8040FF;transform:translate(-50%,-50%);transition:transform .4s,opacity .3s}
-  .cst-guide{position:absolute;left:12.5%;top:72%;width:46px;height:46px;transform:translate(-50%,-50%);transition:left .8s cubic-bezier(.6,0,.2,1),top .8s cubic-bezier(.6,0,.2,1);pointer-events:none;filter:drop-shadow(0 6px 14px rgba(128,64,255,0.45))}
-  .cst-guide svg{display:block;width:100%;height:100%;animation:cstSpin 9s linear infinite}
-  @keyframes cstSpin{to{transform:rotate(360deg)}}
-  .cst-dust{position:absolute;width:5px;height:5px;border-radius:50%;background:#8040FF;opacity:.35}
-  .cst-dust.d1{left:24%;top:16%}.cst-dust.d2{left:50%;top:88%}.cst-dust.d3{left:76%;top:10%}.cst-dust.d4{left:96%;top:70%}.cst-dust.d5{left:4%;top:30%;width:3px;height:3px}
-  :where(#cst-1:checked) ~ .cst-map .cst-guide,.cst:has(.c1:hover) .cst-map .cst-guide{left:12.5%;top:72%}
-  #cst-1:checked ~ .cst-map .n1 .cst-dot{transform:translate(-50%,-50%) scale(0);opacity:0}
-  #cst-1:checked ~ .cst-cols .c1{border-color:#8040FF;box-shadow:0 24px 50px -30px rgba(128,64,255,0.55);transform:translateY(-6px)}
-  #cst-1:focus-visible ~ .cst-cols .c1{outline:2px solid #8040FF;outline-offset:4px}
-  :where(#cst-2:checked) ~ .cst-map .cst-guide,.cst:has(.c2:hover) .cst-map .cst-guide{left:37.5%;top:30%}
-  #cst-2:checked ~ .cst-map .n2 .cst-dot{transform:translate(-50%,-50%) scale(0);opacity:0}
-  #cst-2:checked ~ .cst-cols .c2{border-color:#8040FF;box-shadow:0 24px 50px -30px rgba(128,64,255,0.55);transform:translateY(-6px)}
-  #cst-2:focus-visible ~ .cst-cols .c2{outline:2px solid #8040FF;outline-offset:4px}
-  :where(#cst-3:checked) ~ .cst-map .cst-guide,.cst:has(.c3:hover) .cst-map .cst-guide{left:62.5%;top:64%}
-  #cst-3:checked ~ .cst-map .n3 .cst-dot{transform:translate(-50%,-50%) scale(0);opacity:0}
-  #cst-3:checked ~ .cst-cols .c3{border-color:#8040FF;box-shadow:0 24px 50px -30px rgba(128,64,255,0.55);transform:translateY(-6px)}
-  #cst-3:focus-visible ~ .cst-cols .c3{outline:2px solid #8040FF;outline-offset:4px}
-  :where(#cst-4:checked) ~ .cst-map .cst-guide,.cst:has(.c4:hover) .cst-map .cst-guide{left:87.5%;top:22%}
-  #cst-4:checked ~ .cst-map .n4 .cst-dot{transform:translate(-50%,-50%) scale(0);opacity:0}
-  #cst-4:checked ~ .cst-cols .c4{border-color:#8040FF;box-shadow:0 24px 50px -30px rgba(128,64,255,0.55);transform:translateY(-6px)}
-  #cst-4:focus-visible ~ .cst-cols .c4{outline:2px solid #8040FF;outline-offset:4px}
-  .cst-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-  .cst-col{display:flex;flex-direction:column;gap:12px;background:#FFFFFF;border:1.5px solid #D9D2F7;border-radius:24px;padding:24px 22px 22px;cursor:pointer;transition:transform .35s,border-color .3s,box-shadow .35s}
-  .cst-col:hover{border-color:#8040FF;transform:translateY(-6px)}
-  .cst-h{display:flex;align-items:baseline;gap:10px;font-family:'Yeseva One',Georgia,serif;font-size:26px;line-height:1;color:#0C0A29}
-  .cst-h b{font-family:'Caveat',cursive;font-weight:600;font-size:46px;line-height:.7;color:#8040FF}
-  .cst-d{font-size:15px;line-height:1.6;color:#3F3873}
-  .cst-chips{display:flex;flex-wrap:wrap;gap:6px}
-  .cst-chips i{font-style:normal;font-size:13px;color:#0C0A29;background:#E6FFFA;border-radius:999px;padding:6px 11px}
-  .cst-ai2{margin-top:auto;display:block;background:#0C0A29;color:#E6FFFA;border-radius:16px;padding:14px 16px;font-size:14px;line-height:1.5}
-  .cst-ai2-k{display:flex;align-items:center;gap:6px;margin-bottom:4px;font-family:'Caveat',cursive;font-size:22px;line-height:1;color:#90FFC3}
-  @media (max-width: 1000px){.cst-cols{grid-template-columns:repeat(2,minmax(0,1fr))}.cst-map{display:none}}
-  @media (max-width: 600px){.cst-cols{grid-template-columns:minmax(0,1fr)}}
-  @media (prefers-reduced-motion: reduce){.cst-guide,.cst-guide svg,.cst-col{transition:none;animation:none}}
+  .pl-rows{list-style:none;margin:0;padding:0;border-top:1px solid rgba(12,10,41,0.14)}
+  .pl-row{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center;padding:30px 8px;border-bottom:1px solid rgba(12,10,41,0.14);transition:background .35s}
+  .pl-row:hover{background:rgba(128,64,255,0.06)}
+  .pl-name{display:flex;align-items:baseline;gap:16px}
+  .pl-num{font-size:13px;color:#6A639E;font-variant-numeric:tabular-nums}
+  .pl-name h3{margin:0;font-family:'Yeseva One',Georgia,serif;font-weight:400;font-size:clamp(48px,6vw,80px);line-height:1;color:var(--c);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+  .pl-row:hover .pl-name h3{transform:translateX(10px)}
+  .pl-d{margin:0;font-size:16px;line-height:1.6;color:#3F3873}
+  .pl-ai{margin:12px 0 0;display:flex;gap:8px;align-items:flex-start;font-family:'Caveat',cursive;font-size:22px;line-height:1.2;color:#6530D9}
+  .pl-ai svg{margin-top:5px}
+  .pl-ai b{font-weight:700}
+  .pl-pills{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px}
+  .pl-pills li{font-size:14px;color:#0C0A29;border:1px solid rgba(12,10,41,0.3);border-radius:999px;padding:7px 14px;background:rgba(255,255,255,0.5)}
+  @media (max-width: 900px){.pl-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pl-pills{grid-column:span 2;justify-content:flex-start}}
+  @media (max-width: 600px){.pl-row{grid-template-columns:minmax(0,1fr);gap:14px;padding:24px 0}.pl-pills{grid-column:auto}}
+  @media (prefers-reduced-motion: reduce){.pl-row,.pl-name h3{transition:none}}
   </style>
 </head>
 <body>
@@ -317,23 +293,8 @@
 </a>
 </div>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0 2px; margin: 72px 0 0">
-<p style="margin: 0; text-align: center; font-family: 'Caveat', cursive; font-weight: 600; font-size: clamp(40px, 5vw, 56px); line-height: 1.1; color: #0C0A29">Mais trabalhos em breve</p>
-<div class="more-doodle" aria-hidden="true" style="display: flex; justify-content: center; margin-left: -10px; transform: translateY(10px)">
-<svg width="200" height="86" viewBox="0 0 260 112" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path class="dd-line" d="M14 70 L40 68" stroke="#C7BEF0" stroke-width="5"></path>
-<path class="dd-line" d="M22 92 L46 82" stroke="#C7BEF0" stroke-width="5"></path>
-<path class="dd-line" d="M56 98 L64 88" stroke="#C7BEF0" stroke-width="5"></path>
-<path d="M226 26 Q230 40 242 42" stroke="#C7BEF0" stroke-width="4"></path>
-<path class="dd-squiggle" d="M88 66 C94 54 100 54 104 62 C108 72 114 74 118 64 C122 54 128 54 132 62 C135 68 140 70 146 66" stroke="#8040FF" stroke-width="3.5"></path>
-<g class="dd-pencil">
-<path d="M150 64 L156 46 L190 12 L200 22 L166 56 Z" fill="#90FFC3" stroke="#0C0A29" stroke-width="3"></path>
-<path d="M150 64 L156 46 L166 56 Z" fill="#FFFFFF" stroke="#0C0A29" stroke-width="3"></path>
-<path d="M183 19 L193 29" stroke="#0C0A29" stroke-width="3"></path>
-<path d="M150 64 L153 57 L157 61 Z" fill="#0C0A29"></path>
-</g>
-<path d="M214 78 C214 84 218 88 224 88 C218 88 214 92 214 98 C214 92 210 88 204 88 C210 88 214 84 214 78 Z" fill="#8040FF"></path>
-</svg>
-</div>
+<p style="margin: 0; text-align: center; font-family: 'Caveat', cursive; font-weight: 600; font-size: 46px; line-height: 0.7; color: #0C0A29">Mais trabalhos em breve</p>
+
 </div>
 <p style="margin: 12px 0 0; text-align: center; font-size: 16px; color: #3F3873">Outros projetos, como o site do Fabrique, a identidade do CPHNAMA e o Eduflex, no <a href="https://www.behance.net/stefannecarla" target="_blank" rel="noopener" style="color: rgb(128, 64, 255); font-weight: 600">meu Behance ↗</a></p>
 </section>
@@ -341,36 +302,7 @@
 <div class="reveal" style="max-width: 1200px; margin: 0 auto; padding: 104px 32px">
 <p class="twinkle" style="margin: 0 0 12px; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: #8040FF; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Como eu trabalho</p>
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 52px"><h2 style="margin: 0; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 48px; max-width: 760px">Primeiro eu entendo, depois eu desenho<span class="ai-aside">com a IA de parceira de processo<svg aria-hidden="true" viewBox="0 0 220 14" preserveAspectRatio="none" fill="none"><path d="M2 9 C40 3 70 12 110 7 S180 3 218 8" stroke="#90FFC3" stroke-width="5" stroke-linecap="round"></path></svg></span></h2><img class="floaty" src="assets/img/orbita-escura.png" alt="" aria-hidden="true" style="width: 150px; height: auto; opacity: 0.85"></div>
-<div class="cst">
-<input class="cst-r" type="radio" name="cst" id="cst-1" checked aria-label="Etapa 1: Descobrir"><input class="cst-r" type="radio" name="cst" id="cst-2" aria-label="Etapa 2: Definir"><input class="cst-r" type="radio" name="cst" id="cst-3" aria-label="Etapa 3: Desenhar"><input class="cst-r" type="radio" name="cst" id="cst-4" aria-label="Etapa 4: Validar">
-<div class="cst-map" aria-hidden="true">
-<svg class="cst-path" viewBox="0 0 1000 180" preserveAspectRatio="none" fill="none"><path d="M125 130 C220 130 280 54 375 54 S530 115 625 115 S780 40 875 40" stroke="#8040FF" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round" vector-effect="non-scaling-stroke"></path></svg>
-<span class="cst-dust d1"></span><span class="cst-dust d2"></span><span class="cst-dust d3"></span><span class="cst-dust d4"></span><span class="cst-dust d5"></span>
-<label class="cst-node n1" for="cst-1" style="left: 12.5%; top: 72%"><span class="cst-dot"></span></label><label class="cst-node n2" for="cst-2" style="left: 37.5%; top: 30%"><span class="cst-dot"></span></label><label class="cst-node n3" for="cst-3" style="left: 62.5%; top: 64%"><span class="cst-dot"></span></label><label class="cst-node n4" for="cst-4" style="left: 87.5%; top: 22%"><span class="cst-dot"></span></label>
-<span class="cst-guide"><svg aria-hidden="true" width="46" height="46" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg></span>
-</div>
-<div class="cst-cols"><label class="cst-col c1" for="cst-1">
-<span class="cst-h"><b>1</b>Descobrir</span>
-<span class="cst-d">Converso com quem usa e com quem decide para entender o problema real.</span>
-<span class="cst-chips"><i>Entrevistas</i><i>Desk research</i><i>Workshops</i></span>
-<span class="cst-ai2"><span class="cst-ai2-k"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#90FFC3" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>com IA</span>Sintetizo entrevistas e dados de pesquisa mais rápido.</span>
-</label><label class="cst-col c2" for="cst-2">
-<span class="cst-h"><b>2</b>Definir</span>
-<span class="cst-d">Organizo o que aprendi para o time enxergar o mesmo problema.</span>
-<span class="cst-chips"><i>Matriz CSD</i><i>Personas</i><i>Mapas de empatia</i><i>Jornadas</i></span>
-<span class="cst-ai2"><span class="cst-ai2-k"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#90FFC3" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>com IA</span>Agrupo insights e encontro padrões nos dados.</span>
-</label><label class="cst-col c3" for="cst-3">
-<span class="cst-h"><b>3</b>Desenhar</span>
-<span class="cst-d">Transformo o problema em fluxos e telas, dentro do design system.</span>
-<span class="cst-chips"><i>Fluxos</i><i>Sitemaps</i><i>Protótipos no Figma</i><i>Design system</i></span>
-<span class="cst-ai2"><span class="cst-ai2-k"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#90FFC3" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>com IA</span>Exploro mais alternativas na ideação antes de escolher um caminho.</span>
-</label><label class="cst-col c4" for="cst-4">
-<span class="cst-h"><b>4</b>Validar</span>
-<span class="cst-d">Coloco na mão de quem usa e ajusto antes de virar código.</span>
-<span class="cst-chips"><i>Testes de usabilidade</i><i>Avaliação heurística</i></span>
-<span class="cst-ai2"><span class="cst-ai2-k"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#90FFC3" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>com IA</span>Analiso os resultados dos testes e acelero os ajustes.</span>
-</label></div>
-</div>
+<ol class="pl-rows"><li class="pl-row" style="--c: #8040FF"><div class="pl-name"><span class="pl-num">01</span><h3>Descobrir</h3></div><div class="pl-mid"><p class="pl-d">Converso com quem usa e com quem decide para entender o problema real.</p><p class="pl-ai"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><span><b>com IA:</b> sintetizo entrevistas e dados de pesquisa mais rápido.</span></p></div><ul class="pl-pills"><li>Entrevistas</li><li>Desk research</li><li>Workshops</li></ul></li><li class="pl-row" style="--c: #0C0A29"><div class="pl-name"><span class="pl-num">02</span><h3>Definir</h3></div><div class="pl-mid"><p class="pl-d">Organizo o que aprendi para o time enxergar o mesmo problema.</p><p class="pl-ai"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><span><b>com IA:</b> agrupo insights e encontro padrões nos dados.</span></p></div><ul class="pl-pills"><li>Matriz CSD</li><li>Personas</li><li>Mapas de empatia</li><li>Jornadas</li></ul></li><li class="pl-row" style="--c: #6530D9"><div class="pl-name"><span class="pl-num">03</span><h3>Desenhar</h3></div><div class="pl-mid"><p class="pl-d">Transformo o problema em fluxos e telas, dentro do design system.</p><p class="pl-ai"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><span><b>com IA:</b> exploro mais alternativas na ideação antes de escolher um caminho.</span></p></div><ul class="pl-pills"><li>Fluxos</li><li>Sitemaps</li><li>Protótipos no Figma</li><li>Design system</li></ul></li><li class="pl-row" style="--c: #0C0A29"><div class="pl-name"><span class="pl-num">04</span><h3>Validar</h3></div><div class="pl-mid"><p class="pl-d">Coloco na mão de quem usa e ajusto antes de virar código.</p><p class="pl-ai"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><span><b>com IA:</b> analiso os resultados dos testes e acelero os ajustes.</span></p></div><ul class="pl-pills"><li>Testes de usabilidade</li><li>Avaliação heurística</li></ul></li></ol>
 <p class="ai-foot"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>A IA acelera o que é repetitivo. As decisões continuam sendo minhas, junto com quem usa o produto.</p>
 </div>
 </section>
