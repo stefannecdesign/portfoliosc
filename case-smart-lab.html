@@ -283,6 +283,22 @@
   .pains li:first-child{grid-column:span 2;border-left-color:#0C0A29;background:#0C0A29;color:#E6FFFA}
   .pains li:first-child span{color:#90FFC3}
   .pains b{font-size:16px;font-weight:600}.pains span{font-size:14px;color:#5B5490}
+  .quotes.one{grid-template-columns:minmax(0,1fr)}
+  .next-pains{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:24px;font-size:15px;color:#3F3873}
+  .next-pains b{color:#0C0A29;font-weight:600;margin-right:4px}
+  .rolep{margin-top:28px;background:#FFFFFF;border:1px solid #E4DEFA;border-radius:28px;overflow:hidden}
+  .rolep-lead{margin:0;padding:28px 40px 26px;font-family:'Yeseva One',Georgia,serif;font-size:clamp(18px,1.7vw,21px);line-height:1.5;color:#0C0A29;max-width:none;background:linear-gradient(160deg,#EFE9FF 0%,#FFFFFF 70%);border-bottom:1px solid #ECE6FF}
+  .rolep-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}
+  .rolep-grid>div{padding:28px 40px 32px}
+  .rolep-grid>div+div{border-left:1px solid #ECE6FF}
+  .rolep h3{margin:0 0 16px;font-size:15px;font-weight:600;color:#8040FF}
+  .team{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+  .team li{font-size:15px;color:#0C0A29;background:#F4F1FF;border-radius:999px;padding:8px 14px}
+  .rolep-note{margin:16px 0 0;font-size:15px;line-height:1.6;color:#5B5490}
+  .fought{margin:0;display:grid;gap:18px}
+  .fought dt{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:600;color:#0C0A29;margin-bottom:4px}
+  .fought dd{margin:0 0 0 26px;font-size:15px;line-height:1.6;color:#3F3873}
+  @media (max-width: 760px){.rolep-grid{grid-template-columns:minmax(0,1fr)}.rolep-grid>div+div{border-left:0;border-top:1px solid #ECE6FF}.rolep-lead,.rolep-grid>div{padding-left:24px;padding-right:24px}}
   .learn{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:12px}
   .learn li{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;background:#FFFFFF;border:1px solid #E4DEFA;border-radius:20px;padding:20px 24px;font-size:19px;line-height:1.45}
   .next{position:relative;overflow:hidden;display:block;border-radius:32px;padding:56px;text-decoration:none;color:#E6FFFA;background:#0C0A29;margin-top:24px}
@@ -527,10 +543,10 @@
 <p class="cs-p">Fui a <strong>UX/UI Designer</strong> da plataforma: mapeei requisitos, perfis e regras das SOTAPs com gestão de projeto, tech lead e analistas, organizei a arquitetura por perfil e dispositivo, prototipei os fluxos em alta fidelidade, conduzi os testes de usabilidade e o teste A/B e documentei o handoff no Dev Mode.</p>
 <ul class="deliv"><li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><span><b>Três perfis em uma plataforma</b>Estudante no tablet da bancada, docente e administrador no desktop, com a navegação organizada pela tarefa principal de cada um.</span></li><li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><span><b>Fluxos testados antes da entrega</b>Protótipos navegáveis de estudante e docente passaram por testes de usabilidade.</span></li><li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><span><b>Mapa do laboratório validado</b>Duas leituras dos cards comparadas em teste A/B antes de chegar à versão final.</span></li><li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><span><b>Handoff documentado</b>Documentação do projeto e instruções no Dev Mode para o time de desenvolvimento.</span></li></ul>
 
-<a class="next" href="case-espaco-do-estudante.html" style="margin-top: 72px"><div class="aura" aria-hidden="true"><div class="mesh"></div><svg class="grain" width="100%" height="100%" preserveAspectRatio="none"><filter id="grainF"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"></feTurbulence><feColorMatrix type="saturate" values="0"></feColorMatrix></filter><rect width="100%" height="100%" filter="url(#grainF)"></rect></svg><div class="shade"></div></div>
+<a class="next" href="case-reino.html" style="margin-top: 72px"><div class="aura" aria-hidden="true"><div class="mesh"></div><svg class="grain" width="100%" height="100%" preserveAspectRatio="none"><filter id="grainF"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"></feTurbulence><feColorMatrix type="saturate" values="0"></feColorMatrix></filter><rect width="100%" height="100%" filter="url(#grainF)"></rect></svg><div class="shade"></div></div>
 <small>Próximo case</small>
-<strong>Espaço do Estudante</strong>
-<span>Acompanhei o redesign do Espaço do Estudante desde o início.</span>
+<strong>Reino</strong>
+<span>Desenhei do zero um app de gestão para igrejas.</span>
 <span class="go">Ler o case <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
 </a>
 <a class="allp" href="index.html#projetos"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg>Ver todos os projetos</a>
