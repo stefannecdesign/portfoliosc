@@ -12,3 +12,4 @@ python3 gen/build.py <pasta com os .dc.html do canvas>
 - **Imagem nova no canvas** (`/_blob/<id>`): salvar o arquivo em `assets/img/` e adicionar o par em `gen/blobs.json`; o build avisa qual falta.
 - `gen/parts/*.head` e `*.tail`: as metatags e os scripts finais de cada página, que não existem no canvas.
 - O botão PT do canvas vira o seletor PT / EN no site; o currículo em EN é `assets/curriculo-stefanne-carla-en.pdf`.
+- **SEO** (`gen/seo.py`, roda no fim do build): URL canônica, links PT/EN absolutos com `x-default`, Open Graph e Twitter com endereços absolutos, dados estruturados (schema.org: Person, WebSite, ProfilePage, CollectionPage e CreativeWork nos cases), `sitemap.xml` e `robots.txt`. Os títulos e as descrições ficam em `gen/parts/*.head` (com a tradução em `gen/i18n/en.json`). Se o site mudar de domínio, trocar só `SITE` em `gen/seo.py`.

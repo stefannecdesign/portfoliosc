@@ -47,6 +47,8 @@ def main(canvas_dir):
     if en.exists():
         import translate
         translate.build_en(built, json.loads(en.read_text()), ROOT / 'en')
+    import seo
+    seo.run(ROOT)
     print('ok:', ', '.join(built))
 
 if __name__ == '__main__':
