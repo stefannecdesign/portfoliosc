@@ -6,7 +6,7 @@ Missing segments stop the build and are listed, so new canvas text never ships u
 """
 import re, json, html, pathlib
 
-EN_PAGES = ['index.html', 'case-espaco-do-estudante.html', 'case-smart-lab.html', 'case-reino.html']
+EN_PAGES = ['index.html', 'case-espaco-do-estudante.html', 'case-smart-lab.html', 'case-reino.html', 'case-emserh.html']
 ATTRS = ('alt', 'aria-label', 'title', 'placeholder')
 SKIP_BLOCKS = re.compile(r'(?s)(<(style|script)\b[^>]*>.*?</\2>|<!--.*?-->)')
 TEXT = re.compile(r'>([^<]+)<')
