@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Case Reino — Stefanne Carla</title>
+  <meta name="description" content="Como desenhei do zero um app de gestão para igrejas: arquitetura, marca e telas.">
+  <meta name="theme-color" content="#0C0A29">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Case Reino — Stefanne Carla">
+  <meta property="og:description" content="Como desenhei do zero um app de gestão para igrejas: arquitetura, marca e telas.">
+  <meta property="og:image" content="assets/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/img/carimbo-roxo.svg">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <script>
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  </script>
+  

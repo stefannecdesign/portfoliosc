@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stefanne Carla — Product Designer</title>
+  <meta name="description" content="Product Designer rooted in UX Research. I turn research and data into clear digital products.">
+  <meta name="theme-color" content="#0C0A29">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Stefanne Carla — Product Designer">
+  <meta property="og:description" content="Product Designer rooted in UX Research. I turn research and data into clear digital products.">
+  <meta property="og:image" content="../assets/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/carimbo-roxo.svg">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <script>
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  </script>
+  <link rel="alternate" hreflang="pt-BR" href="../index.html">
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&amp;family=Caveat:wght@500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+  html{scroll-behavior:smooth;scroll-padding-top:104px}
+  body{margin:0;background:#0C0A29;overflow-x:hidden}
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+  a{color:#90FFC3}a:hover{color:#C8FFE1}
+  .hero-bg{position:relative;overflow:hidden;background:#0C0A29}
+  .topbar{position:sticky;top:0;z-index:50;padding:14px 20px 0}
+  .glassbar{border-radius:24px;background:linear-gradient(135deg,rgba(64,48,140,0.42),rgba(12,10,41,0.62));-webkit-backdrop-filter:blur(12px) saturate(150%);backdrop-filter:blur(12px) saturate(150%);border:1px solid rgba(230,255,250,0.14);box-shadow:inset 0 1px 0 rgba(255,255,255,0.14),inset 0 -1px 0 rgba(0,0,0,0.25),0 14px 40px -16px rgba(12,10,41,0.7)}
+  .lang:hover{color:#90FFC3 !important}
+  .glassbar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px}
+  @media (max-width: 1100px){.nav-status{display:none !important}}
+  @media (max-width: 760px){.glassbar{grid-template-columns:auto auto;row-gap:4px;padding:8px 10px 6px 16px !important}.nav-links{grid-column:1 / -1;grid-row:2;justify-content:space-between !important;gap:0 !important}.nav-a{font-size:12px !important;padding:10px 6px !important}.topbar{padding:10px 12px 0}}
+  .hero-bg{margin-top:-96px;padding-top:96px}
+  .nav-a{position:relative}
+  .nav-a::after{content:"";position:absolute;left:12px;right:12px;bottom:6px;height:2px;border-radius:2px;background:#90FFC3;transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+  .nav-a:hover{color:#E6FFFA !important}.nav-a:hover::after{transform:scaleX(1)}
+  .btn{position:relative;overflow:hidden;transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s,background-color .3s,border-color .3s,color .3s}
+  .btn svg{transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+  .btn:active{transform:scale(0.96) !important}
+  .btn-p:hover,.btn-cv:hover{transform:translateY(-3px);box-shadow:0 12px 28px -10px rgba(144,255,195,0.75)}
+  .btn-p::after,.btn-cv::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,0.6) 50%,transparent 70%);transform:translateX(-130%);transition:transform .7s ease}
+  .btn-p:hover::after,.btn-cv:hover::after{transform:translateX(130%)}
+  .btn-p:hover svg{transform:translate(3px,-3px)}
+  .btn-cv:hover svg{animation:nudge .6s ease-in-out infinite}
+  @keyframes nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}
+  .btn-s:hover{transform:translateY(-3px);border-color:#90FFC3 !important;background:rgba(144,255,195,0.12) !important;box-shadow:0 10px 24px -12px rgba(144,255,195,0.5)}
+  .glowy{animation:glowy 3s ease-in-out infinite}
+  @keyframes glowy{0%,100%{box-shadow:0 0 0 0 rgba(144,255,195,0)}50%{box-shadow:0 0 0 8px rgba(144,255,195,0.14)}}
+  .glowy:hover{animation:none}
+  .hero-bg>header,.hero-bg>section{position:relative;z-index:1}
+  .aura{position:absolute;inset:0;pointer-events:none;overflow:hidden;background:#0C0A29;border-radius:inherit;contain:strict;transform:translateZ(0)}
+  .mesh{position:absolute;left:50%;top:50%;width:max(150vw,1500px);aspect-ratio:1 / 1;translate:calc(-50% + var(--px,0) * 22px) calc(-50% + var(--py,0) * 16px);will-change:transform,translate;backface-visibility:hidden;border-radius:50%;background:conic-gradient(from 0deg,#0C0A29 0%,#8040FF 14%,#90FFC3 28%,#B89BFF 40%,#0C0A29 54%,#8040FF 68%,#90FFC3 82%,#0C0A29 100%);filter:blur(80px);opacity:0.8;animation:meshspin 32s linear infinite;transition:translate 1.2s cubic-bezier(.2,.8,.2,1)}
+  @keyframes meshspin{to{transform:rotate(360deg)}}
+  .grain{position:absolute;inset:0;opacity:0.18;mix-blend-mode:overlay}
+  .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,10,41,0.42) 0%,rgba(12,10,41,0.5) 100%)}
+  .fade{position:absolute;left:0;right:0;bottom:0;height:240px;background:linear-gradient(180deg,rgba(128,64,255,0) 0%,rgba(150,110,255,0.35) 35%,rgba(210,195,255,0.8) 70%,#F7F4FF 100%)}
+  .contact-card>*:not(.aura){position:relative;z-index:1}
+  .contact-card>.ct-stamp{position:absolute;z-index:1;top:56px;right:64px;width:176px;height:176px;transform:rotate(-10deg);animation:ctFloat 6s ease-in-out infinite;pointer-events:none}
+  .contact-card>.ct-orbit{position:absolute;z-index:1;right:-30px;bottom:-40px;width:360px;height:auto;opacity:.5;pointer-events:none}
+  @keyframes ctFloat{0%,100%{transform:rotate(-10deg) translateY(0)}50%{transform:rotate(-4deg) translateY(-8px)}}
+  @media (max-width: 760px){.contact-card>.ct-stamp{top:22px;right:18px;width:78px;height:78px}.contact-card>.ct-orbit{width:220px;right:-50px;bottom:-50px;opacity:.35}}
+  @media (prefers-reduced-motion: reduce){.contact-card>.ct-stamp{animation:none}}
+  .rows{position:relative;display:flex;flex-direction:column;gap:24px}
+  .phones{position:relative;height:560px}
+  .ph-real{position:absolute;width:38%;padding:7px;border-radius:30px;background:#0C0A29;border:1px solid #2A2560;filter:drop-shadow(0 26px 34px rgba(12,10,41,0.35))}
+  .ph-real img{display:block;width:100%;aspect-ratio:375 / 812;object-fit:cover;object-position:top;border-radius:24px}
+  .ph-front{left:16%;top:0;z-index:2}
+  .ph-back{left:47%;top:40px;transform:rotate(8deg)}
+  @media (max-width: 860px){.phones{height:auto;aspect-ratio:1 / 1.02}}
+  .row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,0.9fr);align-items:center;gap:64px;padding:40px 8px;border-top:1px solid #E1DAFA}
+  .row-rev .r-media{order:2}
+  .r-text{display:flex;flex-direction:column;gap:14px}
+  .r-tilt{position:relative;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+  .row:hover .r-tilt{transform:rotate(0deg) scale(1.03) !important}
+  .ml{position:relative;filter:drop-shadow(0 30px 40px rgba(12,10,41,0.25))}
+  .ml-screen{background:#0C0A29;border-radius:16px 16px 4px 4px;padding:12px 12px 14px;border:1px solid #2A2560;position:relative}
+  .ml-cam{position:absolute;top:4px;left:50%;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:#2A2560}
+  .ml-view{aspect-ratio:16 / 10;border-radius:6px;background:linear-gradient(135deg,#EEE8FF,#E3FFF2);display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .ml-base{height:14px;margin:0 -7%;border-radius:0 0 20px 20px;background:linear-gradient(180deg,#E4DEFA,#BDB2EC)}
+  .mp{position:absolute;right:-5%;bottom:-10%;width:26%;padding:6px;border-radius:24px;background:#0C0A29;border:1px solid #2A2560;filter:drop-shadow(0 20px 30px rgba(12,10,41,0.35))}
+  .mp-view{aspect-ratio:9 / 19;border-radius:18px;overflow:hidden;background:linear-gradient(160deg,#E3FFF2,#EEE8FF);display:flex;align-items:center;justify-content:center;font-size:11px}
+  .mp-view span{font-size:11px !important;padding:6px !important}
+  .cur{position:absolute;left:0;top:0;display:flex;align-items:flex-start;gap:2px;pointer-events:none;z-index:5;transform:translate(var(--cx),var(--cy)) scale(0);transform-origin:0 0;transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+  .cur-arrow{flex:none;margin:-11px 0 0 -11px;animation:curtw 1.8s ease-in-out infinite}
+  @keyframes curtw{0%,100%{transform:scale(1) rotate(0deg)}50%{transform:scale(1.15) rotate(45deg)}}
+  .cur-tag{margin-top:8px;margin-left:2px;background:#8040FF;color:#FFFFFF;font-family:Inter,system-ui,sans-serif;font-size:13px;font-weight:600;line-height:1;padding:7px 12px;border-radius:999px;white-space:nowrap;box-shadow:0 6px 16px -6px rgba(128,64,255,0.7)}
+  .rows.on .cur{transform:translate(var(--cx),var(--cy)) scale(1) rotate(0deg)}
+  @media (hover: hover){.rows a.row{cursor:none}}
+  @media (hover: none){.cur{display:none}}
+  @media (max-width: 860px){.row{grid-template-columns:minmax(0,1fr);gap:36px}.row-rev .r-media{order:0}.mp{right:-2%}}
+  .sheet{position:relative;z-index:2;margin-top:-190px;border-radius:56px 56px 0 0;box-shadow:0 -28px 70px -24px rgba(12,10,41,0.75),inset 0 1px 0 rgba(255,255,255,0.9)}
+  .sheet-star{position:absolute;left:50%;top:0;translate:-50% -50%;width:72px;height:72px;border-radius:50%;background:#0C0A29;border:1px solid rgba(144,255,195,0.45);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 10px rgba(144,255,195,0.12),0 12px 30px -10px rgba(12,10,41,0.6);z-index:3}
+  .sheet-star svg{animation:twinkle 3.2s ease-in-out infinite}
+  @supports (animation-timeline: scroll()){
+  .sheet{animation:sheetUp linear both;animation-timeline:scroll(root);animation-range:180px 760px}
+  @keyframes sheetUp{from{translate:0 110px;border-radius:120px 120px 0 0}to{translate:0 0;border-radius:56px 56px 0 0}}
+  .hero-in{animation:heroOut linear both;animation-timeline:scroll(root);animation-range:140px 820px}
+  @keyframes heroOut{to{opacity:0.25;transform:scale(0.94) translateY(60px)}}
+  .sheet-star{animation:starSpin linear both;animation-timeline:scroll(root);animation-range:180px 820px}
+  @keyframes starSpin{from{rotate:-90deg;scale:0.6}to{rotate:0deg;scale:1}}
+  }
+  .contact-bg{background:linear-gradient(90deg,rgba(12,10,41,0.92) 0%,rgba(12,10,41,0.7) 55%,rgba(12,10,41,0.25) 100%),url(../assets/img/moldura-escura.jpg) center/cover no-repeat}
+  .soft-bg{background:linear-gradient(rgba(247,244,255,0.86),rgba(247,244,255,0.86)),url(../assets/img/moldura-clara-sem-linha.jpg) center/cover no-repeat}
+  @keyframes twinkle{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.7)}}
+  @keyframes floaty{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-12px) rotate(3deg)}}
+  @keyframes bob{0%,100%{translate:0 0}50%{translate:0 -8px}}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(144,255,195,.7)}100%{box-shadow:0 0 0 10px rgba(144,255,195,0)}}
+  @keyframes rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+  .twinkle svg{animation:twinkle 2.6s ease-in-out infinite}
+  .twinkle svg:nth-child(2){animation-delay:.4s}.twinkle svg:nth-child(3){animation-delay:.8s}
+  .floaty{animation:floaty 7s ease-in-out infinite}
+  .pulse{animation:pulse 1.8s ease-out infinite}
+  .lift{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+  .lift:hover{transform:translateY(-8px);box-shadow:0 24px 60px -20px rgba(128,64,255,.55)}
+  .tilt{transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+  .tilt:hover{transform:rotate(0deg) scale(1.04) !important}
+  .pill{animation:bob 4s ease-in-out infinite;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+  .pill:hover{transform:rotate(0deg) scale(1.12) !important}
+  .ed{position:relative;min-height:500px;padding-top:24px}
+  .ed h1{position:relative;z-index:1}
+  .ed-l1{display:block;font-size:clamp(64px,11.5vw,172px);line-height:0.95;letter-spacing:0.01em;padding-left:clamp(0px,15vw,220px)}
+  .ed-l2{display:block;font-size:clamp(84px,13.5vw,200px);line-height:0.85;padding-left:clamp(0px,30vw,440px);transform:rotate(-4deg);transform-origin:left center;margin-top:-0.08em}
+  .ed-photo{position:absolute;left:-5px;top:0;width:clamp(150px,15vw,205px);z-index:2}
+  .ed-note{position:absolute;right:0;top:256px;width:228px;z-index:2}
+  .ed-line{position:absolute;right:0;top:501px;width:30%;z-index:0}
+  .ed-intro{position:relative;z-index:1;max-width:400px;margin-top:48px}
+  @media (max-width: 900px){.ed{min-height:0}.ed-photo,.ed-note{position:relative;left:auto;right:auto;top:auto}.ed-photo{width:200px;margin:0 0 24px}.ed-note{margin:28px 0 0 auto}.ed-line{display:none}.ed-l1{padding-left:0;font-size:17vw}.ed-l2{font-size:21vw;padding-left:14vw}}
+  .bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(160px,auto);grid-auto-flow:dense;gap:16px}
+  .s2{grid-column:span 2}.r2{grid-row:span 2}
+  @media (max-width: 900px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width: 560px){.bento{grid-template-columns:minmax(0,1fr)}.s2{grid-column:span 1}}
+  @supports (animation-timeline: view()){.reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 35%}}
+  @media (max-width: 600px){
+  #projetos,#lentes,#contato{padding-left:20px !important;padding-right:20px !important}
+  #projetos{padding-top:72px !important;padding-bottom:64px !important}
+  #processo>div,#sobre>div,#skills>div{padding:64px 20px !important}
+  #lentes{padding-top:64px !important;padding-bottom:72px !important}
+  #contato{padding-top:64px !important;padding-bottom:48px !important}
+  h2{font-size:36px !important;line-height:1.12 !important}
+  .hero-in{padding-left:20px !important;padding-right:20px !important}
+  .hero-in span.tilt{font-size:13px !important;padding:8px 12px !important}
+  .ed-note{width:216px}
+  #processo img{width:96px !important}
+  .soft-bg{background:#F7F4FF !important}
+  .bento{grid-template-columns:repeat(2,minmax(0,1fr)) !important;grid-auto-rows:auto;gap:12px}
+  .bento .s2,.bento .ph-cell{grid-column:span 2}
+  .bento .r2{grid-row:auto}
+  .bento>div{padding:20px !important;border-radius:20px !important}
+  .bento .ph-cell figure{max-width:220px !important}
+  #lentes figure{width:calc(50% - 10px) !important;max-width:180px}
+  #lentes>div:last-child{gap:22px 14px !important}
+  .contact-card{padding:44px 24px !important;min-height:0 !important;border-radius:26px !important}
+  .contact-card a[href^="mailto"]{font-size:16px !important;word-break:normal !important;overflow-wrap:anywhere}
+  .pill{font-size:15px !important;padding:10px 16px !important}
+  .row{padding:28px 0 !important}
+  .r-media{padding:0 14px}
+  }
+  @media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}.mesh{translate:-50% -50% !important}}
+  .more-doodle .dd-squiggle{stroke-dasharray:120;stroke-dashoffset:0;animation:ddDraw 2.6s ease-in-out infinite}
+  .more-doodle .dd-pencil{transform-origin:150px 64px;animation:ddPencil 2.6s ease-in-out infinite}
+  @keyframes ddDraw{0%{stroke-dashoffset:120}55%,100%{stroke-dashoffset:0}}
+  @keyframes ddPencil{0%{transform:translate(-58px,2px)}55%{transform:translate(0,0)}100%{transform:translate(0,0)}}
+  .proc{position:relative}
+  .proc-line{position:absolute;left:4%;top:34px;width:92%;height:44px;z-index:0;pointer-events:none}
+  .proc-steps{position:relative;z-index:1;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+  .proc-steps li{background:#FFFFFF;border:1px solid #D9D2F7;border-radius:24px;padding:24px 24px 28px;box-shadow:0 18px 40px -26px rgba(12,10,41,0.35)}
+  .proc-n{display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:#0C0A29;color:#90FFC3;font-family:'Yeseva One',Georgia,serif;font-size:20px}
+  .proc-steps li:first-child .proc-n{background:#8040FF;color:#FFFFFF}
+  .proc-ai{margin-top:40px;background:#0C0A29;color:#E6FFFA;border-radius:28px;padding:36px 40px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:center}
+  .proc-ai .chips-ai{display:flex;flex-wrap:wrap;gap:10px}
+  .proc-ai .chips-ai span{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(144,255,195,0.4);border-radius:999px;padding:9px 14px;font-size:14px;color:#E6FFFA}
+  @media (max-width: 960px){.proc-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.proc-line{display:none}}
+  @media (max-width: 760px){.proc-ai{grid-template-columns:minmax(0,1fr);padding:28px 24px}}
+  @media (max-width: 520px){.proc-steps{grid-template-columns:minmax(0,1fr)}}
+  .ai-aside{display:table;max-width:100%;position:relative;margin-top:10px;font-family:'Caveat',cursive;font-size:30px;line-height:1.1;color:#8040FF;transform:rotate(-2deg)}
+  .ai-aside svg{position:absolute;left:0;bottom:-6px;width:100%;height:14px;z-index:-1}
+  .proc-n{position:relative;background:none !important;width:64px !important;height:64px !important}
+  .proc-n .proc-star{position:absolute;inset:0;width:100%;height:100%;fill:#0C0A29;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+  .proc-steps li:first-child .proc-n .proc-star{fill:#8040FF}
+  .proc-n b{position:relative;font-weight:400;font-size:16px;color:#90FFC3}
+  .proc-steps li:first-child .proc-n b{color:#FFFFFF}
+  .proc-steps li:hover .proc-star{transform:rotate(45deg) scale(1.06)}
+  .proc-steps li{display:flex;flex-direction:column}
+  .ai-note{margin:20px 0 0 !important;padding-top:16px;border-top:1.5px dashed #C7BEF0;font-family:'Caveat',cursive;font-size:22px;line-height:1.2;color:#5B2FD6;margin-top:auto !important}
+  .ai-tag{display:inline-flex;align-items:center;gap:5px;margin-right:8px;padding:3px 9px 3px 7px;border-radius:999px;background:#0C0A29;color:#90FFC3;font-family:Inter,system-ui,sans-serif;font-size:11px;font-weight:600;letter-spacing:.06em;vertical-align:3px}
+  .ai-foot{max-width:760px;margin:48px auto 0;text-align:center;text-wrap:balance;font-family:'Caveat',cursive;font-size:clamp(24px,2.6vw,32px);line-height:1.2;color:#0C0A29}
+  @media (max-width: 600px){.ai-aside{font-size:24px}.ai-note{font-size:20px}}
+  .ai-foot svg{display:inline-block;vertical-align:2px;margin-right:8px}
+  @media (min-width: 1100px){.proc-title{white-space:nowrap}}
+  .pl-rows{list-style:none;margin:0;padding:0;border-top:1px solid rgba(12,10,41,0.14)}
+  .pl-row{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center;padding:30px 8px;border-bottom:1px solid rgba(12,10,41,0.14);transition:background .35s}
+  .pl-row:hover{background:rgba(128,64,255,0.06)}
+  .pl-name{display:flex;align-items:baseline;gap:16px}
+  .pl-num{font-size:13px;color:#6A639E;font-variant-numeric:tabular-nums}
+  .pl-name h3{margin:0;font-family:'Yeseva One',Georgia,serif;font-weight:400;font-size:clamp(48px,6vw,80px);line-height:1;color:var(--c);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+  .pl-row:hover .pl-name h3{transform:translateX(10px)}
+  .pl-d{margin:0;font-size:16px;line-height:1.6;color:#3F3873}
+  .pl-ai{margin:12px 0 0;display:flex;gap:8px;align-items:flex-start;font-family:'Caveat',cursive;font-size:22px;line-height:1.2;color:#6530D9}
+  .pl-ai svg{margin-top:5px}
+  .pl-ai b{font-weight:700}
+  .pl-pills{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px}
+  .pl-pills li{font-size:14px;color:#0C0A29;border:1px solid rgba(12,10,41,0.3);border-radius:999px;padding:7px 14px;background:rgba(255,255,255,0.5)}
+  @media (max-width: 900px){.pl-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pl-pills{grid-column:span 2;justify-content:flex-start}}
+  @media (max-width: 600px){.pl-row{grid-template-columns:minmax(0,1fr);gap:14px;padding:24px 0}.pl-pills{grid-column:auto}}
+  @media (prefers-reduced-motion: reduce){.pl-row,.pl-name h3{transition:none}}
+    .lang-sw{display:inline-flex;align-items:center;gap:2px;color:#D4CFF5;font-size:14px;font-weight:500;min-height:44px}.lang-sw svg{margin-right:4px}.lang-sw a,.lang-sw span{padding:10px 6px;text-decoration:none;color:#D4CFF5;border-radius:999px}.lang-sw [aria-current]{color:#E6FFFA;font-weight:600}.lang-sw a:hover{color:#90FFC3}@media (max-width: 760px){.lang-sw svg{display:none}.lang-sw a,.lang-sw span{padding:10px 4px}.lang-sw{font-size:13px}}
+  </style>
+</head>
+<body>
+<div id="topo" style="background: #0C0A29; color: #E6FFFA; font-family: Inter, system-ui, sans-serif; min-height: 100vh">
+<header class="topbar">
+<nav aria-label="Main" class="glassbar" style="max-width: 1240px; margin: 0 auto; padding: 10px 12px 10px 24px; box-sizing: border-box">
+<a href="#topo" aria-label="Stefanne Carla — back to top" style="display: inline-flex; align-items: center; min-height: 44px; justify-self: start"><img src="../assets/img/logo-completo-verde.svg" alt="Stefanne Carla" style="height: 40px; width: auto; display: block"></a>
+<div class="nav-links" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 6px"><a class="nav-a" href="#projetos" style="color: #E6FFFA; text-decoration: none; font-size: 14px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; padding: 12px 12px">Projects</a><a class="nav-a" href="#sobre" style="color: #E6FFFA; text-decoration: none; font-size: 14px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; padding: 12px 12px">About</a><a class="nav-a" href="#skills" style="color: #E6FFFA; text-decoration: none; font-size: 14px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; padding: 12px 12px">Skills</a><a class="nav-a" href="#contato" style="color: #E6FFFA; text-decoration: none; font-size: 14px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; padding: 12px 12px">Contact</a></div>
+<div class="nav-right" style="display: flex; align-items: center; justify-content: flex-end; gap: 8px; justify-self: end">
+<span class="nav-status" style="display: inline-flex; align-items: center; gap: 7px; font-size: 12px; color: #E6FFFA; border: 1px solid rgba(230,255,250,0.16); background: rgba(255,255,255,0.05); border-radius: 999px; padding: 7px 11px; white-space: nowrap"><span class="pulse" aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #90FFC3; display: inline-block"></span>Open to opportunities</span>
+<div class="lang-sw" role="group" aria-label="Language"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"></path></svg><a href="../index.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ver em português">PT</a><span aria-hidden="true">/</span><span aria-current="true" lang="en">EN</span></div>
+<a class="btn btn-cv" href="../assets/curriculo-stefanne-carla-en.pdf" download="Resume-Stefanne-Carla.pdf" style="display: inline-flex; align-items: center; gap: 8px; background: #90FFC3; color: #0C0A29; text-decoration: none; font-weight: 600; font-size: 14px; padding: 10px 16px; border-radius: 999px; min-height: 44px; box-sizing: border-box">Resume
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"></path></svg></a>
+</div>
+</nav>
+</header>
+<div class="hero-bg" data-sky style="--px: 0; --py: 0">
+<div class="aura" aria-hidden="true"><div class="mesh"></div><svg class="grain" width="100%" height="100%" preserveAspectRatio="none"><filter id="grainF"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"></feTurbulence><feColorMatrix type="saturate" values="0"></feColorMatrix></filter><rect width="100%" height="100%" filter="url(#grainF)"></rect></svg><div class="shade"></div></div>
+<section id="inicio" class="hero-in" style="max-width: 1200px; margin: 0 auto; padding: 32px 32px 350px">
+<div class="ed">
+<figure class="tilt ed-photo" style="margin: 0; background: #FFFDF3; padding: 11px 11px 6px; box-shadow: 0 24px 50px -20px rgba(0,0,0,0.7); transform: rotate(-6deg); box-sizing: border-box">
+<img src="../assets/img/fotos/stef-perfil.jpg" alt="Stefanne Carla smiling" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover">
+<figcaption style="font-family: 'Caveat', cursive; font-size: 24px; color: #0C0A29; text-align: center; margin-top: 2px; display: flex; align-items: center; justify-content: center; gap: 6px">Hi, I'm Stef! <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg></figcaption>
+</figure>
+<h1 style="margin: 0; font-weight: 400"><span class="ed-l1" style="color: rgb(230, 255, 250); font-weight: 400; font-family: &quot;Yeseva One&quot;, Georgia, serif">PRODUCT</span><span class="ed-l2" style="font-weight: 600; color: rgb(144, 255, 195); font-family: Caveat, cursive">designer</span></h1>
+<aside class="tilt ed-note" aria-label="How I work" style="background: #90FFC3; color: #0C0A29; padding: 16px 18px 18px; box-shadow: 0 24px 50px -22px rgba(0,0,0,0.7); transform: rotate(6deg); box-sizing: border-box">
+<p style="font-family: 'Caveat', cursive; font-size: 24px; margin: 0 0 6px; line-height: 1.1">How I work:</p>
+<ul style="font-family: 'Caveat', cursive; font-size: 24px; line-height: 1.3; margin: 0; padding: 0; list-style: none">
+<li>→ understand before designing</li>
+<li>→ decide with data</li>
+<li>→ simplify for the people using it</li>
+</ul>
+</aside>
+<div class="ed-line" aria-hidden="true" style="top: 525px"><span style="display: block; height: 1px; background: rgba(230,255,250,0.45)"></span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" style="flex: none; position: absolute; right: -7px; top: -7px"><path fill="#90FFC3" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg></div>
+<div class="ed-intro">
+<p style="margin: 0 0 8px; display: flex; align-items: center; gap: 8px; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: #90FFC3"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#90FFC3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>São Luís, Brazil</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.7; letter-spacing: 0.08em; text-transform: uppercase; color: #D4CFF5">I turn research and data into clear digital products. Rooted in UX Research, from discovery to handoff.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px">
+<a class="btn btn-p glowy" href="#projetos" style="display: inline-flex; align-items: center; gap: 8px; background: #90FFC3; color: #0C0A29; text-decoration: none; font-weight: 600; font-size: 15px; padding: 13px 22px; border-radius: 999px; min-height: 44px; box-sizing: border-box">See projects
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H7M17 7V17"></path></svg></a>
+<a class="btn btn-s" href="#contato" style="display: inline-flex; align-items: center; color: #E6FFFA; text-decoration: none; font-weight: 500; font-size: 15px; padding: 13px 22px; border-radius: 999px; border: 1px solid rgba(230,255,250,0.35); min-height: 44px; box-sizing: border-box">Let's talk</a>
+</div>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 36px">
+<span style="font-family: 'Caveat', cursive; font-size: 24px; color: #C3BDEB; margin-right: 6px">I've worked at →</span>
+<span class="tilt" style="display: inline-flex; align-items: center; gap: 8px; background: #E6FFFA; color: #0C0A29; font-size: 15px; font-weight: 500; padding: 10px 16px; border-radius: 12px; box-shadow: 0 8px 20px -10px rgba(0,0,0,0.5); transform: rotate(-3deg)"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>SENAI Soluções Digitais</span><span class="tilt" style="display: inline-flex; align-items: center; gap: 8px; background: #E6FFFA; color: #0C0A29; font-size: 15px; font-weight: 500; padding: 10px 16px; border-radius: 12px; box-shadow: 0 8px 20px -10px rgba(0,0,0,0.5); transform: rotate(2deg)"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>EMSERH</span><span class="tilt" style="display: inline-flex; align-items: center; gap: 8px; background: #E6FFFA; color: #0C0A29; font-size: 15px; font-weight: 500; padding: 10px 16px; border-radius: 12px; box-shadow: 0 8px 20px -10px rgba(0,0,0,0.5); transform: rotate(-1deg)"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>UEMANET</span><span class="tilt" style="display: inline-flex; align-items: center; gap: 8px; background: #E6FFFA; color: #0C0A29; font-size: 15px; font-weight: 500; padding: 10px 16px; border-radius: 12px; box-shadow: 0 8px 20px -10px rgba(0,0,0,0.5); transform: rotate(3deg)"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>LabDesign · UFMA</span><span class="tilt" style="display: inline-flex; align-items: center; gap: 8px; background: #E6FFFA; color: #0C0A29; font-size: 15px; font-weight: 500; padding: 10px 16px; border-radius: 12px; box-shadow: 0 8px 20px -10px rgba(0,0,0,0.5); transform: rotate(-2deg)"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Government of Maranhão</span>
+</div>
+</section>
+</div>
+<div class="sheet" style="background: linear-gradient(180deg, #ECE5FF 0%, #F7F4FF 280px); color: #0C0A29">
+<div class="sheet-star" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" style="flex: none"><path fill="#90FFC3" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg></div>
+<section id="projetos" style="max-width: 1200px; margin: 0 auto; padding: 112px 32px 112px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 40px">
+<div><p class="twinkle" style="margin: 0 0 12px; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: #8040FF; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Selected projects</p>
+<h2 style="margin: 0; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 52px">What I've done</h2></div>
+<p style="margin: 0; max-width: 420px; color: #3F3873; font-size: 16px; line-height: 1.6">Each case covers the problem, the process and the decisions, not just the final screens.</p>
+</div>
+<div class="rows" data-cursor style="--cx: 0px; --cy: 0px">
+<div class="cur" aria-hidden="true"><svg class="cur-arrow" viewBox="0 0 24 24" width="22" height="22"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><span class="cur-tag">View case</span></div>
+<a class="row reveal" href="case-espaco-do-estudante.html" style="text-decoration: none; color: #0C0A29">
+<div class="r-media"><div class="r-tilt" style="transform: rotate(-3deg)"><div class="ml"><div class="ml-screen"><div class="ml-cam"></div><div class="ml-view"><img src="../assets/img/projetos/ee-web.jpg" alt="Espaço do Estudante performance screen on the web" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top"></div></div><div class="ml-base"></div></div><div class="mp"><div class="mp-view"><img src="../assets/img/projetos/ee-app.jpg" alt="Espaço do Estudante app home screen with the class schedule" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top"></div></div></div></div>
+<div class="r-text">
+<span style="align-self: flex-start; font-size: 13px; font-weight: 600; color: #0C0A29; background: #90FFC3; padding: 6px 12px; border-radius: 999px">The case I'm proudest of</span>
+<span style="font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 22px; color: #8040FF">01</span>
+<h3 style="margin: 0; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: clamp(28px, 3vw, 38px); line-height: 1.2">I was part of the Espaço do Estudante redesign from day one.</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3F3873"><span style="font-family: 'Caveat', cursive; font-size: 24px; color: #8040FF; margin-right: 6px">result →</span>One app and portal for SENAI and SESI, with over 780k visits a month. In the first in-app survey, 81.6% said the redesign improved their experience, and student NPS reached +44.</p>
+<span class="r-cta" style="font-weight: 600; font-size: 15px; color: #8040FF">Read the case →</span>
+</div>
+</a>
+<a class="row reveal row-rev" href="case-smart-lab.html" style="text-decoration: none; color: #0C0A29">
+<div class="r-media"><div class="r-tilt" style="transform: rotate(3deg)"><div class="ml"><div class="ml-screen"><div class="ml-cam"></div><div class="ml-view"><img src="../assets/img/projetos/sl-docente.jpg" alt="Smart Lab instructor dashboard with the map of the lab&#x27;s machines" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top"></div></div><div class="ml-base"></div></div></div></div>
+<div class="r-text">
+
+<span style="font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 22px; color: #8040FF">02</span>
+<h3 style="margin: 0; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: clamp(28px, 3vw, 38px); line-height: 1.2">The client had an idea. Users showed new paths.</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3F3873"><span style="font-family: 'Caveat', cursive; font-size: 24px; color: #8040FF; margin-right: 6px">result →</span>Three profiles on one platform: students on the workbench tablet, instructors and admins on desktop, with the lab map validated in an A/B test.</p>
+<span class="r-cta" style="font-weight: 600; font-size: 15px; color: #8040FF">Read the case →</span>
+</div>
+</a>
+<a class="row reveal" href="case-reino.html" style="text-decoration: none; color: #0C0A29">
+<div class="r-media"><div class="r-tilt" style="transform: rotate(-3deg)"><div class="phones"><div class="ph-real ph-back"><img src="../assets/img/projetos/reino-orcamento.jpg" alt="Reino app budget screen with balance, income and expenses" loading="lazy"></div><div class="ph-real ph-front"><img src="../assets/img/projetos/reino-home.jpg" alt="Reino app home screen with members, groups, calendar and events" loading="lazy"></div></div></div></div>
+<div class="r-text">
+
+<span style="font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 22px; color: #8040FF">03</span>
+<h3 style="margin: 0; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: clamp(28px, 3vw, 38px); line-height: 1.2">I designed Reino, a church management app, from member records to finances.</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3F3873"><span style="font-family: 'Caveat', cursive; font-size: 24px; color: #8040FF; margin-right: 6px">result →</span>An app with two profiles, church and member, organizing members, groups, calendar, announcements, budget and assets.</p>
+<span class="r-cta" style="font-weight: 600; font-size: 15px; color: #8040FF">Read the case →</span>
+</div>
+</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0 2px; margin: 72px 0 0">
+<p style="margin: 0; text-align: center; font-family: 'Caveat', cursive; font-weight: 600; font-size: 46px; line-height: 0.7; color: #0C0A29">More work coming soon</p>
+
+</div>
+<p style="margin: 12px 0 0; text-align: center; font-size: 16px; color: #3F3873">Other projects, like the Fabrique website, the CPHNAMA identity and Eduflex, are on <a href="https://www.behance.net/stefannecarla" target="_blank" rel="noopener" style="color: rgb(128, 64, 255); font-weight: 600">my Behance ↗</a></p>
+</section>
+<section id="processo" style="background: #E6FFFA">
+<div class="reveal" style="max-width: 1200px; margin: 0 auto; padding: 104px 32px">
+<p class="twinkle" style="margin: 0 0 12px; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: #8040FF; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>How I work</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 52px"><h2 style="margin: 0; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 44px" class="proc-title">First I understand, then I design<span class="ai-aside">with AI as a process partner<svg aria-hidden="true" viewBox="0 0 220 14" preserveAspectRatio="none" fill="none"><path d="M2 9 C40 3 70 12 110 7 S180 3 218 8" stroke="#90FFC3" stroke-width="5" stroke-linecap="round"></path></svg></span></h2><img class="floaty" src="../assets/img/orbita-escura.png" alt="" aria-hidden="true" style="width: 150px; height: auto; opacity: 0.85"></div>
+<ol class="pl-rows"><li class="pl-row" style="--c: #8040FF"><div class="pl-name"><span class="pl-num">01</span><h3 style="font-size: 52px; font-family: 'Yeseva One', Georgia, serif">Discover</h3></div><div class="pl-mid"><p class="pl-d">I talk to the people who use the product and the people who make decisions, to understand the real problem.</p><p class="pl-ai"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><span><b>with AI:</b> I synthesize interviews and research data faster.</span></p></div><ul class="pl-pills"><li>Interviews</li><li>Desk research</li><li>Workshops</li></ul></li><li class="pl-row" style="--c: #0C0A29"><div class="pl-name"><span class="pl-num">02</span><h3 style="font-size: 52px; font-family: 'Yeseva One', Georgia, serif">Define</h3></div><div class="pl-mid"><p class="pl-d">I organize what I learned so the whole team sees the same problem.</p><p class="pl-ai"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><span><b>with AI:</b> I group insights and find patterns in the data.</span></p></div><ul class="pl-pills"><li>CSD matrix</li><li>Personas</li><li>Empathy maps</li><li>Journeys</li></ul></li><li class="pl-row" style="--c: #6530D9"><div class="pl-name"><span class="pl-num">03</span><h3 style="font-size: 52px; font-family: 'Yeseva One', Georgia, serif">Design</h3></div><div class="pl-mid"><p class="pl-d">I turn the problem into flows and screens, within the design system.</p><p class="pl-ai"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><span><b>with AI:</b> I explore more alternatives during ideation before choosing a direction.</span></p></div><ul class="pl-pills"><li>Flows</li><li>Sitemaps</li><li>Figma prototypes</li><li>Design system</li></ul></li><li class="pl-row" style="--c: #0C0A29"><div class="pl-name"><span class="pl-num">04</span><h3 style="font-size: 52px; font-family: 'Yeseva One', Georgia, serif">Validate</h3></div><div class="pl-mid"><p class="pl-d">I put it in users' hands and adjust before it becomes code.</p><p class="pl-ai"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><span><b>with AI:</b> I analyze test results and speed up iterations.</span></p></div><ul class="pl-pills"><li>Usability testing</li><li>Heuristic evaluation</li></ul></li></ol>
+<p class="ai-foot"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>AI speeds up the repetitive parts. The decisions are still mine, made together with the people who use the product.</p>
+</div>
+</section>
+<section id="sobre" class="soft-bg">
+<div style="max-width: 1200px; margin: 0 auto; padding: 112px 32px">
+<p class="twinkle" style="margin: 0 0 12px; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: #8040FF; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>About me</p>
+<h2 style="margin: 0 0 44px; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 52px">Nice to meet you, I'm Stefanne!</h2>
+<div class="bento">
+<div class="lift s2 r2" style="background: #FFFFFF; border: 1px solid #D9D2F7; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; box-sizing: border-box; overflow: hidden; position: relative; justify-content: center"><p style="font-family: 'Caveat', cursive; font-size: 30px; color: #8040FF; margin: 0 0 10px">a bit of my story</p><p style="margin: 0 0 14px; font-size: 17px; line-height: 1.7; color: #2E2860">I'm a designer from São Luís, Brazil, with a degree from UFMA. I started out in research at university, where I learned to ask questions before proposing any solution. Then I worked across several areas of design before landing in product.</p><p style="margin: 0; font-size: 17px; line-height: 1.7; color: #2E2860">The star in my brand comes from my name, but also from an idea I truly believe in: the <strong>guiding star</strong>. To me, that's what research is: what points the way before any screen.</p></div>
+
+<div class="lift r2 ph-cell" style="background: transparent; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; box-sizing: border-box; overflow: hidden; position: relative; padding: 8px"><figure class="tilt" style="margin: auto; width: 100%; max-width: 230px; background: #FFFFFF; padding: 12px 12px 8px; box-shadow: 0 20px 40px -18px rgba(12,10,41,0.45); transform: rotate(4deg); box-sizing: border-box"><img src="../assets/img/fotos/stef-oculos.jpg" alt="Stefanne Carla wearing glasses" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"><figcaption style="font-family: 'Caveat', cursive; font-size: 24px; color: #0C0A29; text-align: center; margin-top: 4px">nice to meet you!</figcaption></figure></div><div class="lift " style="background: #0C0A29; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; box-sizing: border-box; overflow: hidden; position: relative"><p style="margin: 0; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 56px; color: #90FFC3; line-height: 1">5+</p><p style="margin: 10px 0 0; font-size: 16px; color: #E6FFFA">years across research, design and product</p><span style="margin-top: auto; align-self: flex-end"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg></span></div>
+<div class="lift " style="background: #0C0A29; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; box-sizing: border-box; overflow: hidden; position: relative; align-items: center; justify-content: center"><img class="floaty" src="../assets/img/carimbo-verde.svg" alt="Stefanne Carla seal, product designer" style="width: 120px; height: auto; margin: auto"></div>
+<div class="lift s2 r2" style="background: #FFFFFF; border: 1px solid #D9D2F7; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; box-sizing: border-box; overflow: hidden; position: relative"><h3 style="margin: 0 0 8px; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 24px">Where I've worked</h3><div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; padding: 12px 0; border-bottom: 1px solid #E4DEFA"><div><p style="margin: 0; font-weight: 600; font-size: 15px">Mid-level UX/UI Designer</p><p style="margin: 2px 0 0; font-size: 14px; color: #5B5490">SENAI Soluções Digitais</p></div><p style="margin: 0; font-size: 14px; color: #5B5490">2024 — present</p></div><div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; padding: 12px 0; border-bottom: 1px solid #E4DEFA"><div><p style="margin: 0; font-weight: 600; font-size: 15px">UX/UI Designer</p><p style="margin: 2px 0 0; font-size: 14px; color: #5B5490">EMSERH</p></div><p style="margin: 0; font-size: 14px; color: #5B5490">2024 — 2025</p></div><div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; padding: 12px 0; border-bottom: 1px solid #E4DEFA"><div><p style="margin: 0; font-weight: 600; font-size: 15px">Graphic Designer</p><p style="margin: 2px 0 0; font-size: 14px; color: #5B5490">UEMANET</p></div><p style="margin: 0; font-size: 14px; color: #5B5490">2023 — 2024</p></div><div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; padding: 12px 0; border-bottom: 1px solid #E4DEFA"><div><p style="margin: 0; font-weight: 600; font-size: 15px">Graphic and UX Designer</p><p style="margin: 2px 0 0; font-size: 14px; color: #5B5490">Maranhão Natural History and Archaeology Research Center</p></div><p style="margin: 0; font-size: 14px; color: #5B5490">2021 — 2022</p></div><div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; padding: 12px 0; border-bottom: 1px solid #E4DEFA; border-style: none; height: 28px"><div><p style="margin: 0; font-weight: 600; font-size: 15px">UX Researcher</p><p style="margin: 2px 0 0; font-size: 14px; color: #5B5490">LabDesign · UFMA</p></div><p style="margin: 0; font-size: 14px; color: #5B5490">2020 — 2023</p></div></div>
+<div class="lift s2" style="background: #6530D9; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; box-sizing: border-box; overflow: hidden; position: relative"><h3 style="margin: 0 0 14px; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 24px; color: #FFFFFF">Education</h3><p style="margin: 0 0 8px; font-size: 16px; color: #FFFFFF"><strong>Postgraduate degree in User Experience Design and Beyond</strong> · PUCRS · 2025 — 2026</p><p style="margin: 0 0 8px; font-size: 16px; color: #FFFFFF"><strong>Bachelor's in Design</strong> · UFMA · 2017 — 2023</p><p style="margin: 0; font-size: 16px; color: #FFFFFF"><strong>Visual Arts Technician</strong> · IFMA · 2014 — 2016</p></div>
+<div class="lift s2" style="background: #FFFFFF; border: 1px solid #D9D2F7; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; box-sizing: border-box; overflow: hidden; position: relative; justify-content: center"><h3 style="margin: 0 0 8px; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 24px">Areas I love working in</h3><p style="margin: 0 0 16px; font-size: 15px; line-height: 1.6; color: #3F3873">I like products that make a difference in people's everyday lives.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="font-size: 14px; color: rgb(12, 10, 41); border: 1px solid rgb(199, 190, 240); background: rgb(255, 255, 255); padding: 8px 14px; border-radius: 999px">Education</span><span style="font-size: 14px; color: rgb(12, 10, 41); border: 1px solid rgb(199, 190, 240); background: rgb(255, 255, 255); padding: 8px 14px; border-radius: 999px">Healthcare</span><span style="font-size: 14px; color: rgb(12, 10, 41); border: 1px solid rgb(199, 190, 240); background: rgb(255, 255, 255); padding: 8px 14px; border-radius: 999px">Culture and museums</span><span style="font-size: 14px; color: rgb(12, 10, 41); border: 1px solid rgb(199, 190, 240); background: rgb(255, 255, 255); padding: 8px 14px; border-radius: 999px">Technology and industry</span></div></div>
+
+<div class="lift s2" style="background: #90FFC3; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; box-sizing: border-box; overflow: hidden; position: relative"><svg aria-hidden="true" width="40" height="40" viewBox="0 0 48 48" style="flex: none"><polygon fill="#0C0A29" points="24.0,4.0 27.8,14.8 38.1,9.9 33.2,20.2 44.0,24.0 33.2,27.8 38.1,38.1 27.8,33.2 24.0,44.0 20.2,33.2 9.9,38.1 14.8,27.8 4.0,24.0 14.8,20.2 9.9,9.9 20.2,14.8"></polygon></svg><h3 style="margin: 16px 0 8px; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 22px; color: #0C0A29">Games, anime and Asian culture</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #0C0A29">GTA and Hollow Knight for games. Naruto, JoJo's Bizarre Adventure, One Piece and Kimi ni Todoke for anime. Plus lots of K-dramas and K-pop. Yes, I notice the UX of the menus.</p></div>
+<div class="lift " style="background: #FFFFFF; border: 1px solid #D9D2F7; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; box-sizing: border-box; overflow: hidden; position: relative"><svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><h3 style="margin: 16px 0 8px; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 22px">São Luís, Brazil</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3F3873">I love the beaches, the sunsets and the Historic Center. My habit of thinking in blocks comes from my city's architecture.</p></div>
+<div class="lift " style="background: #0C0A29; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; box-sizing: border-box; overflow: hidden; position: relative"><svg aria-hidden="true" width="40" height="40" viewBox="0 0 48 48" fill="none" style="flex: none"><circle cx="24" cy="28" r="12" fill="#90FFC3"></circle><path d="M14 20C14 13 18.5 9 24 9C29.5 9 34 13 34 20" stroke="#90FFC3" stroke-width="1.6"></path></svg><h3 style="margin: 16px 0 8px; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 22px; color: #E6FFFA">Photography</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #C3BDEB">I like photographing details and the people I love. It teaches me to look slowly.</p><a href="#lentes" style="margin-top: 12px; color: #90FFC3; font-weight: 600; font-size: 15px">See my photos ↓</a></div>
+</div>
+</div>
+</section>
+<section id="skills" style="background: #E6FFFA">
+<div style="max-width: 1200px; margin: 0 auto; padding: 104px 32px 120px">
+<p class="twinkle" style="margin: 0 0 12px; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: #8040FF; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Skills and tools</p>
+<h2 style="margin: 0 0 12px; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 48px">My toolbox</h2>
+<p style="margin: 0 0 52px; font-size: 17px; color: #3F3873">Hover over them. <span style="font-family: 'Caveat', cursive; font-size: 22px; color: #8040FF">they don't bite :)</span></p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 18px 14px">
+<span class="pill" style="background: #0C0A29; color: #90FFC3; border: 1px solid #0C0A29; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 26px; padding: 16px 26px; border-radius: 999px; transform: rotate(-4deg); animation-delay: -0.00s; display: inline-block">UX Research</span>
+<span class="pill" style="background: transparent; color: #0C0A29; border: 1.5px solid #0C0A29; font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 17px; padding: 12px 20px; border-radius: 999px; transform: rotate(3deg); animation-delay: -0.37s; display: inline-block">Interviews</span>
+<span class="pill" style="background: #90FFC3; color: #0C0A29; border: 1px solid #90FFC3; font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 17px; padding: 12px 20px; border-radius: 999px; transform: rotate(-2deg); animation-delay: -0.74s; display: inline-block">Usability testing</span>
+<span class="pill" style="background: #8040FF; color: #FFFFFF; border: 1px solid #8040FF; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 20px; padding: 12px 20px; border-radius: 999px; transform: rotate(5deg); animation-delay: -1.11s; display: inline-block">Heuristic evaluation</span>
+<span class="pill" style="background: #FFFFFF; color: #0C0A29; border: 1px solid #C7BEF0; font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 17px; padding: 12px 20px; border-radius: 999px; transform: rotate(-1deg); animation-delay: -1.48s; display: inline-block">CSD matrix</span>
+<span class="pill" style="background: #0C0A29; color: #90FFC3; border: 1px solid #0C0A29; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 20px; padding: 12px 20px; border-radius: 999px; transform: rotate(2deg); animation-delay: -1.85s; display: inline-block">Journeys</span>
+<span class="pill" style="background: transparent; color: #0C0A29; border: 1.5px solid #0C0A29; font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 17px; padding: 12px 20px; border-radius: 999px; transform: rotate(-5deg); animation-delay: -2.22s; display: inline-block">Personas</span>
+<span class="pill" style="background: #90FFC3; color: #0C0A29; border: 1px solid #90FFC3; font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 22px; padding: 16px 26px; border-radius: 999px; transform: rotate(1deg); animation-delay: -2.59s; display: inline-block">Empathy maps</span>
+<span class="pill" style="background: #8040FF; color: #FFFFFF; border: 1px solid #8040FF; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 20px; padding: 12px 20px; border-radius: 999px; transform: rotate(4deg); animation-delay: -2.96s; display: inline-block">Information architecture</span>
+<span class="pill" style="background: #FFFFFF; color: #0C0A29; border: 1px solid #C7BEF0; font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 17px; padding: 12px 20px; border-radius: 999px; transform: rotate(-3deg); animation-delay: -3.33s; display: inline-block">Discovery</span>
+<span class="pill" style="background: #0C0A29; color: #90FFC3; border: 1px solid #0C0A29; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 20px; padding: 12px 20px; border-radius: 999px; transform: rotate(-4deg); animation-delay: -3.70s; display: inline-block">Design Thinking</span>
+<span class="pill" style="background: transparent; color: #0C0A29; border: 1.5px solid #0C0A29; font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 17px; padding: 12px 20px; border-radius: 999px; transform: rotate(3deg); animation-delay: -0.07s; display: inline-block">Lean UX</span>
+<span class="pill" style="background: #90FFC3; color: #0C0A29; border: 1px solid #90FFC3; font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 17px; padding: 12px 20px; border-radius: 999px; transform: rotate(-2deg); animation-delay: -0.44s; display: inline-block">Workshops</span>
+<span class="pill" style="background: #8040FF; color: #FFFFFF; border: 1px solid #8040FF; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 20px; padding: 12px 20px; border-radius: 999px; transform: rotate(5deg); animation-delay: -0.81s; display: inline-block">UI Design</span>
+<span class="pill" style="background: #FFFFFF; color: #0C0A29; border: 1px solid #C7BEF0; font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 22px; padding: 16px 26px; border-radius: 999px; transform: rotate(-1deg); animation-delay: -1.18s; display: inline-block">Design System</span>
+<span class="pill" style="background: #0C0A29; color: #90FFC3; border: 1px solid #0C0A29; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 20px; padding: 12px 20px; border-radius: 999px; transform: rotate(2deg); animation-delay: -1.55s; display: inline-block">Clickable prototypes</span>
+<span class="pill" style="background: transparent; color: #0C0A29; border: 1.5px solid #0C0A29; font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 17px; padding: 12px 20px; border-radius: 999px; transform: rotate(-5deg); animation-delay: -1.92s; display: inline-block">Responsive web</span>
+<span class="pill" style="background: #90FFC3; color: #0C0A29; border: 1px solid #90FFC3; font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 17px; padding: 12px 20px; border-radius: 999px; transform: rotate(1deg); animation-delay: -2.29s; display: inline-block">AI in the process</span>
+<span class="pill" style="background: #8040FF; color: #FFFFFF; border: 1px solid #8040FF; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 20px; padding: 12px 20px; border-radius: 999px; transform: rotate(4deg); animation-delay: -2.66s; display: inline-block">Figma</span>
+<span class="pill" style="background: #FFFFFF; color: #0C0A29; border: 1px solid #C7BEF0; font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 17px; padding: 12px 20px; border-radius: 999px; transform: rotate(-3deg); animation-delay: -3.03s; display: inline-block">Miro</span>
+<span class="pill" style="background: #0C0A29; color: #90FFC3; border: 1px solid #0C0A29; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 20px; padding: 12px 20px; border-radius: 999px; transform: rotate(-4deg); animation-delay: -3.40s; display: inline-block">Photoshop</span>
+<span class="pill" style="background: transparent; color: #0C0A29; border: 1.5px solid #0C0A29; font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 22px; padding: 16px 26px; border-radius: 999px; transform: rotate(3deg); animation-delay: -3.77s; display: inline-block">Illustrator</span>
+<span class="pill" style="background: #90FFC3; color: #0C0A29; border: 1px solid #90FFC3; font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 17px; padding: 12px 20px; border-radius: 999px; transform: rotate(-2deg); animation-delay: -0.14s; display: inline-block">InDesign</span>
+<span class="pill" style="background: #8040FF; color: #FFFFFF; border: 1px solid #8040FF; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 20px; padding: 12px 20px; border-radius: 999px; transform: rotate(5deg); animation-delay: -0.51s; display: inline-block">Notion</span>
+<span class="pill" style="background: #FFFFFF; color: #0C0A29; border: 1px solid #C7BEF0; font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 17px; padding: 12px 20px; border-radius: 999px; transform: rotate(-1deg); animation-delay: -0.88s; display: inline-block">Trello</span>
+<span class="pill" style="background: #0C0A29; color: #90FFC3; border: 1px solid #0C0A29; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 20px; padding: 12px 20px; border-radius: 999px; transform: rotate(2deg); animation-delay: -1.25s; display: inline-block">Framer</span>
+</div>
+</div>
+</section>
+<section id="lentes" style="max-width: 1200px; margin: 0 auto; padding: 112px 32px 120px">
+<p class="twinkle" style="margin: 0 0 12px; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: #8040FF; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Through my lens</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 48px"><h2 style="margin: 0; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: 48px">São Luís and the things I love</h2>
+<p style="margin: 0; max-width: 520px; font-size: 17px; line-height: 1.6; color: #3F3873">My photos. Details, the city and the ones who keep me company.<br><span style="font-family: 'Caveat', cursive; font-size: 22px; color: #8040FF">looking slowly is research too.</span></p></div>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 28px 24px"><figure class="tilt reveal" style="margin: 0; width: 166px; background: #FFFFFF; padding: 10px 10px 6px; box-shadow: 0 20px 40px -18px rgba(12,10,41,0.45); transform: rotate(-4deg); box-sizing: border-box"><img src="../assets/img/fotos/foto-centro-historico.jpg" alt="Mansion in São Luís&#x27;s Historic Center with a street lamp lit at dusk" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"><figcaption style="font-family: 'Caveat', cursive; font-size: 22px; color: #0C0A29; text-align: center; margin-top: 4px">Historic Center</figcaption></figure><figure class="tilt reveal" style="margin: 0; width: 166px; background: #FFFFFF; padding: 10px 10px 6px; box-shadow: 0 20px 40px -18px rgba(12,10,41,0.45); transform: rotate(3deg); box-sizing: border-box"><img src="../assets/img/fotos/foto-por-do-sol.jpg" alt="Sunset between trees and clouds in São Luís" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"><figcaption style="font-family: 'Caveat', cursive; font-size: 22px; color: #0C0A29; text-align: center; margin-top: 4px">sunset</figcaption></figure><figure class="tilt reveal" style="margin: 0; width: 166px; background: #FFFFFF; padding: 10px 10px 6px; box-shadow: 0 20px 40px -18px rgba(12,10,41,0.45); transform: rotate(-2deg); box-sizing: border-box"><img src="../assets/img/fotos/foto-sao-joao.jpg" alt="São João festival with colorful bunting and a show on stage" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"><figcaption style="font-family: 'Caveat', cursive; font-size: 22px; color: #0C0A29; text-align: center; margin-top: 4px">São João festival</figcaption></figure><figure class="tilt reveal" style="margin: 0; width: 166px; background: #FFFFFF; padding: 10px 10px 6px; box-shadow: 0 20px 40px -18px rgba(12,10,41,0.45); transform: rotate(4deg); box-sizing: border-box"><img src="../assets/img/fotos/foto-praia.jpg" alt="Beach with colorful tents under a cloudy sky" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"><figcaption style="font-family: 'Caveat', cursive; font-size: 22px; color: #0C0A29; text-align: center; margin-top: 4px">beach</figcaption></figure><figure class="tilt reveal" style="margin: 0; width: 166px; background: #FFFFFF; padding: 10px 10px 6px; box-shadow: 0 20px 40px -18px rgba(12,10,41,0.45); transform: rotate(-3deg); box-sizing: border-box"><img src="../assets/img/fotos/foto-detalhe.jpg" alt="Street lamp between branches against a blue sky" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"><figcaption style="font-family: 'Caveat', cursive; font-size: 22px; color: #0C0A29; text-align: center; margin-top: 4px">details</figcaption></figure><figure class="tilt reveal" style="margin: 0; width: 166px; background: #FFFFFF; padding: 10px 10px 6px; box-shadow: 0 20px 40px -18px rgba(12,10,41,0.45); transform: rotate(2deg); box-sizing: border-box"><img src="../assets/img/fotos/foto-gatos.jpg" alt="Two cats, one black and one calico, looking at the camera" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"><figcaption style="font-family: 'Caveat', cursive; font-size: 22px; color: #0C0A29; text-align: center; margin-top: 4px">my cats</figcaption></figure></div>
+</section>
+</div>
+<section id="contato" style="max-width: 1200px; margin: 0 auto; padding: 120px 32px 96px">
+<div class="contact-card reveal" style="position: relative; overflow: hidden; background: #0C0A29; border: 1px solid #2A2560; border-radius: 32px; padding: 72px 56px; display: flex; flex-direction: column; gap: 26px; min-height: 420px; box-sizing: border-box">
+<div class="aura" aria-hidden="true"><div class="mesh"></div><svg class="grain" width="100%" height="100%" preserveAspectRatio="none"><filter id="grainF"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"></feTurbulence><feColorMatrix type="saturate" values="0"></feColorMatrix></filter><rect width="100%" height="100%" filter="url(#grainF)"></rect></svg><div class="shade"></div></div>
+<img class="ct-orbit" src="../assets/img/orbita-clara.png" alt="" aria-hidden="true"><img class="ct-stamp" src="../assets/img/carimbo-verde.svg" alt="" aria-hidden="true">
+<p class="twinkle" style="margin: 0; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: #90FFC3; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Contact</p>
+<h2 style="margin: 0; font-family: 'Yeseva One', Georgia, serif; font-weight: 400; font-size: clamp(40px, 6vw, 76px); line-height: 1.05; color: #E6FFFA">Let's talk?</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #C3BDEB; max-width: 560px">Want to talk about a role, a project or just chat about research and product? Reach out, I'll reply.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px">
+<a class="btn btn-p glowy" href="mailto:stefannecdesign@gmail.com" style="display: inline-flex; align-items: center; gap: 10px; max-width: 100%; background: #90FFC3; color: #0C0A29; text-decoration: none; font-weight: 600; font-size: 16px; padding: 14px 24px; border-radius: 999px; min-height: 44px; box-sizing: border-box"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>stefannecdesign@gmail.com</a>
+<a class="btn btn-s" href="https://linkedin.com/in/stefanne-carla" style="display: inline-flex; align-items: center; color: #E6FFFA; text-decoration: none; font-weight: 500; font-size: 16px; padding: 14px 24px; border-radius: 999px; border: 1px solid #3A3478; background: rgba(12,10,41,0.5); min-height: 44px; box-sizing: border-box">LinkedIn ↗</a>
+<a class="btn btn-s" href="https://behance.net/stefannecarla" style="display: inline-flex; align-items: center; color: #E6FFFA; text-decoration: none; font-weight: 500; font-size: 16px; padding: 14px 24px; border-radius: 999px; border: 1px solid #3A3478; background: rgba(12,10,41,0.5); min-height: 44px; box-sizing: border-box">Behance ↗</a>
+<a class="btn btn-s" href="../assets/curriculo-stefanne-carla-en.pdf" download="Resume-Stefanne-Carla.pdf" style="display: inline-flex; align-items: center; color: #E6FFFA; text-decoration: none; font-weight: 500; font-size: 16px; padding: 14px 24px; border-radius: 999px; border: 1px solid #3A3478; background: rgba(12,10,41,0.5); min-height: 44px; box-sizing: border-box">Download resume ↓</a>
+</div>
+</div>
+</section>
+<footer style="border-top: 1px solid #2A2560">
+<div style="max-width: 1200px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; font-size: 14px; color: #A9A3DA">
+<p style="margin: 0">© 2026 Stefanne Carla · São Luís, Brazil</p>
+<p style="margin: 0; display: flex; align-items: center; gap: 8px">Made with research and a guiding star <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#90FFC3" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg></p>
+</div>
+</footer>
+</div>
+<script>
+(function () {
+  function top() { window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); }
+  top();
+  window.addEventListener('load', top);
+  window.addEventListener('pageshow', function (e) { if (e.persisted) top(); });
+})();
+</script>
+<script>
+(function () {
+  var hero = document.querySelector('[data-sky]');
+  if (!hero || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  hero.addEventListener('mousemove', function (e) {
+    var r = hero.getBoundingClientRect();
+    hero.style.setProperty('--px', ((e.clientX - r.left) / r.width - 0.5) * 2);
+    hero.style.setProperty('--py', ((e.clientY - r.top) / r.height - 0.5) * 2);
+  });
+  hero.addEventListener('mouseleave', function () {
+    hero.style.setProperty('--px', 0);
+    hero.style.setProperty('--py', 0);
+  });
+})();
+(function () {
+  var box = document.querySelector('[data-cursor]');
+  if (!box) return;
+  box.addEventListener('mousemove', function (e) {
+    var r = box.getBoundingClientRect();
+    box.style.setProperty('--cx', (e.clientX - r.left) + 'px');
+    box.style.setProperty('--cy', (e.clientY - r.top) + 'px');
+    box.classList.toggle('on', !!e.target.closest('a.row'));
+  });
+  box.addEventListener('mouseleave', function () { box.classList.remove('on'); });
+})();
+</script>
+
+</body>
+</html>

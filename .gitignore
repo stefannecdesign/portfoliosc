@@ -1,0 +1,3 @@
+gen/__pycache__/
+gen/i18n/todo.json
+gen/i18n/missing.json

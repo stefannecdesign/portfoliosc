@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Espaço do Estudante case (SENAI) — Stefanne Carla</title>
+  <meta name="description" content="How I was part of the Espaço do Estudante redesign from day one and learned to decide with data.">
+  <meta name="theme-color" content="#0C0A29">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Espaço do Estudante case (SENAI) — Stefanne Carla">
+  <meta property="og:description" content="How I was part of the Espaço do Estudante redesign from day one and learned to decide with data.">
+  <meta property="og:image" content="../assets/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/carimbo-roxo.svg">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <script>
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  </script>
+  <link rel="alternate" hreflang="pt-BR" href="../case-espaco-do-estudante.html">
+  <link rel="alternate" hreflang="en" href="case-espaco-do-estudante.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&amp;family=Caveat:wght@500;600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+  html{scroll-behavior:smooth;scroll-padding-top:104px}
+  body{margin:0;background:#0C0A29;overflow-x:hidden}
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+  a{color:#90FFC3}a:hover{color:#C8FFE1}
+  .hero-bg{position:relative;overflow:hidden;background:#0C0A29}
+  .topbar{position:sticky;top:0;z-index:50;padding:14px 20px 0}
+  .glassbar{border-radius:24px;background:linear-gradient(135deg,rgba(64,48,140,0.42),rgba(12,10,41,0.62));-webkit-backdrop-filter:blur(12px) saturate(150%);backdrop-filter:blur(12px) saturate(150%);border:1px solid rgba(230,255,250,0.14);box-shadow:inset 0 1px 0 rgba(255,255,255,0.14),inset 0 -1px 0 rgba(0,0,0,0.25),0 14px 40px -16px rgba(12,10,41,0.7)}
+  .lang:hover{color:#90FFC3 !important}
+  .glassbar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px}
+  @media (max-width: 1100px){.nav-status{display:none !important}}
+  @media (max-width: 760px){.glassbar{grid-template-columns:auto auto;row-gap:4px;padding:8px 10px 6px 16px !important}.nav-links{grid-column:1 / -1;grid-row:2;justify-content:space-between !important;gap:0 !important}.nav-a{font-size:12px !important;padding:10px 6px !important}.topbar{padding:10px 12px 0}}
+  .hero-bg{margin-top:-96px;padding-top:96px}
+  .nav-a{position:relative}
+  .nav-a::after{content:"";position:absolute;left:12px;right:12px;bottom:6px;height:2px;border-radius:2px;background:#90FFC3;transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+  .nav-a:hover{color:#E6FFFA !important}.nav-a:hover::after{transform:scaleX(1)}
+  .btn{position:relative;overflow:hidden;transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s,background-color .3s,border-color .3s,color .3s}
+  .btn svg{transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+  .btn:active{transform:scale(0.96) !important}
+  .btn-p:hover,.btn-cv:hover{transform:translateY(-3px);box-shadow:0 12px 28px -10px rgba(144,255,195,0.75)}
+  .btn-p::after,.btn-cv::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,0.6) 50%,transparent 70%);transform:translateX(-130%);transition:transform .7s ease}
+  .btn-p:hover::after,.btn-cv:hover::after{transform:translateX(130%)}
+  .btn-p:hover svg{transform:translate(3px,-3px)}
+  .btn-cv:hover svg{animation:nudge .6s ease-in-out infinite}
+  @keyframes nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}
+  .btn-s:hover{transform:translateY(-3px);border-color:#90FFC3 !important;background:rgba(144,255,195,0.12) !important;box-shadow:0 10px 24px -12px rgba(144,255,195,0.5)}
+  .glowy{animation:glowy 3s ease-in-out infinite}
+  @keyframes glowy{0%,100%{box-shadow:0 0 0 0 rgba(144,255,195,0)}50%{box-shadow:0 0 0 8px rgba(144,255,195,0.14)}}
+  .glowy:hover{animation:none}
+  .hero-bg>header,.hero-bg>section{position:relative;z-index:1}
+  .aura{position:absolute;inset:0;pointer-events:none;overflow:hidden;background:#0C0A29;border-radius:inherit;contain:strict;transform:translateZ(0)}
+  .mesh{position:absolute;left:50%;top:50%;width:max(150vw,1500px);aspect-ratio:1 / 1;translate:calc(-50% + var(--px,0) * 22px) calc(-50% + var(--py,0) * 16px);will-change:transform,translate;backface-visibility:hidden;border-radius:50%;background:conic-gradient(from 0deg,#0C0A29 0%,#8040FF 14%,#90FFC3 28%,#B89BFF 40%,#0C0A29 54%,#8040FF 68%,#90FFC3 82%,#0C0A29 100%);filter:blur(80px);opacity:0.8;animation:meshspin 32s linear infinite;transition:translate 1.2s cubic-bezier(.2,.8,.2,1)}
+  @keyframes meshspin{to{transform:rotate(360deg)}}
+  .grain{position:absolute;inset:0;opacity:0.18;mix-blend-mode:overlay}
+  .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,10,41,0.42) 0%,rgba(12,10,41,0.5) 100%)}
+  .fade{position:absolute;left:0;right:0;bottom:0;height:240px;background:linear-gradient(180deg,rgba(128,64,255,0) 0%,rgba(150,110,255,0.35) 35%,rgba(210,195,255,0.8) 70%,#F7F4FF 100%)}
+  .contact-card>*:not(.aura){position:relative;z-index:1}
+  .rows{position:relative;display:flex;flex-direction:column;gap:24px}
+  .phones{position:relative;height:560px}
+  .ph-real{position:absolute;width:38%;padding:7px;border-radius:30px;background:#0C0A29;border:1px solid #2A2560;filter:drop-shadow(0 26px 34px rgba(12,10,41,0.35))}
+  .ph-real img{display:block;width:100%;aspect-ratio:375 / 812;object-fit:cover;object-position:top;border-radius:24px}
+  .ph-front{left:16%;top:0;z-index:2}
+  .ph-back{left:47%;top:40px;transform:rotate(8deg)}
+  @media (max-width: 860px){.phones{height:auto;aspect-ratio:1 / 1.02}}
+  .row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,0.9fr);align-items:center;gap:64px;padding:40px 8px;border-top:1px solid #E1DAFA}
+  .row-rev .r-media{order:2}
+  .r-text{display:flex;flex-direction:column;gap:14px}
+  .r-tilt{position:relative;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+  .row:hover .r-tilt{transform:rotate(0deg) scale(1.03) !important}
+  .ml{position:relative;filter:drop-shadow(0 30px 40px rgba(12,10,41,0.25))}
+  .ml-screen{background:#0C0A29;border-radius:16px 16px 4px 4px;padding:12px 12px 14px;border:1px solid #2A2560;position:relative}
+  .ml-cam{position:absolute;top:4px;left:50%;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:#2A2560}
+  .ml-view{aspect-ratio:16 / 10;border-radius:6px;background:linear-gradient(135deg,#EEE8FF,#E3FFF2);display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .ml-base{height:14px;margin:0 -7%;border-radius:0 0 20px 20px;background:linear-gradient(180deg,#E4DEFA,#BDB2EC)}
+  .mp{position:absolute;right:-5%;bottom:-10%;width:26%;padding:6px;border-radius:24px;background:#0C0A29;border:1px solid #2A2560;filter:drop-shadow(0 20px 30px rgba(12,10,41,0.35))}
+  .mp-view{aspect-ratio:9 / 19;border-radius:18px;overflow:hidden;background:linear-gradient(160deg,#E3FFF2,#EEE8FF);display:flex;align-items:center;justify-content:center;font-size:11px}
+  .mp-view span{font-size:11px !important;padding:6px !important}
+  .cur{position:absolute;left:0;top:0;display:flex;align-items:flex-start;gap:2px;pointer-events:none;z-index:5;transform:translate(var(--cx),var(--cy)) scale(0);transform-origin:0 0;transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+  .cur-arrow{flex:none;margin:-11px 0 0 -11px;animation:curtw 1.8s ease-in-out infinite}
+  @keyframes curtw{0%,100%{transform:scale(1) rotate(0deg)}50%{transform:scale(1.15) rotate(45deg)}}
+  .cur-tag{margin-top:8px;margin-left:2px;background:#8040FF;color:#FFFFFF;font-family:Inter,system-ui,sans-serif;font-size:13px;font-weight:600;line-height:1;padding:7px 12px;border-radius:999px;white-space:nowrap;box-shadow:0 6px 16px -6px rgba(128,64,255,0.7)}
+  .rows.on .cur{transform:translate(var(--cx),var(--cy)) scale(1) rotate(0deg)}
+  @media (hover: hover){.rows a.row{cursor:none}}
+  @media (hover: none){.cur{display:none}}
+  @media (max-width: 860px){.row{grid-template-columns:minmax(0,1fr);gap:36px}.row-rev .r-media{order:0}.mp{right:-2%}}
+  .sheet{position:relative;z-index:2;margin-top:-190px;border-radius:56px 56px 0 0;box-shadow:0 -28px 70px -24px rgba(12,10,41,0.75),inset 0 1px 0 rgba(255,255,255,0.9)}
+  .sheet-star{position:absolute;left:50%;top:0;translate:-50% -50%;width:72px;height:72px;border-radius:50%;background:#0C0A29;border:1px solid rgba(144,255,195,0.45);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 10px rgba(144,255,195,0.12),0 12px 30px -10px rgba(12,10,41,0.6);z-index:3}
+  .sheet-star svg{animation:twinkle 3.2s ease-in-out infinite}
+  @supports (animation-timeline: scroll()){
+  .sheet{animation:sheetUp linear both;animation-timeline:scroll(root);animation-range:180px 760px}
+  @keyframes sheetUp{from{translate:0 110px;border-radius:120px 120px 0 0}to{translate:0 0;border-radius:56px 56px 0 0}}
+  .hero-in{animation:heroOut linear both;animation-timeline:scroll(root);animation-range:140px 820px}
+  @keyframes heroOut{to{opacity:0.25;transform:scale(0.94) translateY(60px)}}
+  .sheet-star{animation:starSpin linear both;animation-timeline:scroll(root);animation-range:180px 820px}
+  @keyframes starSpin{from{rotate:-90deg;scale:0.6}to{rotate:0deg;scale:1}}
+  }
+  .contact-bg{background:linear-gradient(90deg,rgba(12,10,41,0.92) 0%,rgba(12,10,41,0.7) 55%,rgba(12,10,41,0.25) 100%),url(../assets/img/moldura-escura.jpg) center/cover no-repeat}
+  .soft-bg{background:linear-gradient(rgba(247,244,255,0.86),rgba(247,244,255,0.86)),url(../assets/img/moldura-clara.jpg) center/cover no-repeat}
+  @keyframes twinkle{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.7)}}
+  @keyframes floaty{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-12px) rotate(3deg)}}
+  @keyframes bob{0%,100%{translate:0 0}50%{translate:0 -8px}}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(144,255,195,.7)}100%{box-shadow:0 0 0 10px rgba(144,255,195,0)}}
+  @keyframes rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+  .twinkle svg{animation:twinkle 2.6s ease-in-out infinite}
+  .twinkle svg:nth-child(2){animation-delay:.4s}.twinkle svg:nth-child(3){animation-delay:.8s}
+  .floaty{animation:floaty 7s ease-in-out infinite}
+  .pulse{animation:pulse 1.8s ease-out infinite}
+  .lift{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+  .lift:hover{transform:translateY(-8px);box-shadow:0 24px 60px -20px rgba(128,64,255,.55)}
+  .tilt{transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+  .tilt:hover{transform:rotate(0deg) scale(1.04) !important}
+  .pill{animation:bob 4s ease-in-out infinite;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+  .pill:hover{transform:rotate(0deg) scale(1.12) !important}
+  .ed{position:relative;min-height:500px;padding-top:24px}
+  .ed h1{position:relative;z-index:1}
+  .ed-l1{display:block;font-size:clamp(64px,11.5vw,172px);line-height:0.95;letter-spacing:0.01em;padding-left:clamp(0px,15vw,220px)}
+  .ed-l2{display:block;font-size:clamp(84px,13.5vw,200px);line-height:0.85;padding-left:clamp(0px,30vw,440px);transform:rotate(-4deg);transform-origin:left center;margin-top:-0.08em}
+  .ed-photo{position:absolute;left:-5px;top:0;width:clamp(150px,15vw,205px);z-index:2}
+  .ed-note{position:absolute;right:0;top:256px;width:228px;z-index:2}
+  .ed-line{position:absolute;right:0;top:501px;width:30%;z-index:0}
+  .ed-intro{position:relative;z-index:1;max-width:400px;margin-top:48px}
+  @media (max-width: 900px){.ed{min-height:0}.ed-photo,.ed-note{position:relative;left:auto;right:auto;top:auto}.ed-photo{width:200px;margin:0 0 24px}.ed-note{margin:28px 0 0 auto}.ed-line{display:none}.ed-l1{padding-left:0;font-size:17vw}.ed-l2{font-size:21vw;padding-left:14vw}}
+  .bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(190px,auto);grid-auto-flow:dense;gap:16px}
+  .s2{grid-column:span 2}.r2{grid-row:span 2}
+  @media (max-width: 900px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width: 560px){.bento{grid-template-columns:minmax(0,1fr)}.s2{grid-column:span 1}}
+  @supports (animation-timeline: view()){.reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 35%}}
+  @media (max-width: 600px){
+  #projetos,#lentes,#contato{padding-left:20px !important;padding-right:20px !important}
+  #projetos{padding-top:72px !important;padding-bottom:64px !important}
+  #processo>div,#sobre>div,#skills>div{padding:64px 20px !important}
+  #lentes{padding-top:8px !important;padding-bottom:72px !important}
+  #contato{padding-top:64px !important;padding-bottom:48px !important}
+  h2{font-size:36px !important;line-height:1.12 !important}
+  .hero-in{padding-left:20px !important;padding-right:20px !important}
+  .hero-in span.tilt{font-size:13px !important;padding:8px 12px !important}
+  .ed-note{width:216px}
+  #processo img{width:96px !important}
+  .soft-bg{background:#F7F4FF !important}
+  .bento{grid-template-columns:repeat(2,minmax(0,1fr)) !important;grid-auto-rows:auto;gap:12px}
+  .bento .s2,.bento .ph-cell{grid-column:span 2}
+  .bento .r2{grid-row:auto}
+  .bento>div{padding:20px !important;border-radius:20px !important}
+  .bento .ph-cell figure{max-width:220px !important}
+  #lentes figure{width:calc(50% - 10px) !important;max-width:180px}
+  #lentes>div:last-child{gap:22px 14px !important}
+  .contact-card{padding:44px 24px !important;min-height:0 !important;border-radius:26px !important}
+  .contact-card a[href^="mailto"]{font-size:20px !important;word-break:normal !important;overflow-wrap:anywhere}
+  .pill{font-size:15px !important;padding:10px 16px !important}
+  .row{padding:28px 0 !important}
+  .r-media{padding:0 14px}
+  }
+  @media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}.mesh{translate:-50% -50% !important}}
+  
+  .cs-hero{max-width:1200px;margin:0 auto;padding:40px 32px 0;box-sizing:border-box}
+  .cs-back{display:inline-flex;align-items:center;gap:8px;color:#D4CFF5;text-decoration:none;font-size:15px;padding:10px 0;min-height:44px;box-sizing:border-box}
+  .cs-back:hover{color:#90FFC3}
+  .cs-back svg{transition:transform .3s}.cs-back:hover svg{transform:translateX(-4px)}
+  .cs-title{margin:0;font-family:'Yeseva One',Georgia,serif;font-weight:400;font-size:clamp(48px,6.2vw,92px);line-height:.98;color:#E6FFFA;letter-spacing:-0.01em}
+  .cs-title em{display:block;white-space:nowrap;font-family:'Caveat',cursive;font-style:normal;font-weight:600;color:#90FFC3;font-size:.62em;line-height:1;margin-top:6px;padding-left:.6em}
+  .cs-meta{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px;margin:56px 0 0;padding:24px 0 0;border-top:1px solid rgba(230,255,250,0.18)}
+  .cs-meta dt{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#90FFC3;margin:0 0 6px}
+  .cs-meta dd{margin:0;font-size:15px;line-height:1.5;color:#E6FFFA}
+  .cs-top{display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.25fr);gap:32px;align-items:center;margin-top:24px}
+  .cs-duo{position:relative;padding:0 9% 10% 0}
+  @media (min-width: 1320px){.cs-duo{margin-right:-56px}}
+  .cs-duo::before{content:"";position:absolute;inset:8% 4% 0 8%;border-radius:50%;background:radial-gradient(closest-side,rgba(144,255,195,0.32),rgba(128,64,255,0.22) 60%,transparent 100%);filter:blur(28px)}
+  .cs-duo .web{position:relative;display:block;width:100%;height:auto;animation:cvfloat 7s ease-in-out infinite}
+  .cs-duo .mob{position:absolute;right:0;bottom:0;width:31%;height:auto;z-index:2;animation:cvfloat 7s ease-in-out -3s infinite}
+  .cs-cover{position:relative;z-index:1;max-width:1100px;height:clamp(360px,33vw,470px);margin:28px auto 0}
+  .cs-cover::before{content:"";position:absolute;left:50%;bottom:-10%;width:80%;height:90%;translate:-50% 0;border-radius:50%;background:radial-gradient(closest-side,rgba(144,255,195,0.35),rgba(128,64,255,0.25) 55%,transparent 100%);filter:blur(30px)}
+  .cv{position:absolute;left:50%;bottom:0;height:auto;display:block;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+  .cv-c{width:clamp(220px,27vw,340px);translate:-50% 0;bottom:-150px;z-index:3;animation:cvfloat 6s ease-in-out infinite}
+  .cv-l{width:clamp(170px,21vw,264px);translate:-128% 0;rotate:-10deg;bottom:-60px;z-index:2;animation:cvfloat 6s ease-in-out -2s infinite}
+  .cv-r{width:clamp(170px,21vw,264px);translate:28% 0;rotate:10deg;bottom:-60px;z-index:2;animation:cvfloat 6s ease-in-out -4s infinite}
+  @keyframes cvfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+  .cs-sheet{position:relative;z-index:2;margin-top:-90px;border-radius:56px 56px 0 0;background:linear-gradient(180deg,#ECE5FF 0%,#F7F4FF 320px);color:#0C0A29;box-shadow:0 -28px 70px -24px rgba(12,10,41,0.75)}
+  .cs-wrap{max-width:1200px;margin:0 auto;padding:110px 32px 120px;display:grid;grid-template-columns:190px minmax(0,1fr);gap:72px;box-sizing:border-box}
+  .toc{position:sticky;top:124px;align-self:start}
+  .toc p{margin:0 0 12px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#8040FF}
+  .toc a{display:flex;align-items:center;gap:10px;color:#6A639E;text-decoration:none;font-size:14px;padding:7px 0;transition:color .25s}
+  .toc a svg{opacity:.25;transform:scale(.6);transition:opacity .3s,transform .3s}
+  .toc a:hover{color:#0C0A29}
+  .toc a.on{color:#0C0A29;font-weight:600}.toc a.on svg{opacity:1;transform:scale(1) rotate(45deg)}
+  .cs-sec{padding:0 0 104px;scroll-margin-top:110px}
+  .cs-sec:last-child{padding-bottom:0}
+  .cs-eyebrow{margin:0 0 12px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#8040FF;display:flex;align-items:center;gap:10px}
+  .cs-h2{margin:0 0 20px;font-family:'Yeseva One',Georgia,serif;font-weight:400;font-size:clamp(34px,4vw,48px);line-height:1.08}
+  .cs-h3{margin:0 0 12px;font-family:'Yeseva One',Georgia,serif;font-weight:400;font-size:clamp(26px,2.8vw,34px);line-height:1.15}
+  .cs-p{margin:0 0 16px;font-size:18px;line-height:1.7;color:#3F3873;max-width:720px}
+  .cs-p.wide{max-width:none}
+  .cs-p strong{color:#0C0A29;font-weight:600}
+  .hl{background:linear-gradient(180deg,transparent 58%,rgba(144,255,195,0.9) 58%);padding:0 2px}
+  .card{background:#FFFFFF;border:1px solid #E4DEFA;border-radius:24px;padding:28px;box-sizing:border-box}
+  .tldr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding:0;overflow:hidden}
+  .tldr>div{padding:28px;border-right:1px solid #ECE6FF}.tldr>div:last-child{border-right:0}
+  .tldr h3{margin:0 0 10px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#8040FF;font-weight:600}
+  .tldr p{margin:0;font-size:16px;line-height:1.65;color:#3F3873}
+  .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+  .stat b{display:block;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:clamp(30px,3vw,40px);line-height:1.05;letter-spacing:-0.02em;color:#8040FF;margin-bottom:10px}
+  .stat span{font-size:15px;line-height:1.5;color:#3F3873}
+  .mods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
+  .mod{background:#FFFFFF;border:1px solid #E4DEFA;border-radius:18px;padding:18px}
+  .mod b{display:flex;align-items:center;gap:8px;font-size:16px;font-weight:600;color:#0C0A29;margin-bottom:6px}
+  .mod span{font-size:14px;color:#5B5490;line-height:1.45}
+  .goal{margin-top:28px;background:#0C0A29;color:#E6FFFA;border-radius:24px;padding:32px 36px;display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:start}
+  .goal p{margin:0;font-size:20px;line-height:1.55}
+  .goal small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#90FFC3;margin-bottom:8px}
+  .platbar{display:flex;height:16px;border-radius:999px;overflow:hidden;margin:16px 0 14px}
+  .platleg{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:15px;color:#3F3873}
+  .platleg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}
+  .steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:32px;counter-reset:st}
+  .step{position:relative;background:#FFFFFF;border:1px solid #E4DEFA;border-radius:20px;padding:22px 18px}
+  .step .n{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:#EDE6FF;color:#8040FF;font-family:'Yeseva One',Georgia,serif;font-size:17px;margin-bottom:14px}
+  .step b{display:block;font-size:17px;font-weight:600;margin-bottom:8px}
+  .step span{font-size:14px;line-height:1.55;color:#5B5490}
+  .dec{padding:56px 0 0;margin-top:56px;border-top:1px solid #E1DAF8}
+  .dec:first-of-type{margin-top:8px}
+  .dec-k{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:10px}
+  .dec-k>span:first-child{font-family:'Caveat',cursive;font-size:26px;font-weight:600;color:#8040FF;line-height:1}
+  .badge{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#0C0A29;background:#90FFC3;border-radius:999px;padding:6px 12px}
+  .shot{margin:28px 0 0;border-radius:24px;overflow:hidden;background:#0E0C3A}
+  .shot img{display:block;width:100%;height:auto}
+  .shot.light{background:#F1EEFF}
+  .ad{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+  .ad-col{border-radius:24px;padding:24px 24px 28px}
+  .ad-col.a{background:#EEECF3}.ad-col.d{background:linear-gradient(180deg,#E7E0FF,#F4F1FF)}
+  .ad-col img{display:block;width:78%;max-width:300px;height:auto;margin:6px auto 4px}
+  .ad-tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;border-radius:999px;padding:6px 12px}
+  .ad ol{list-style:none;margin:8px 0 0;padding:0;counter-reset:ad}
+  .ad li{counter-increment:ad;display:grid;grid-template-columns:28px 1fr;gap:10px;padding:10px 0;border-top:1px solid rgba(12,10,41,0.08);font-size:15px;line-height:1.5;color:#3F3873}
+  .ad li::before{content:counter(ad);display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;font-size:13px;font-weight:700}
+  .ad .a li::before{background:#D9D6E3;color:#4A4566}.ad .d li::before{background:#8040FF;color:#FFFFFF}
+  .ad li b{display:block;color:#0C0A29;font-weight:600}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+  .chip{display:inline-flex;align-items:center;gap:8px;background:#FFFFFF;border:1px solid #E4DEFA;border-radius:999px;padding:8px 14px;font-size:14px;color:#0C0A29}
+  .chip i{width:10px;height:10px;border-radius:50%;display:inline-block}
+  .feats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
+  .feats .card{padding:22px}
+  .feats b{display:block;font-size:16px;margin-bottom:6px}
+  .feats span{font-size:14px;line-height:1.55;color:#5B5490}
+  .gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+  .gal figure{margin:0}
+  .gal img{display:block;width:100%;height:auto;border-radius:22px;background:#F1EEFF}
+  .gal figcaption{padding:14px 4px 0;font-size:14px;line-height:1.5;color:#5B5490}
+  .gal figcaption b{display:block;font-size:16px;color:#0C0A29;margin-bottom:2px}
+  .roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .roles .card{display:flex;flex-direction:column;gap:10px}
+  .roles .k{font-family:'Yeseva One',Georgia,serif;font-size:20px;color:#8040FF}
+  .roles h3{margin:0;font-size:19px;font-weight:600}
+  .roles p{margin:0;font-size:15px;line-height:1.65;color:#3F3873}
+  .roles .dd{border-top:1px solid #ECE6FF;padding-top:12px;margin-top:4px}
+  .roles .dd b{display:block;font-size:15px;color:#0C0A29;margin-bottom:4px}
+  .after{margin-top:20px;display:flex;gap:14px;align-items:flex-start;font-size:16px;line-height:1.65;color:#3F3873;background:#EDE6FF;border-radius:20px;padding:20px 24px}
+  .res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .res .card{position:relative}
+  .res b{display:block;font-family:'Yeseva One',Georgia,serif;font-weight:400;font-size:26px;line-height:1.15;color:#0C0A29;margin:10px 0 8px}
+  .res span{font-size:15px;line-height:1.6;color:#3F3873}
+  .verdict{margin-top:28px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center;background:#0C0A29;color:#E6FFFA;border-radius:28px;padding:36px 40px}
+  .verdict small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#90FFC3;margin-bottom:10px}
+  .verdict p{margin:0;font-size:20px;line-height:1.5}
+  .vnum{text-align:right}.vnum b{display:block;font-family:'Yeseva One',Georgia,serif;font-weight:400;font-size:clamp(56px,6vw,80px);line-height:1;color:#90FFC3}
+  .vnum span{display:block;font-size:15px;color:#D4CFF5;margin-top:6px}.vnum .vsub{font-size:13px;color:#A9A3DA;margin-top:2px}
+  .nps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+  .nps .card{display:flex;flex-direction:column;gap:8px}
+  .nps small{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#8040FF;font-weight:600}
+  .nps b{font-family:'Yeseva One',Georgia,serif;font-weight:400;font-size:clamp(44px,4.6vw,60px);line-height:1;color:#0C0A29}
+  .nps span{font-size:15px;line-height:1.55;color:#3F3873}
+  .nps .up,.upt{display:inline-flex;align-items:center;gap:6px;font-weight:600;color:#0E8A55;font-style:normal}
+  .csat{display:grid;gap:12px;margin-top:16px}
+  .csat>div{display:grid;grid-template-columns:150px 110px minmax(0,1fr);grid-template-rows:auto auto;column-gap:20px;row-gap:6px;align-items:center;background:#FFFFFF;border:1px solid #E4DEFA;border-radius:20px;padding:18px 24px}
+  .csat b{grid-row:span 2;font-size:16px;font-weight:600}
+  .csat .sc{grid-row:span 2;font-family:'Yeseva One',Georgia,serif;font-size:36px;line-height:1;color:#8040FF}
+  .csat .sc i{font-style:normal;font-family:Inter,sans-serif;font-size:15px;color:#6A639E;margin-left:2px}
+  .csat .bar{display:block;height:10px;border-radius:999px;background:#EDE6FF;overflow:hidden}.csat .bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#8040FF,#90FFC3)}
+  .csat span:last-child{font-size:14px;color:#5B5490}
+  .quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+  .quotes blockquote{margin:0;position:relative;background:linear-gradient(160deg,#E7E0FF,#F7F4FF);border-radius:22px;padding:28px 28px 24px;font-family:'Caveat',cursive;font-size:26px;line-height:1.25;color:#2B2466}
+  .quotes blockquote::after{content:"Usuário do app · pesquisa 2026";display:block;margin-top:12px;font-family:Inter,sans-serif;font-size:13px;color:#6A639E}
+  .pains{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .pains li{display:flex;flex-direction:column;gap:4px;background:#FFFFFF;border:1px solid #E4DEFA;border-left:4px solid #8040FF;border-radius:16px;padding:16px 20px}
+  .pains li:first-child{grid-column:span 2;border-left-color:#0C0A29;background:#0C0A29;color:#E6FFFA}
+  .pains li:first-child span{color:#90FFC3}
+  .pains b{font-size:16px;font-weight:600}.pains span{font-size:14px;color:#5B5490}
+  .quotes.one{grid-template-columns:minmax(0,1fr)}
+  .next-pains{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:24px;font-size:15px;color:#3F3873}
+  .next-pains b{color:#0C0A29;font-weight:600;margin-right:4px}
+  .rolep{margin-top:28px;background:#FFFFFF;border:1px solid #E4DEFA;border-radius:28px;overflow:hidden}
+  .rolep-lead{margin:0;padding:28px 40px 26px;font-family:'Yeseva One',Georgia,serif;font-size:clamp(18px,1.7vw,21px);line-height:1.5;color:#0C0A29;max-width:none;background:linear-gradient(160deg,#EFE9FF 0%,#FFFFFF 70%);border-bottom:1px solid #ECE6FF}
+  .rolep-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}
+  .rolep-grid>div{padding:28px 40px 32px}
+  .rolep-grid>div+div{border-left:1px solid #ECE6FF}
+  .rolep h3{margin:0 0 16px;font-size:15px;font-weight:600;color:#8040FF}
+  .team{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+  .team li{font-size:15px;color:#0C0A29;background:#F4F1FF;border-radius:999px;padding:8px 14px}
+  .rolep-note{margin:16px 0 0;font-size:15px;line-height:1.6;color:#5B5490}
+  .fought{margin:0;display:grid;gap:18px}
+  .fought dt{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:600;color:#0C0A29;margin-bottom:4px}
+  .fought dd{margin:0 0 0 26px;font-size:15px;line-height:1.6;color:#3F3873}
+  @media (max-width: 760px){.rolep-grid{grid-template-columns:minmax(0,1fr)}.rolep-grid>div+div{border-left:0;border-top:1px solid #ECE6FF}.rolep-lead,.rolep-grid>div{padding-left:24px;padding-right:24px}}
+  .learn{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .learn li{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;background:#FFFFFF;border:1px solid #E4DEFA;border-radius:20px;padding:20px 24px;font-size:19px;line-height:1.45}
+  .next{position:relative;overflow:hidden;display:block;border-radius:32px;padding:56px;text-decoration:none;color:#E6FFFA;background:#0C0A29;margin-top:24px}
+  .next>*:not(.aura){position:relative;z-index:1}
+  .next small{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#90FFC3}
+  .next strong{display:block;font-family:'Yeseva One',Georgia,serif;font-weight:400;font-size:clamp(40px,5vw,64px);line-height:1;margin:14px 0 12px}
+  .next span{display:block;font-size:18px;line-height:1.6;color:#D4CFF5;max-width:560px}
+  .next .go{display:inline-flex;align-items:center;gap:10px;margin-top:24px;background:#90FFC3;color:#0C0A29;font-weight:600;font-size:15px;padding:13px 22px;border-radius:999px;transition:transform .3s}
+  .next:hover .go{transform:translateX(6px)}
+  .allp{display:inline-flex;align-items:center;gap:8px;margin-top:20px;color:#5B5490;text-decoration:none;font-size:15px;padding:10px 0}
+  .allp:hover{color:#8040FF}
+  @media (max-width: 1080px){.cs-meta{grid-template-columns:repeat(3,minmax(0,1fr))}.steps{grid-template-columns:repeat(3,minmax(0,1fr))}.feats,.mods{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  .cs-cover{}
+  @media (max-width: 960px){.cs-top{grid-template-columns:minmax(0,1fr);gap:36px}.cs-duo{max-width:600px;margin-right:0}.cs-wrap{grid-template-columns:minmax(0,1fr);gap:0}.toc{display:none}}
+  @media (max-width: 760px){.nps,.quotes,.pains{grid-template-columns:minmax(0,1fr)}.pains li:first-child{grid-column:auto}.verdict{grid-template-columns:minmax(0,1fr);padding:28px 24px}.vnum{text-align:left}.csat>div{grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto;row-gap:8px}.csat b,.csat .sc{grid-row:auto}.csat .bar,.csat span:last-child{grid-column:span 2}.tldr,.stats,.ad,.roles,.res{grid-template-columns:minmax(0,1fr)}.tldr>div{border-right:0;border-bottom:1px solid #ECE6FF}.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width: 600px){.cs-cover{height:340px;margin-top:28px}.cv-c{width:210px;bottom:-110px}.cv-l,.cv-r{width:150px;bottom:-40px}.cv-l{translate:-118% 0}.cv-r{translate:18% 0}.cs-hero{padding:24px 20px 0}.cs-meta{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:40px}.cs-sheet{border-radius:36px 36px 0 0;margin-top:-40px}.cs-wrap{padding:72px 20px 88px}.cs-sec{padding-bottom:80px}.cs-p{font-size:17px}.steps,.feats{grid-template-columns:minmax(0,1fr)}.mods{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.mod{padding:14px}.mod b{font-size:15px}.stat{display:flex;align-items:baseline;gap:14px;padding:20px 22px}.stat b{font-size:28px;margin:0;min-width:104px;flex:none}.goal{padding:26px 22px;grid-template-columns:1fr}.goal p{font-size:18px}.next{padding:36px 26px;border-radius:26px}.learn li{font-size:17px;padding:18px}.ad-col img{width:88%}.gal{gap:14px}}
+  
+    .lang-sw{display:inline-flex;align-items:center;gap:2px;color:#D4CFF5;font-size:14px;font-weight:500;min-height:44px}.lang-sw svg{margin-right:4px}.lang-sw a,.lang-sw span{padding:10px 6px;text-decoration:none;color:#D4CFF5;border-radius:999px}.lang-sw [aria-current]{color:#E6FFFA;font-weight:600}.lang-sw a:hover{color:#90FFC3}@media (max-width: 760px){.lang-sw svg{display:none}.lang-sw a,.lang-sw span{padding:10px 4px}.lang-sw{font-size:13px}}
+  </style>
+</head>
+<body>
+<div id="topo" style="background: #0C0A29; color: #E6FFFA; font-family: Inter, system-ui, sans-serif; min-height: 100vh">
+<header class="topbar">
+<nav aria-label="Main" class="glassbar" style="max-width: 1240px; margin: 0 auto; padding: 10px 12px 10px 24px; box-sizing: border-box">
+<a href="index.html" aria-label="Stefanne Carla — home" style="display: inline-flex; align-items: center; min-height: 44px; justify-self: start"><img src="../assets/img/logo-completo-verde.svg" alt="Stefanne Carla" style="height: 40px; width: auto; display: block"></a>
+<div class="nav-links" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 6px"><a class="nav-a" href="index.html#projetos" style="color: #E6FFFA; text-decoration: none; font-size: 14px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; padding: 12px 12px">Projects</a><a class="nav-a" href="index.html#sobre" style="color: #E6FFFA; text-decoration: none; font-size: 14px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; padding: 12px 12px">About</a><a class="nav-a" href="index.html#skills" style="color: #E6FFFA; text-decoration: none; font-size: 14px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; padding: 12px 12px">Skills</a><a class="nav-a" href="index.html#contato" style="color: #E6FFFA; text-decoration: none; font-size: 14px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; padding: 12px 12px">Contact</a></div>
+<div class="nav-right" style="display: flex; align-items: center; justify-content: flex-end; gap: 8px; justify-self: end">
+<span class="nav-status" style="display: inline-flex; align-items: center; gap: 7px; font-size: 12px; color: #E6FFFA; border: 1px solid rgba(230,255,250,0.16); background: rgba(255,255,255,0.05); border-radius: 999px; padding: 7px 11px; white-space: nowrap"><span class="pulse" aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #90FFC3; display: inline-block"></span>Open to opportunities</span>
+<div class="lang-sw" role="group" aria-label="Language"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"></path></svg><a href="../case-espaco-do-estudante.html" lang="pt-BR" hreflang="pt-BR" aria-label="Ver em português">PT</a><span aria-hidden="true">/</span><span aria-current="true" lang="en">EN</span></div>
+<a class="btn btn-cv" href="../assets/curriculo-stefanne-carla-en.pdf" download="Resume-Stefanne-Carla.pdf" style="display: inline-flex; align-items: center; gap: 8px; background: #90FFC3; color: #0C0A29; text-decoration: none; font-weight: 600; font-size: 14px; padding: 10px 16px; border-radius: 999px; min-height: 44px; box-sizing: border-box">Resume
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"></path></svg></a>
+</div>
+</nav>
+</header>
+<div class="hero-bg" data-sky style="--px: 0; --py: 0; padding-bottom: 90px">
+<div class="aura" aria-hidden="true"><div class="mesh"></div><svg class="grain" width="100%" height="100%" preserveAspectRatio="none"><filter id="grainF"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"></feTurbulence><feColorMatrix type="saturate" values="0"></feColorMatrix></filter><rect width="100%" height="100%" filter="url(#grainF)"></rect></svg><div class="shade"></div></div>
+<section class="cs-hero">
+<a class="cs-back" href="index.html#projetos"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg>Back to projects</a>
+<div class="cs-top">
+<div>
+<p class="twinkle" style="margin: 0 0 18px; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #90FFC3; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" style="flex: none"><path fill="#90FFC3" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" style="flex: none"><path fill="#90FFC3" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" style="flex: none"><path fill="#90FFC3" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>UX/UI case · mobile + web</p>
+<h1 class="cs-title">Espaço do Estudante<em>end-to-end redesign</em></h1>
+<p style="margin: 28px 0 0; max-width: 640px; font-size: 19px; line-height: 1.65; color: #D4CFF5">Redesign of SENAI and SESI's academic portal: a single experience for students and guardians on iOS, Android and responsive web.</p>
+</div>
+<div class="cs-duo" role="img" aria-label="Espaço do Estudante on web and app: the portal in the browser and the home screen on a phone">
+<img class="web" src="../assets/img/projetos/ee/ee-hero-web.webp" alt="">
+<img class="mob" src="../assets/img/projetos/ee/ee-cover-padrao.webp" alt="">
+</div>
+</div>
+<dl class="cs-meta"><div><dt>Client</dt><dd>SENAI and SESI</dd></div><div><dt>My role</dt><dd>UX/UI Designer, paired with another UX Designer</dd></div><div><dt>Platforms</dt><dd>iOS, Android and responsive web</dd></div><div><dt>Timeline</dt><dd>2024 — present</dd></div><div><dt>Tools</dt><dd>Figma · PostHog</dd></div></dl>
+</section>
+
+<div class="cs-cover" role="img" aria-label="Three phones with the Espaço do Estudante home screen in the blue, purple and green themes of different education programs">
+<img class="cv cv-l" src="../assets/img/projetos/ee/ee-cover-cursos.webp" alt="">
+<img class="cv cv-r" src="../assets/img/projetos/ee/ee-cover-tecnico.webp" alt="">
+<img class="cv cv-c" src="../assets/img/projetos/ee/ee-cover-padrao.webp" alt="">
+</div>
+</div>
+<main class="cs-sheet">
+<div class="sheet-star" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" style="flex: none"><path fill="#90FFC3" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg></div>
+<div class="cs-wrap">
+<nav class="toc" aria-label="Case sections" data-toc><p>In this case</p><a href="#resumo"><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Summary</a><a href="#contexto"><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Context</a><a href="#problema"><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Problem</a><a href="#metodo"><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Process</a><a href="#solucao"><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Solution</a><a href="#papel"><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>My role</a><a href="#resultado"><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Results</a></nav>
+<div>
+
+<section id="resumo" class="cs-sec">
+<p class="cs-eyebrow"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>00 · Summary</p>
+<h2 class="cs-h2">In a few lines</h2>
+<div class="card tldr">
+<div><h3>The challenge</h3><p>Six access profiles and eleven education programs in one navigation, clear and consistent across app and web.</p></div>
+<div><h3>What I did</h3><p>End-to-end redesign as a pair: from understanding the problem to screens for iOS, Android and web, with a themed design system.</p></div>
+<div><h3>What changed</h3><p>In the first in-app survey, <strong>81.6%</strong> said the redesign improved their experience, and student NPS rose to <strong>+44</strong>.</p></div>
+</div>
+<div class="stats"><div class="card stat"><b>780k+</b><span>visits per month</span></div><div class="card stat"><b>~17k</b><span>daily active users</span></div><div class="card stat"><b>~20k</b><span>new users per month</span></div></div>
+<div class="stats"><div class="card stat"><b>+44</b><span>Student NPS, +29.41% compared to 2025</span></div><div class="card stat"><b>4.28/5</b><span>rating for the redesign: the new look improved the experience</span></div><div class="card stat"><b>7,814</b><span>in-app survey responses in about 2 weeks</span></div></div>
+</section>
+
+<section id="contexto" class="cs-sec">
+<p class="cs-eyebrow"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>01 · Context</p>
+<h2 class="cs-h2">About the project</h2>
+<p class="cs-p wide">Espaço do Estudante is the academic portal of <strong>SENAI and SESI</strong>. It's where students and guardians track grades and attendance, class schedules, payments, documents, certificates, requests and school announcements.</p>
+<p class="cs-p">The redesign reorganized this whole journey into <span class="hl">a single experience for iOS, Android and web</span>, backed by a design system with a theme for each education program.</p>
+<div class="mods"><div class="mod"><b><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Performance</b><span>Grades, attendance and report card</span></div><div class="mod"><b><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Class schedule</b><span>Today's and this week's classes</span></div><div class="mod"><b><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Payments</b><span>Payment slips, cards and contracts</span></div><div class="mod"><b><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Documents</b><span>Uploads and pending items</span></div><div class="mod"><b><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Certificates</b><span>Issuing and download</span></div><div class="mod"><b><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Requests</b><span>Requests to the school office</span></div><div class="mod"><b><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Notifications</b><span>School announcements</span></div><div class="mod"><b><svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Student ID</b><span>Digital ID card</span></div></div>
+<div class="goal"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" style="flex: none"><path fill="#90FFC3" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><div><small>Goal</small><p>Bring students' academic life into one place: simple on phone and computer, consistent across profiles and ready to evolve with usage data.</p></div></div>
+</section>
+
+<section id="problema" class="cs-sec">
+<p class="cs-eyebrow"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>02 · Problem</p>
+<h2 class="cs-h2">Lots of people, lots of journeys</h2>
+<p class="cs-p wide">A platform used every day by tens of thousands of people, with very different audiences: from industry apprentices to undergraduates, plus parents and guardians.</p>
+<p class="cs-p">The challenge was to serve <strong>six access profiles and eleven education programs</strong> without critical information, like grades, schedules and payment slips, getting lost along the way.</p>
+<div class="stats"><div class="card stat"><b>6</b><span>access profiles: student, guardian, staff and others</span></div><div class="card stat"><b>11</b><span>education programs served</span></div><div class="card stat"><b>+15</b><span>areas in the same app, from grades and payment slips to documents and requests</span></div></div>
+<div class="card" style="margin-top: 16px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #8040FF; font-weight: 600">Access by platform</p>
+<div class="platbar" role="img" aria-label="Android 41%, Web 37%, iOS 22%"><span style="width: 41%; background: #8040FF"></span><span style="width: 37%; background: #90FFC3"></span><span style="width: 22%; background: #0C0A29"></span></div>
+<div class="platleg"><span><i style="background: #8040FF"></i>Android <b>41%</b></span><span><i style="background: #90FFC3"></i>Web <b>37%</b></span><span><i style="background: #0C0A29"></i>iOS <b>22%</b></span></div>
+</div>
+</section>
+
+<section id="metodo" class="cs-sec">
+<p class="cs-eyebrow"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>03 · Process</p>
+<h2 class="cs-h2">How we got to the solution</h2>
+<p class="cs-p">I worked as a pair with another UX Designer, side by side with devs, tech leads and stakeholders, in cycles of discovery, design, validation and measurement for each release.</p>
+<div class="steps"><div class="step"><span class="n">1</span><b>Immersion</b><span>Analysis of the legacy system, requirements with stakeholders and usage data</span></div><div class="step"><span class="n">2</span><b>Architecture</b><span>Navigation reorganized by profile and by education program</span></div><div class="step"><span class="n">3</span><b>Design</b><span>Wireframes, mobile and desktop UI and a themed design system</span></div><div class="step"><span class="n">4</span><b>Validation</b><span>Reviews with devs and tech leads, accessibility and audits before and after each release</span></div><div class="step"><span class="n">5</span><b>Measurement</b><span>Product analytics, satisfaction survey and in-app NPS</span></div></div>
+</section>
+
+<section id="solucao" class="cs-sec">
+<p class="cs-eyebrow"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>04 · Solution</p>
+<h2 class="cs-h2">The key decisions</h2>
+<p class="cs-p">Each area was redesigned around what students need most day to day and what usage data showed was accessed most.</p>
+
+<div class="dec">
+<div class="dec-k"><span>decision 01</span></div>
+<h3 class="cs-h3">The home screen, before and after</h3>
+<p class="cs-p">The old Home was a menu: eleven shortcuts with the same weight and no student information. The new Home shows what matters today, right when the app opens.</p>
+<div class="ad">
+<div class="ad-col a"><span class="ad-tag" style="background: #D9D6E3; color: #4A4566">BEFORE</span><img src="../assets/img/projetos/ee/ee-antes.webp" alt="Old home screen: grid menu with eleven shortcuts" loading="lazy"><ol><li><span><b>Generic welcome</b>No student information: no name, no enrollment number, nothing about what's happening today.</span></li><li><span><b>Grid menu, everything with the same weight</b>Eleven identical shortcuts, with icons in inconsistent colors. Students had to hunt for what they wanted.</span></li><li><span><b>Unhelpful navigation</b>The bottom bar led to Notifications and News, far from the most used areas.</span></li></ol></div>
+<div class="ad-col d"><span class="ad-tag" style="background: #8040FF; color: #FFFFFF">AFTER</span><img src="../assets/img/projetos/ee/ee-depois.webp" alt="New home screen with personalized header, search, shortcuts and class schedule" loading="lazy"><ol><li><span><b>Personalized header</b>The student's photo, name and enrollment number, in their program's theme.</span></li><li><span><b>Prominent search</b>“Can't find something?” goes straight to the content, without digging through menus.</span></li><li><span><b>Quick shortcuts</b>Requests, certificates and signatures one tap away.</span></li><li><span><b>Today's class schedule</b>Today's classes show up as soon as the app opens.</span></li><li><span><b>Navigation by the most used areas</b>Home, Performance, Payments, Notifications and Profile in the bottom bar.</span></li></ol></div>
+</div>
+</div>
+
+<div class="dec">
+<div class="dec-k"><span>decision 02</span><span class="badge"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" style="flex: none"><path fill="#0C0A29" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>A decision I advocated for</span></div>
+<h3 class="cs-h3">One design system, many profiles</h3>
+<p class="cs-p">The same component base gets a color theme for each program. Each audience recognizes its own space <span class="hl">without the team having to maintain separate products</span>.</p>
+<div class="chips"><span class="chip"><i style="background: #E8711F"></i>Industrial Apprenticeship</span><span class="chip"><i style="background: #7B45E0"></i>Vocational Courses</span><span class="chip"><i style="background: #2F5BE8"></i>UniSENAI</span><span class="chip"><i style="background: #1F2FD6"></i>Default</span><span class="chip"><i style="background: #1A8FE3"></i>Corporate Education</span><span class="chip"><i style="background: #16A39A"></i>Technical</span><span class="chip"><i style="background: #1E9E62"></i>Guardian</span></div>
+<figure class="shot"><img src="../assets/img/projetos/ee/ee-temas-web.jpg" alt="Espaço do Estudante web portal in two themes, blue and purple" loading="lazy"></figure>
+<p style="margin: 12px 0 0; font-size: 14px; color: #5B5490">The theme follows the profile on the web too.</p>
+</div>
+
+<div class="dec">
+<div class="dec-k"><span>decision 03</span></div>
+<h3 class="cs-h3">Payments redesigned</h3>
+<p class="cs-p">Charges, contracts and payment methods brought together in one flow, with clear statuses and direct actions on each charge, in the app and on the web.</p>
+<figure class="shot light"><img src="../assets/img/projetos/ee/ee-financeiro.jpg" alt="Payments screens: active contracts, charges with a summary and contract details" loading="lazy"></figure>
+<div class="feats"><div class="card"><b>Clear statuses</b><span>Upcoming, pending, overdue and paid, shown by color and text, plus a visual summary of the contract.</span></div><div class="card"><b>Bulk actions</b><span>Select several charges and download payment slips at once, or view, copy the code and pay from each card.</span></div><div class="card"><b>Contract details</b><span>Active contracts with class, installments, discount and payment method on a single screen.</span></div><div class="card"><b>Tax statement and filters</b><span>Income tax statement and filters by period and status, one tap away.</span></div></div>
+</div>
+
+<div class="dec">
+<div class="dec-k"><span>decision 04</span></div>
+<h3 class="cs-h3">The app, screen by screen</h3>
+<p class="cs-p">The areas students use most, redesigned one by one.</p>
+<div class="gal"><figure><img src="../assets/img/projetos/ee/ee-tela-inicio.jpg" alt="Espaço do Estudante app Home screen" loading="lazy"><figcaption><b>Home</b>Quick shortcuts and today's class schedule right at the top, no navigating needed.</figcaption></figure><figure><img src="../assets/img/projetos/ee/ee-tela-desempenho.jpg" alt="Espaço do Estudante app Performance screen" loading="lazy"><figcaption><b>Performance</b>The most accessed area: grades, attendance and report card split by enrollment.</figcaption></figure><figure><img src="../assets/img/projetos/ee/ee-tela-horarios.jpg" alt="Espaço do Estudante app Class schedule screen" loading="lazy"><figcaption><b>Class schedule</b>Today's and this week's classes with teacher, room and time in one place.</figcaption></figure><figure><img src="../assets/img/projetos/ee/ee-tela-carteirinha.jpg" alt="Espaço do Estudante app Student ID screen" loading="lazy"><figcaption><b>Student ID</b>Digital ID card in each institution's theme.</figcaption></figure><figure><img src="../assets/img/projetos/ee/ee-tela-notificacoes.jpg" alt="Espaço do Estudante app Notifications screen" loading="lazy"><figcaption><b>Notifications</b>School announcements in one place and easy to come back to.</figcaption></figure><figure><img src="../assets/img/projetos/ee/ee-tela-pesquisa.jpg" alt="Espaço do Estudante app Satisfaction survey screen" loading="lazy"><figcaption><b>Satisfaction survey</b>Feedback collected right in the app, in the context of use.</figcaption></figure></div>
+</div>
+
+<div class="dec">
+<div class="dec-k"><span>decision 05</span></div>
+<h3 class="cs-h3">The same experience on desktop</h3>
+<p class="cs-p">The same design system adapts to responsive web, keeping navigation, components and themes consistent across large and small screens.</p>
+<figure class="shot"><img src="../assets/img/projetos/ee/ee-web-duo.jpg" alt="Web portal with the Performance and Payments screens" loading="lazy"></figure>
+</div>
+</section>
+
+<section id="papel" class="cs-sec">
+<p class="cs-eyebrow"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>05 · My role</p>
+<h2 class="cs-h2">What I did on the project</h2>
+<div class="rolep">
+<p class="rolep-lead">I was a UX Designer on the redesign end to end: from understanding the problem to screens for iOS, Android and web, through follow-up after launch.</p>
+<div class="rolep-grid">
+<div>
+<h3>Who I worked with</h3>
+<ul class="team"><li>My UX Design partner</li><li>Devs</li><li>Tech leads</li><li>SENAI/SC stakeholders</li></ul>
+<p class="rolep-note">Every release was validated with the team before going live.</p>
+</div>
+<div>
+<h3>Decisions I advocated for</h3>
+<dl class="fought">
+<div><dt><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>Themed design system</dt><dd>One component base, with a color per program, instead of several products.</dd></div>
+<div><dt><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>In-app feedback</dt><dd>Surveys and NPS inside the product, with PostHog: 7,814 responses in the first round.</dd></div>
+</dl>
+</div>
+</div>
+</div>
+</section>
+
+<section id="resultado" class="cs-sec">
+<p class="cs-eyebrow"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg>06 · Results</p>
+<h2 class="cs-h2">What users said</h2>
+<p class="cs-p wide">2026 Satisfaction Survey, in the app with PostHog: <span class="hl">7,814 responses in about 2 weeks</span>.</p>
+<div class="verdict">
+<div><small>About the redesign</small><p>“Did the new look and the changes improve your experience?”</p></div>
+<div class="vnum"><b>81.6%</b><span>agree · average 4.28 out of 5</span></div>
+</div>
+<div class="nps">
+<div class="card"><small>Students</small><b>+44</b><span class="up"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"></path></svg>+29.41% vs 2025</span><span>NPS · satisfaction 4.18/5</span></div>
+<div class="card"><small>Guardians</small><b>+52.9</b><span class="up"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"></path></svg>+29.02% vs 2025</span><span>NPS in the excellence zone · satisfaction 4.27/5</span></div>
+<div class="card"><small>Digital Planner</small><b>+48.4</b><span>NPS · satisfaction 4.27/5</span></div>
+</div>
+<h3 class="cs-h3" style="margin-top: 56px">What I learned</h3>
+<ul class="learn"><li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><span>A themed design system lowers the cost of serving very different audiences.</span></li><li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" style="flex: none"><path fill="#90FFC3" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><span>Usage data helps prioritize what matters.</span></li><li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" style="flex: none"><path fill="#8040FF" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg><span>Measuring after launch is part of design.</span></li></ul>
+
+<a class="next" href="case-smart-lab.html" style="margin-top: 72px"><div class="aura" aria-hidden="true"><div class="mesh"></div><svg class="grain" width="100%" height="100%" preserveAspectRatio="none"><filter id="grainF"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"></feTurbulence><feColorMatrix type="saturate" values="0"></feColorMatrix></filter><rect width="100%" height="100%" filter="url(#grainF)"></rect></svg><div class="shade"></div></div>
+<small>Next case</small>
+<strong>Smart Lab</strong>
+<span>The client had an idea. Users showed new paths.</span>
+<span class="go">Read the case <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+</a>
+<a class="allp" href="index.html#projetos"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg>See all projects</a>
+</section>
+
+</div>
+</div>
+</main>
+<footer style="background: #0C0A29; border-top: 1px solid #2A2560">
+<div style="max-width: 1200px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; font-size: 14px; color: #A9A3DA">
+<p style="margin: 0">© 2026 Stefanne Carla · São Luís, Brazil</p>
+<p style="margin: 0; display: flex; align-items: center; gap: 16px"><a href="mailto:stefannecdesign@gmail.com" style="color: #90FFC3; text-decoration: none">stefannecdesign@gmail.com</a><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path fill="#90FFC3" d="M12 0C12 6.6 17.4 12 24 12C17.4 12 12 17.4 12 24C12 17.4 6.6 12 0 12C6.6 12 12 6.6 12 0Z"></path></svg></p>
+</div>
+</footer>
+</div>
+<script>
+(function () {
+  function top() { window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); }
+  top();
+  window.addEventListener('load', top);
+  window.addEventListener('pageshow', function (e) { if (e.persisted) top(); });
+})();
+</script>
+<script>
+(function () {
+  var hero = document.querySelector('[data-sky]');
+  if (!hero || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  hero.addEventListener('mousemove', function (e) {
+    var r = hero.getBoundingClientRect();
+    hero.style.setProperty('--px', ((e.clientX - r.left) / r.width - 0.5) * 2);
+    hero.style.setProperty('--py', ((e.clientY - r.top) / r.height - 0.5) * 2);
+  });
+  hero.addEventListener('mouseleave', function () {
+    hero.style.setProperty('--px', 0);
+    hero.style.setProperty('--py', 0);
+  });
+})();
+(function () {
+  var box = document.querySelector('[data-cursor]');
+  if (!box) return;
+  box.addEventListener('mousemove', function (e) {
+    var r = box.getBoundingClientRect();
+    box.style.setProperty('--cx', (e.clientX - r.left) + 'px');
+    box.style.setProperty('--cy', (e.clientY - r.top) + 'px');
+    box.classList.toggle('on', !!e.target.closest('a.row'));
+  });
+  box.addEventListener('mouseleave', function () { box.classList.remove('on'); });
+})();
+</script>
+<script>
+(function () {
+  var toc = document.querySelector('[data-toc]');
+  if (!toc || !('IntersectionObserver' in window)) return;
+  var links = {};
+  toc.querySelectorAll('a[href^="#"]').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  function set(id) {
+    if (id === current) return;
+    current = id;
+    Object.keys(links).forEach(function (k) { links[k].classList.toggle('on', k === id); });
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) set(e.target.id); });
+  }, { rootMargin: '-35% 0px -60% 0px' });
+  Object.keys(links).forEach(function (id) { var s = document.getElementById(id); if (s) io.observe(s); });
+  set(Object.keys(links)[0]);
+})();
+</script>
+</body>
+</html>
