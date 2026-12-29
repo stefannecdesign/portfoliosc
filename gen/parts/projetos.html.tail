@@ -1,0 +1,55 @@
+<script>
+(function () {
+  function top() { window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); }
+  top();
+  window.addEventListener('load', top);
+  window.addEventListener('pageshow', function (e) { if (e.persisted) top(); });
+})();
+</script>
+<script>
+(function () {
+  var hero = document.querySelector('[data-sky]');
+  if (!hero || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  hero.addEventListener('mousemove', function (e) {
+    var r = hero.getBoundingClientRect();
+    hero.style.setProperty('--px', ((e.clientX - r.left) / r.width - 0.5) * 2);
+    hero.style.setProperty('--py', ((e.clientY - r.top) / r.height - 0.5) * 2);
+  });
+  hero.addEventListener('mouseleave', function () {
+    hero.style.setProperty('--px', 0);
+    hero.style.setProperty('--py', 0);
+  });
+})();
+(function () {
+  var box = document.querySelector('[data-cursor]');
+  if (!box) return;
+  box.addEventListener('mousemove', function (e) {
+    var r = box.getBoundingClientRect();
+    box.style.setProperty('--cx', (e.clientX - r.left) + 'px');
+    box.style.setProperty('--cy', (e.clientY - r.top) + 'px');
+    box.classList.toggle('on', !!e.target.closest('a.row'));
+  });
+  box.addEventListener('mouseleave', function () { box.classList.remove('on'); });
+})();
+</script>
+<script>
+(function () {
+  var toc = document.querySelector('[data-toc]');
+  if (!toc || !('IntersectionObserver' in window)) return;
+  var links = {};
+  toc.querySelectorAll('a[href^="#"]').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  function set(id) {
+    if (id === current) return;
+    current = id;
+    Object.keys(links).forEach(function (k) { links[k].classList.toggle('on', k === id); });
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) set(e.target.id); });
+  }, { rootMargin: '-35% 0px -60% 0px' });
+  Object.keys(links).forEach(function (id) { var s = document.getElementById(id); if (s) io.observe(s); });
+  set(Object.keys(links)[0]);
+})();
+</script>
+</body>
+</html>

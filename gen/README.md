@@ -6,7 +6,7 @@ O canvas de design é a fonte. Este gerador transforma as pranchas (`.dc.html`) 
 python3 gen/build.py <pasta com os .dc.html do canvas>
 ```
 
-- **PT:** `Main` → `index.html`, `Case-SENAI` → `case-espaco-do-estudante.html`, `Case-SmartLab` → `case-smart-lab.html`, `Case-Reino` → `case-reino.html`, `Case-EMSERH` → `case-emserh.html` (`gen/pages.py`).
+- **PT:** `Main` → `index.html`, `Case-SENAI` → `case-espaco-do-estudante.html`, `Case-SmartLab` → `case-smart-lab.html`, `Case-Reino` → `case-reino.html`, `Case-EMSERH` → `case-emserh.html`, `Projetos` → `projetos.html` (`gen/pages.py`).
 - **EN:** todas as páginas também saem em `/en/`, traduzidas por `gen/i18n/en.json` (texto PT exato → texto EN).
 - **Texto novo no canvas:** o build para e lista o que falta em `gen/i18n/missing.json`. É só traduzir e juntar ao `en.json`. `python3 gen/translate.py` gera `gen/i18n/todo.json` com todos os textos das páginas e as traduções que já existem.
 - **Imagem nova no canvas** (`/_blob/<id>`): salvar o arquivo em `assets/img/` e adicionar o par em `gen/blobs.json`; o build avisa qual falta.
