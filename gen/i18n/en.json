@@ -34,7 +34,6 @@
  "Um só app e portal para SENAI e SESI, com mais de 780 mil acessos por mês. Na primeira pesquisa dentro do app, 81,6% disseram que o redesign melhorou a experiência, e o NPS dos estudantes chegou a +44.": "One app and portal for SENAI and SESI, with over 780k visits a month. In the first in-app survey, 81.6% said the redesign improved their experience, and student NPS reached +44.",
  "Ler o case →": "Read the case →",
  "O cliente tinha uma ideia. Os usuários mostraram caminhos novos.": "The client had an idea. Users showed new paths.",
- "Três perfis em uma plataforma: estudante no tablet da bancada, docente e administrador no desktop, com o mapa do laboratório validado em teste A/B.": "Three profiles on one platform: students on the workbench tablet, instructors and admins on desktop, with the lab map validated in an A/B test.",
  "Desenhei o Reino, um app de gestão para igrejas, do cadastro de membros às finanças.": "I designed Reino, a church management app, from member records to finances.",
  "Um app com dois perfis, igreja e membro, organizando membros, grupos, agenda, avisos, orçamento e patrimônio.": "An app with two profiles, church and member, organizing members, groups, calendar, announcements, budget and assets.",
  "Mais trabalhos em breve": "More work coming soon",
@@ -676,5 +675,15 @@
  "Tela de grupos com totais de células e ministérios e lista de grupos": "Groups screen with totals of cell groups and ministries and a list of groups",
  "Tela de um grupo com categoria, integrantes, dias, horário, mural de avisos e integrantes": "A group's screen with category, members, days, time, announcement board and members",
  "Marca Reino, Gestão para Igrejas, ao lado de dois celulares com o app": "Reino brand, Church Management, next to two phones with the app",
- "Como desenhei do zero um app de gestão para igrejas: arquitetura, marca e telas.": "How I designed a church management app from scratch: architecture, brand and screens."
+ "Como desenhei do zero um app de gestão para igrejas: arquitetura, marca e telas.": "How I designed a church management app from scratch: architecture, brand and screens.",
+ "07 · Resultado": "07 · Results",
+ "Da simulação para a máquina conectada": "From simulation to the connected machine",
+ "Depois da simulação digital de usinagem, o estudante vai para o laboratório físico. Hoje,": "After the digital machining simulation, students move on to the physical lab. Today,",
+ "5 cidades de Santa Catarina": "5 cities in Santa Catarina",
+ "já formam a primeira rede de equipamentos de usinagem com sensores IoT, e o Smart Lab guia as práticas em tempo real, com telemetria individual de aprendizado para apoiar as decisões pedagógicas.": "already make up the first network of machining equipment with IoT sensors, and Smart Lab guides practice in real time, with individual learning telemetry to support teaching decisions.",
+ "cidades de SC na primeira rede de laboratórios": "cities in Santa Catarina in the first lab network",
+ "equipamentos de usinagem com sensores IoT": "machining machines with IoT sensors",
+ "ano da expansão da rede para todo o estado": "the year the network expands statewide",
+ "Em 2027, a rede passa a rodar em escala estadual, e os testes avançam para Acionamentos Elétricos e Manutenção Industrial. Com a base de dados de usinagem crescendo, o próximo passo é ver o que a IA revela nela.": "In 2027, the network scales across the whole state, and testing moves on to Electrical Drives and Industrial Maintenance. As the machining dataset grows, the next step is seeing what AI reveals in it.",
+ "Hoje guia as práticas em 120 equipamentos de usinagem com sensores IoT, em 5 cidades de Santa Catarina, com dados de aprendizado em tempo real.": "It now guides practice on 120 machining machines with IoT sensors across 5 cities in Santa Catarina, with real-time learning data."
 }
